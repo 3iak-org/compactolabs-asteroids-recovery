@@ -1,0 +1,27 @@
+Orbital elements:  L00031
+   Perihelion 2013 Mar 21.65473 +/- 131 TT = 15:42:48 (JD 2456373.15473)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M  95.88373878 +/- 28               (J2000 ecliptic)
+n   0.24010235 +/- 0.0077           Peri.   69.07088 +/- 41
+a   2.56372698 +/- 0.0548           Node    29.68599 +/- 0.15
+e   0.1499929 +/- 0.141             Incl.    2.87544 +/- 1.0
+P   4.10495                H 17.17  G  0.15   U  9.6
+q 2.17918595 +/- 0.316    Q 2.94826800 +/- 0.425
+From 13 observations 2014 Apr. 23-25; mean residual 0".01
+# State vector (heliocentric equatorial J2000):
+#   -2.274134149076  -1.261303045854  -0.550639393213 AU
+#   +4.009088226562  -8.541479682808  -4.265287804818 mAU/day
+# MOIDs: Me  1.866846 Ve  1.460293 Ea  1.197798 Ma  0.565383
+# MOIDs: Ju  2.210996 Sa  6.844096 Ur 15.779356 Ne 27.208130
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:39 (JD 2461346.825455)
+# Full range of obs: 2014 Apr. 23-25 (13 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 1510.1 meters (assuming 10% albedo)
+# Score: -0.303024
+#  $Name=L00031  $Ty=2013  $Tm=03  $Td=21.654727  $MA=95.88374
+#  $ecc=0.1499930  $Eqnx=2000.
+#  $a=2.5637270  $Peri=69.07089  $Node=29.68600  $Incl=2.87544
+#  $EpJD=2456772.500  $q=2.179186  $T=2456373.154728  $H=17.2
+# Sigmas avail: 1

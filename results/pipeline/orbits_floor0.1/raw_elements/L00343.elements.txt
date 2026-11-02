@@ -1,0 +1,27 @@
+Orbital elements:  L00343
+   Perihelion 2013 Dec 25.36892 +/- 169 TT =  8:51:14 (JD 2456651.86892)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M  32.04026625 +/- 41               (J2000 ecliptic)
+n   0.26560539 +/- 0.0268           Peri.  144.69450 +/- 52
+a   2.39687169 +/- 0.161            Node    25.86506 +/- 0.9
+e   0.1253609 +/- 0.00588           Incl.    1.35450 +/- 0.48
+P   3.71080                H 20.72  G  0.15   U 10.3
+q 2.09639756 +/- 0.146    Q 2.69734581 +/- 0.177
+From 13 observations 2014 Apr. 23-25; mean residual 0".07
+# State vector (heliocentric equatorial J2000):
+#   -1.840231436734  -1.026379099186  -0.450291430340 AU
+#   +5.594118132495  -9.927889915049  -4.621016704654 mAU/day
+# MOIDs: Me  1.701711 Ve  1.377997 Ea  1.102568 Ma  0.434209
+# MOIDs: Ju  2.266730 Sa  6.617265 Ur 16.185778 Ne 27.178917
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:49:06 (JD 2461346.825771)
+# Full range of obs: 2014 Apr. 23-25 (13 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 294.6 meters (assuming 10% albedo)
+# Score: -0.155587
+#  $Name=L00343  $Ty=2013  $Tm=12  $Td=25.368918  $MA=32.04027
+#  $ecc=0.1253610  $Eqnx=2000.
+#  $a=2.3968717  $Peri=144.69451  $Node=25.86506  $Incl=1.35451
+#  $EpJD=2456772.500  $q=2.096398  $T=2456651.868918  $H=20.7
+# Sigmas avail: 1

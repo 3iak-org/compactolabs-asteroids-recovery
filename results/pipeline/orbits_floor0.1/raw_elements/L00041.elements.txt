@@ -1,0 +1,28 @@
+Orbital elements:  L00041
+   Perihelion 2014 Sep 22.89410 +/- 39.2 TT = 21:27:29 (JD 2456923.39410)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 331.65463807 +/- 6                (J2000 ecliptic)
+n   0.18784937 +/- 0.00403          Peri.  227.69486 +/- 6
+a   3.01946182 +/- 0.0432           Node    27.59446 +/- 0.35
+e   0.2162163 +/- 0.0346            Incl.    0.95030 +/- 0.15
+P   5.24680                H 16.33  G  0.15   U  9.1
+q 2.36660476 +/- 0.134    Q 3.67231887 +/- 0.0671
+From 13 observations 2014 Apr. 25-27 (46.7 hr); mean residual 0".02
+# State vector (heliocentric equatorial J2000):
+#   -2.115832159296  -1.200243024415  -0.523631580238 AU
+#   +7.455808978133  -8.343289712880  -3.826738046032 mAU/day
+# MOIDs: Me  1.900521 Ve  1.640635 Ea  1.351921 Ma  0.852514
+# MOIDs: Ju  1.381292 Sa  5.368973 Ur 15.145954 Ne 26.169158
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:40 (JD 2461346.825466)
+# Full range of obs: 2014 Apr. 25-27 (46.7 hr) (13 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Tisserand relative to Jupiter: 3.21056
+# Diameter 2225.1 meters (assuming 10% albedo)
+# Score: -0.209869
+#  $Name=L00041  $Ty=2014  $Tm=09  $Td=22.894095  $MA=331.65464
+#  $ecc=0.2162164  $Eqnx=2000.
+#  $a=3.0194618  $Peri=227.69487  $Node=27.59447  $Incl=0.95030
+#  $EpJD=2456772.500  $q=2.366605  $T=2456923.394096  $H=16.3
+# Sigmas avail: 1

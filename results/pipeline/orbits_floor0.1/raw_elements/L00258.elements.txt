@@ -1,0 +1,27 @@
+Orbital elements:  L00258
+   Perihelion 2012 Nov 4.03010 +/- 518 TT =  0:43:20 (JD 2456235.53010)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 115.43588938 +/- 110              (J2000 ecliptic)
+n   0.21497646 +/- 0.00108          Peri.   62.73840 +/- 110
+a   2.75978621 +/- 0.00924          Node    29.42642 +/- 0.23
+e   0.0360058 +/- 0.117             Incl.   10.95088 +/- 3.4
+P   4.58472                H 18.95  G  0.15   U  8.6
+q 2.66041767 +/- 0.315    Q 2.85915476 +/- 0.333
+From 11 observations 2014 Apr. 23-27; mean residual 0".05
+# State vector (heliocentric equatorial J2000):
+#   -2.399006469642  -1.327308537069  -0.593978554062 AU
+#   +4.911920182780  -7.222015131896  -5.240047023443 mAU/day
+# MOIDs: Me  2.347554 Ve  1.952077 Ea  1.693183 Ma  1.076044
+# MOIDs: Ju  2.212507 Sa  6.425615 Ur 15.548255 Ne 27.106816
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:58 (JD 2461346.825675)
+# Full range of obs: 2014 Apr. 23-27 (11 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 667.4 meters (assuming 10% albedo)
+# Score: -0.214108
+#  $Name=L00258  $Ty=2012  $Tm=11  $Td=04.030100  $MA=115.43589
+#  $ecc=0.0360059  $Eqnx=2000.
+#  $a=2.7597862  $Peri=62.73840  $Node=29.42643  $Incl=10.95089
+#  $EpJD=2456772.500  $q=2.660418  $T=2456235.530101  $H=18.9
+# Sigmas avail: 1

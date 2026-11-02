@@ -1,0 +1,16 @@
+{
+ "name": "meas_c4d_140423_020808_ooi_VR_v1",
+ "query": "SELECT m.measid, m.objectid, m.exposure, m.ccdnum, m.mjd, m.ra, m.dec, m.raerr, m.decerr, m.mag_auto, m.magerr_auto, m.fwhm, m.class_star, m.flags, o.ndet, o.deltamjd\nFROM nsc_dr2.meas AS m LEFT OUTER JOIN nsc_dr2.object AS o ON m.objectid = o.id\nWHERE m.exposure = 'c4d_140423_020808_ooi_VR_v1'",
+ "endpoint": "https://datalab.noirlab.edu/tap/sync",
+ "maxrec": null,
+ "run_utc": "2026-11-01T00:21:32+00:00",
+ "elapsed_s": 23.7,
+ "http_status": 200,
+ "ok": true,
+ "rows": 68695,
+ "sha256": "7c07d5652dc9605804ad8b59dc3da456715be38f9830332f045c8bfafb90798f",
+ "bytes": 12805439,
+ "data_file": "~/dev/projects/asteroids/data/m1/pipeline/tap/meas_c4d_140423_020808_ooi_VR_v1.csv",
+ "commit": "79693f3c0d272669aa216bdf7d6ec35ec2ca9b47",
+ "host": "PC2"
+}

@@ -1,0 +1,27 @@
+Orbital elements:  L00350
+   Perihelion 2013 Mar 13.12779 +/- 13.1 TT =  3:04:00 (JD 2456364.62779)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5   Earth MOID: 0.7118      Find_Orb
+M 112.74724178 +/- 6                (J2000 ecliptic)
+n   0.27642785 +/- 0.00844          Peri.  215.05738 +/- 5.3
+a   2.33389606 +/- 0.0475           Node   219.12839 +/- 1.6
+e   0.2730747 +/- 0.132             Incl.    2.40529 +/- 0.6
+P   3.56552                H 18.99  G  0.15   U  9.6
+q 1.69656793 +/- 0.274    Q 2.97122420 +/- 0.368
+From 13 observations 2014 Apr. 24-26 (46.7 hr); mean residual 0".10
+# State vector (heliocentric equatorial J2000):
+#   -2.301662513245  -1.295872367031  -0.577938309959 AU
+#   +3.060655991148  -8.487598131396  -3.268653439841 mAU/day
+# MOIDs: Me  1.389962 Ve  0.976110 Ea  0.711795 Ma  0.165176
+# MOIDs: Ju  2.322639 Sa  7.007348 Ur 15.727347 Ne 27.310455
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:49:07 (JD 2461346.825778)
+# Full range of obs: 2014 Apr. 24-26 (46.7 hr) (13 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 654.1 meters (assuming 10% albedo)
+# Score: -0.010896
+#  $Name=L00350  $Ty=2013  $Tm=03  $Td=13.127785  $MA=112.74724
+#  $ecc=0.2730748  $Eqnx=2000.
+#  $a=2.3338961  $Peri=215.05738  $Node=219.12840  $Incl=2.40530
+#  $EpJD=2456772.500  $q=1.696568  $T=2456364.627785  $H=19.0
+# Sigmas avail: 1

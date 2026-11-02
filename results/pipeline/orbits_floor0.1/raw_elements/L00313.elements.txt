@@ -1,0 +1,27 @@
+Orbital elements:  L00313
+   Perihelion 2012 May 20.99443 +/- 116 TT = 23:51:59 (JD 2456068.49443)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5   Earth MOID: 0.6831      Find_Orb
+M 165.65977143 +/- 20               (J2000 ecliptic)
+n   0.23531031 +/- 0.0101           Peri.    6.96279 +/- 7
+a   2.59841634 +/- 0.0743           Node    31.52798 +/- 0.34
+e   0.3550508 +/- 0.252             Incl.    9.03115 +/- 4.2
+P   4.18854                H 17.09  G  0.15   U  9.8
+q 1.67584633 +/- 0.703    Q 3.52098635 +/- 0.554
+From 14 observations 2014 Apr. 24-27; mean residual 0".09
+# State vector (heliocentric equatorial J2000):
+#   -2.999137442569  -1.666022840642  -0.718540213530 AU
+#   +3.337487044677  -5.517775902748  -3.656931133650 mAU/day
+# MOIDs: Me  1.352586 Ve  0.954063 Ea  0.683145 Ma  0.225200
+# MOIDs: Ju  1.916543 Sa  6.217357 Ur 14.934192 Ne 26.809514
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:49:04 (JD 2461346.825742)
+# Full range of obs: 2014 Apr. 24-27 (14 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 1568.7 meters (assuming 10% albedo)
+# Score: -0.026839
+#  $Name=L00313  $Ty=2012  $Tm=05  $Td=20.994432  $MA=165.65977
+#  $ecc=0.3550509  $Eqnx=2000.
+#  $a=2.5984163  $Peri=6.96280  $Node=31.52799  $Incl=9.03115
+#  $EpJD=2456772.500  $q=1.675846  $T=2456068.494432  $H=17.1
+# Sigmas avail: 1

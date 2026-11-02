@@ -1,0 +1,27 @@
+Orbital elements:  L00221
+   Perihelion 2014 Jan 14.37975 +/- 23.3 TT =  9:06:50 (JD 2456671.87975)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5   Earth MOID: 0.9127      Find_Orb
+M  29.16143733 +/- 5.6              (J2000 ecliptic)
+n   0.28981678 +/- 0.0113           Peri.  321.15895 +/- 7
+a   2.26145018 +/- 0.0588           Node   210.74902 +/- 0.044
+e   0.1589253 +/- 0.00559           Incl.    7.16180 +/- 0.6
+P   3.40080                H 20.98  G  0.15   U  9.7
+q 1.90204838 +/- 0.0394    Q 2.62085198 +/- 0.0791
+From 15 observations 2014 Apr. 23-25; mean residual 0".04
+# State vector (heliocentric equatorial J2000):
+#   -1.671141763853  -0.949201124450  -0.406988268172 AU
+#   +5.781191760308 -11.280081735736  -3.121458839255 mAU/day
+# MOIDs: Me  1.508894 Ve  1.192529 Ea  0.912703 Ma  0.296756
+# MOIDs: Ju  2.361941 Sa  6.722422 Ur 16.389066 Ne 27.263978
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:57 (JD 2461346.825665)
+# Full range of obs: 2014 Apr. 23-25 (15 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 261.8 meters (assuming 10% albedo)
+# Score: -0.193539
+#  $Name=L00221  $Ty=2014  $Tm=01  $Td=14.379750  $MA=29.16144
+#  $ecc=0.1589254  $Eqnx=2000.
+#  $a=2.2614502  $Peri=321.15895  $Node=210.74902  $Incl=7.16181
+#  $EpJD=2456772.500  $q=1.902048  $T=2456671.879750  $H=21.0
+# Sigmas avail: 1

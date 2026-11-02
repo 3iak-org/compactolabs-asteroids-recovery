@@ -1,0 +1,28 @@
+Orbital elements:  L00044
+   Perihelion 2012 Dec 23.97848 +/- 105 TT = 23:29:00 (JD 2456285.47848)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5   Earth MOID: 0.3646   Ma: 0.0083
+M 132.88569301 +/- 33               (J2000 ecliptic)             Find_Orb
+n   0.27285384 +/- 0.0106           Peri.   23.57519 +/- 7
+a   2.35423240 +/- 0.0609           Node    28.39920 +/- 1.1
+e   0.4268029 +/- 0.53              Incl.    8.63354 +/- 8
+P   3.61222                H 16.70  G  0.15   U  9.9
+q 1.34943908 +/- 1.21    Q 3.35902572 +/- 1.33
+From 10 observations 2014 Apr. 23-25; mean residual 0".01
+# State vector (heliocentric equatorial J2000):
+#   -2.755439542653  -1.470612290002  -0.655059907199 AU
+#   +2.049178169207  -6.309053878669  -3.969084784097 mAU/day
+# MOIDs: Me  1.035566 Ve  0.632278 Ea  0.364645 Ma  0.008348
+# MOIDs: Ju  2.063431 Sa  6.517028 Ur 15.221170 Ne 26.982882
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:40 (JD 2461346.825469)
+# Full range of obs: 2014 Apr. 23-25 (10 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Tisserand relative to Earth: 3.16848
+# Diameter 1880.1 meters (assuming 10% albedo)
+# Score: -0.092981
+#  $Name=L00044  $Ty=2012  $Tm=12  $Td=23.978479  $MA=132.88569
+#  $ecc=0.4268029  $Eqnx=2000.
+#  $a=2.3542324  $Peri=23.57519  $Node=28.39920  $Incl=8.63354
+#  $EpJD=2456772.500  $q=1.349439  $T=2456285.478480  $H=16.7
+# Sigmas avail: 1

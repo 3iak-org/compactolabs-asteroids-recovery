@@ -1,0 +1,27 @@
+Orbital elements:  L00141
+   Perihelion 2015 Jun 25.08728 +/- 96.4 TT =  2:05:40 (JD 2457198.58728)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 262.44615911 +/- 24               (J2000 ecliptic)
+n   0.22895272 +/- 0.00548          Peri.  292.74674 +/- 24
+a   2.64629858 +/- 0.0422           Node    37.77337 +/- 1.0
+e   0.2026911 +/- 0.0256            Incl.    2.34888 +/- 0.42
+P   4.30485                H 17.76  G  0.15   U  9.4
+q 2.10991718 +/- 0.1    Q 3.18267997 +/- 0.0249
+From 18 observations 2014 Apr. 23-26; mean residual 0".05
+# State vector (heliocentric equatorial J2000):
+#   -2.409051517079  -1.344923055413  -0.568723467090 AU
+#   +6.668553069427  -6.557946698870  -3.284637838425 mAU/day
+# MOIDs: Me  1.701547 Ve  1.382147 Ea  1.099964 Ma  0.727737
+# MOIDs: Ju  2.166449 Sa  5.981705 Ur 15.123854 Ne 26.907071
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:50 (JD 2461346.825579)
+# Full range of obs: 2014 Apr. 23-26 (18 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 1150.9 meters (assuming 10% albedo)
+# Score: -0.140585
+#  $Name=L00141  $Ty=2015  $Tm=06  $Td=25.087275  $MA=262.44616
+#  $ecc=0.2026912  $Eqnx=2000.
+#  $a=2.6462986  $Peri=292.74675  $Node=37.77338  $Incl=2.34888
+#  $EpJD=2456772.500  $q=2.109917  $T=2457198.587276  $H=17.8
+# Sigmas avail: 1

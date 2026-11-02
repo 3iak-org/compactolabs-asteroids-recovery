@@ -1,0 +1,27 @@
+Orbital elements:  L00170
+   Perihelion 2012 Oct 10.54311 +/- 49.7 TT = 13:02:04 (JD 2456211.04311)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 127.68351229 +/- 11               (J2000 ecliptic)
+n   0.22741463 +/- 0.000314         Peri.  212.35140 +/- 12
+a   2.65821708 +/- 0.00244          Node   226.71860 +/- 0.8
+e   0.0532787 +/- 0.0322            Incl.    1.65570 +/- 0.11
+P   4.33397                H 18.44  G  0.15   U  7.6
+q 2.51659065 +/- 0.0879    Q 2.79984351 +/- 0.0831
+From 21 observations 2014 Apr. 23-27; mean residual 0".06
+# State vector (heliocentric equatorial J2000):
+#   -2.346667425309  -1.305705674264  -0.588979468744 AU
+#   +4.947793182045  -8.286253838461  -3.286602194938 mAU/day
+# MOIDs: Me  2.210104 Ve  1.796295 Ea  1.531850 Ma  0.921095
+# MOIDs: Ju  2.323431 Sa  6.502064 Ur 15.613056 Ne 27.254973
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:52 (JD 2461346.825611)
+# Full range of obs: 2014 Apr. 23-27 (21 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 842.3 meters (assuming 10% albedo)
+# Score: -0.226571
+#  $Name=L00170  $Ty=2012  $Tm=10  $Td=10.543112  $MA=127.68351
+#  $ecc=0.0532787  $Eqnx=2000.
+#  $a=2.6582171  $Peri=212.35140  $Node=226.71861  $Incl=1.65570
+#  $EpJD=2456772.500  $q=2.516591  $T=2456211.043113  $H=18.4
+# Sigmas avail: 1

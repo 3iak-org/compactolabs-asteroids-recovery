@@ -1,0 +1,1 @@
+SELECT m.measid, m.objectid, m.exposure, m.ccdnum, m.mjd, m.ra, m.dec, m.raerr, m.decerr, m.mag_auto, m.fwhm, m.class_star, m.flags, o.ndet, o.deltamjd FROM nsc_dr2.meas AS m LEFT OUTER JOIN nsc_dr2.object AS o ON m.objectid = o.id WHERE m.exposure = 'c4d_140423_015519_ooi_VR_v1' AND ((m.ra BETWEEN 207.321756 AND 207.355671 AND m.dec BETWEEN -10.646819 AND -10.613486))

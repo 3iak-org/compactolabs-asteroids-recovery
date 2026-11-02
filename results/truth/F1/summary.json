@@ -1,0 +1,39 @@
+{
+ "field": "F1",
+ "nights": [
+  "2014-04-22",
+  "2014-04-23",
+  "2014-04-24",
+  "2014-04-25",
+  "2014-04-26"
+ ],
+ "exposures": 23,
+ "candidates": 1225,
+ "denominator_delta0.0": 354,
+ "ge2nights_delta0.0": 513,
+ "ge4nights_delta0.0": 212,
+ "V_quantiles_denominator": {
+  "0": 13.6,
+  "0.1": 20.0,
+  "0.25": 20.9,
+  "0.5": 21.7,
+  "0.75": 22.38,
+  "0.9": 22.9,
+  "1": 23.4
+ },
+ "V_hist_denominator": {
+  "(10, 18]": 6,
+  "(18, 19]": 5,
+  "(19, 20]": 27,
+  "(20, 21]": 65,
+  "(21, 22]": 117,
+  "(22, 23]": 112,
+  "(23, 24]": 22
+ },
+ "denominator_delta0.5": 301,
+ "ge2nights_delta0.5": 455,
+ "ge4nights_delta0.5": 184,
+ "denominator_delta1.0": 245,
+ "ge2nights_delta1.0": 387,
+ "ge4nights_delta1.0": 130
+}

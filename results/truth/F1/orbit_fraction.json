@@ -1,0 +1,18 @@
+{
+ "orbits": {
+  "recovered": 270,
+  "converged_ls": 269,
+  "fraction": 0.9963,
+  "not_converged": [
+   "L00228"
+  ]
+ },
+ "orbits_floor0.1": {
+  "recovered": 270,
+  "converged_ls": 269,
+  "fraction": 0.9963,
+  "not_converged": [
+   "L00207"
+  ]
+ }
+}

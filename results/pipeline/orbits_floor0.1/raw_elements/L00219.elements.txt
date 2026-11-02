@@ -1,0 +1,27 @@
+Orbital elements:  L00219
+   Perihelion 2016 Jan 31.16991 +/- 229 TT =  4:04:40 (JD 2457418.66991)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 221.51178694 +/- 52               (J2000 ecliptic)
+n   0.21432166 +/- 0.00564          Peri.  146.17407 +/- 48
+a   2.76540448 +/- 0.0485           Node   210.60996 +/- 0.046
+e   0.0967269 +/- 0.0592            Incl.    4.20096 +/- 0.8
+P   4.59873                H 17.56  G  0.15   U  9.4
+q 2.49791528 +/- 0.207    Q 3.03289367 +/- 0.111
+From 17 observations 2014 Apr. 24-27; mean residual 0".06
+# State vector (heliocentric equatorial J2000):
+#   -2.535381750731  -1.431068878731  -0.616436305024 AU
+#   +5.485502979959  -7.460955780833  -2.471698741114 mAU/day
+# MOIDs: Me  2.126266 Ve  1.776134 Ea  1.494537 Ma  1.100556
+# MOIDs: Ju  2.377118 Sa  6.188935 Ur 15.256509 Ne 27.105673
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:57 (JD 2461346.825663)
+# Full range of obs: 2014 Apr. 24-27 (17 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 1262.2 meters (assuming 10% albedo)
+# Score: -0.140572
+#  $Name=L00219  $Ty=2016  $Tm=01  $Td=31.169910  $MA=221.51179
+#  $ecc=0.0967270  $Eqnx=2000.
+#  $a=2.7654045  $Peri=146.17407  $Node=210.60996  $Incl=4.20097
+#  $EpJD=2456772.500  $q=2.497915  $T=2457418.669911  $H=17.6
+# Sigmas avail: 1

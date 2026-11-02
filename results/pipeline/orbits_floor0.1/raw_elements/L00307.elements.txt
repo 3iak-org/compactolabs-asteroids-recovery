@@ -1,0 +1,27 @@
+Orbital elements:  L00307
+   Perihelion 2014 Jan 18.78811 +/- 359 TT = 18:54:52 (JD 2456676.28811)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M  17.48917469 +/- 60               (J2000 ecliptic)
+n   0.18177767 +/- 0.00309          Peri.  161.19340 +/- 70
+a   3.08632993 +/- 0.035            Node    29.05240 +/- 0.32
+e   0.0918608 +/- 0.0729            Incl.   10.87721 +/- 3.4
+P   5.42205                H 19.17  G  0.15   U  9.1
+q 2.80281698 +/- 0.257    Q 3.36984287 +/- 0.187
+From 12 observations 2014 Apr. 23-26; mean residual 0".08
+# State vector (heliocentric equatorial J2000):
+#   -2.409787832537  -1.333024956773  -0.600501101077 AU
+#   +5.173596798177  -7.570126529244  -5.478876837805 mAU/day
+# MOIDs: Me  2.381076 Ve  2.081995 Ea  1.804616 Ma  1.163749
+# MOIDs: Ju  1.585269 Sa  5.874581 Ur 15.482704 Ne 26.467205
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:49:03 (JD 2461346.825736)
+# Full range of obs: 2014 Apr. 23-26 (12 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 603.8 meters (assuming 10% albedo)
+# Score: -0.142826
+#  $Name=L00307  $Ty=2014  $Tm=01  $Td=18.788105  $MA=17.48917
+#  $ecc=0.0918609  $Eqnx=2000.
+#  $a=3.0863299  $Peri=161.19341  $Node=29.05241  $Incl=10.87722
+#  $EpJD=2456772.500  $q=2.802817  $T=2456676.288105  $H=19.2
+# Sigmas avail: 1

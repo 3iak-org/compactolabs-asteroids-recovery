@@ -1,0 +1,17 @@
+{
+ "difi_version": "1.1",
+ "findable_all": 308,
+ "found_all": 305,
+ "D05_301": {
+  "truths": 293,
+  "findable": 271,
+  "found": 270,
+  "found_and_findable": 270
+ },
+ "outside_D05": {
+  "truths": 378,
+  "findable": 37,
+  "found": 35,
+  "found_and_findable": 35
+ }
+}

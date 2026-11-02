@@ -1,0 +1,21 @@
+{
+ "denom_0.0": 354,
+ "denom_0.5": 301,
+ "denom_1.0": 245,
+ "n_labelled_all": 7206,
+ "n_obj_labelled_all": 680,
+ "detectable": 271,
+ "pure_known": 302,
+ "n_linkages": 385,
+ "recovered_in_D": 270,
+ "recovered_all": 305,
+ "classes": {
+  "pure": 302,
+  "residue": 77,
+  "known+unlab": 6
+ },
+ "recovered_not_detectable": [],
+ "detectable_not_recovered": [
+  "(2014 HB455)"
+ ]
+}

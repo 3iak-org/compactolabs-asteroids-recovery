@@ -1,0 +1,19 @@
+{
+ "psv_rows": 5482,
+ "linkages": 385,
+ "max_abs_obstime_offset_error_s": 0.0004868442192673683,
+ "failures": {
+  "pairs_differ": 0,
+  "duplicate_measid": 0,
+  "measid_not_in_raw": 0,
+  "fails_input_rule": 0,
+  "ra_mismatch": 0,
+  "dec_mismatch": 0,
+  "mag_mismatch": 0,
+  "rms_mismatch": 0,
+  "obstime_not_start_plus_half_exptime": 0,
+  "linkage_lt_3_nights": 0,
+  "exposure_twice": 0
+ },
+ "ok": true
+}

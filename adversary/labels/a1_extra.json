@@ -1,0 +1,30 @@
+{
+ "sbident_vs_horizons_sep_p50_p95_p99": [
+  0.048,
+  0.078,
+  0.085
+ ],
+ "n_pred": 19207,
+ "sbident_vs_horizons_sep_301_p50_p99_max": [
+  0.048,
+  0.086,
+  0.096
+ ],
+ "no_uncertainty_candidates": 95,
+ "no_unc_median_V": 22.79,
+ "unlabelled_linkages": 77,
+ "unlabelled_median_mag_auto": 22.67,
+ "unlabelled_median_of_linkage_medians": 22.69,
+ "pure_distinct_objects": 302,
+ "pure_n": 302,
+ "objects_in_more_than_one_linkage": {
+  "(2015 PY133)": [
+   "L00133",
+   "L00385"
+  ],
+  "693986 (2015 PE18)": [
+   "L00070",
+   "L00384"
+  ]
+ }
+}

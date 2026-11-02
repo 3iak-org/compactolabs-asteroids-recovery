@@ -1,0 +1,27 @@
+Orbital elements:  L00144
+   Perihelion 2016 May 19.15384 +/- 153 TT =  3:41:32 (JD 2457527.65384)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 186.26879223 +/- 37               (J2000 ecliptic)
+n   0.23006068 +/- 0.00299          Peri.  349.69700 +/- 34
+a   2.63779544 +/- 0.0228           Node    36.12628 +/- 0.8
+e   0.0695604 +/- 0.0791            Incl.    2.90632 +/- 0.53
+P   4.28412                H 17.54  G  0.15   U  9.0
+q 2.45430916 +/- 0.23    Q 2.82128173 +/- 0.184
+From 18 observations 2014 Apr. 23-27; mean residual 0".05
+# State vector (heliocentric equatorial J2000):
+#   -2.409895027309  -1.348985147575  -0.571719359193 AU
+#   +5.185312018839  -7.506173371727  -3.798828036090 mAU/day
+# MOIDs: Me  2.110412 Ve  1.730278 Ea  1.457533 Ma  0.975342
+# MOIDs: Ju  2.487027 Sa  6.435978 Ur 15.490382 Ne 27.336546
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:50 (JD 2461346.825583)
+# Full range of obs: 2014 Apr. 23-27 (18 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 1279.0 meters (assuming 10% albedo)
+# Score: -0.262171
+#  $Name=L00144  $Ty=2016  $Tm=05  $Td=19.153842  $MA=186.26879
+#  $ecc=0.0695605  $Eqnx=2000.
+#  $a=2.6377954  $Peri=349.69700  $Node=36.12628  $Incl=2.90632
+#  $EpJD=2456772.500  $q=2.454309  $T=2457527.653842  $H=17.5
+# Sigmas avail: 1

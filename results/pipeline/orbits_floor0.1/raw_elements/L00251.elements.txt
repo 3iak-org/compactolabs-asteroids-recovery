@@ -1,0 +1,28 @@
+Orbital elements:  L00251
+   Perihelion 2014 Nov 26.64937 +/- 153 TT = 15:35:05 (JD 2456988.14937)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 320.47209893 +/- 28               (J2000 ecliptic)
+n   0.18329708 +/- 0.00236          Peri.  263.40510 +/- 19
+a   3.06925052 +/- 0.0264           Node     5.20723 +/- 6
+e   0.2018453 +/- 0.0993            Incl.    0.66843 +/- 0.23
+P   5.37710                H 19.44  G  0.15   U  9.0
+q 2.44973667 +/- 0.29    Q 3.68876437 +/- 0.328
+From 14 observations 2014 Apr. 23-25; mean residual 0".06
+# State vector (heliocentric equatorial J2000):
+#   -2.272852794441  -1.255104453603  -0.558929578339 AU
+#   +7.209269284405  -7.873039231904  -3.530962376228 mAU/day
+# MOIDs: Me  1.985671 Ve  1.722814 Ea  1.433660 Ma  0.967949
+# MOIDs: Ju  1.407436 Sa  5.338073 Ur 14.984404 Ne 26.179656
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:57 (JD 2461346.825668)
+# Full range of obs: 2014 Apr. 23-25 (14 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Tisserand relative to Jupiter: 3.19964
+# Diameter 531.0 meters (assuming 10% albedo)
+# Score: -0.099868
+#  $Name=L00251  $Ty=2014  $Tm=11  $Td=26.649367  $MA=320.47210
+#  $ecc=0.2018453  $Eqnx=2000.
+#  $a=3.0692505  $Peri=263.40510  $Node=5.20724  $Incl=0.66844
+#  $EpJD=2456772.500  $q=2.449737  $T=2456988.149367  $H=19.4
+# Sigmas avail: 1

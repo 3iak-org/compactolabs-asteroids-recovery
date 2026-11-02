@@ -1,0 +1,27 @@
+Orbital elements:  L00192
+   Perihelion 2013 Jun 17.07914 +/- 141 TT =  1:53:57 (JD 2456460.57914)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M  81.07641272 +/- 33               (J2000 ecliptic)
+n   0.25992622 +/- 0.0115           Peri.   77.60535 +/- 39
+a   2.43165887 +/- 0.0717           Node    38.03666 +/- 1.6
+e   0.1299876 +/- 0.0745            Incl.    1.67090 +/- 0.49
+P   3.79187                H 19.52  G  0.15   U  9.8
+q 2.11557336 +/- 0.12    Q 2.74774438 +/- 0.261
+From 9 observations 2014 Apr. 25-27 (46.7 hr); mean residual 0".03
+# State vector (heliocentric equatorial J2000):
+#   -2.063147154746  -1.169716968047  -0.498556815207 AU
+#   +4.530206938461  -9.136451854095  -4.302662653788 mAU/day
+# MOIDs: Me  1.791960 Ve  1.396984 Ea  1.132603 Ma  0.473994
+# MOIDs: Ju  2.334748 Sa  6.862767 Ur 16.001877 Ne 27.311900
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:54 (JD 2461346.825635)
+# Full range of obs: 2014 Apr. 25-27 (46.7 hr) (9 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 512.3 meters (assuming 10% albedo)
+# Score: -0.276306
+#  $Name=L00192  $Ty=2013  $Tm=06  $Td=17.079135  $MA=81.07641
+#  $ecc=0.1299876  $Eqnx=2000.
+#  $a=2.4316589  $Peri=77.60536  $Node=38.03667  $Incl=1.67091
+#  $EpJD=2456772.500  $q=2.115573  $T=2456460.579136  $H=19.5
+# Sigmas avail: 1

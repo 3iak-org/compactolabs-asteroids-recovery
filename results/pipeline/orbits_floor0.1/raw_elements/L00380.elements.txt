@@ -1,0 +1,28 @@
+Orbital elements:  L00380
+   Perihelion 2015 Oct 14.46174 +/- 1299 TT = 11:04:54 (JD 2457309.96174)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 264.71840604 +/- 260              (J2000 ecliptic)
+n   0.17728070 +/- 0.0561           Peri.   65.94062 +/- 260
+a   3.13830446 +/- 0.662            Node   258.09724 +/- 21
+e   0.1624427 +/- 0.126             Incl.    0.04038 +/- 0.021
+P   5.55959                H 18.50  G  0.15   U 10.9
+q 2.62850963 +/- 0.925    Q 3.64809929 +/- 0.452
+From 8 observations 2014 Apr. 23-25; mean residual 0".13
+# State vector (heliocentric equatorial J2000):
+#   -2.802211521236  -1.535333373515  -0.667489826847 AU
+#   +5.986038638851  -6.565931126914  -2.841045709438 mAU/day
+# MOIDs: Me  2.213516 Ve  1.901924 Ea  1.615829 Ma  1.244623
+# MOIDs: Ju  1.666741 Sa  5.481479 Ur 14.673239 Ne 26.405307
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:49:09 (JD 2461346.825807)
+# Full range of obs: 2014 Apr. 23-25 (8 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Tisserand relative to Jupiter: 3.19060
+# Diameter 820.2 meters (assuming 10% albedo)
+# Score: 0.104134
+#  $Name=L00380  $Ty=2015  $Tm=10  $Td=14.461737  $MA=264.71841
+#  $ecc=0.1624428  $Eqnx=2000.
+#  $a=3.1383045  $Peri=65.94062  $Node=258.09724  $Incl=0.04039
+#  $EpJD=2456772.500  $q=2.628510  $T=2457309.961738  $H=18.5
+# Sigmas avail: 1

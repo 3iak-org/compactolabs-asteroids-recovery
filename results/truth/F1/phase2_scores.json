@@ -1,0 +1,79 @@
+{
+ "denominator_0.5": 301,
+ "detected_by_label (>=2 exp, >=3 nights, R-labels)": {
+  "of_301": 271,
+  "of_271": 271
+ },
+ "passes input rule": {
+  "of_301": 271,
+  "of_271": 271
+ },
+ "tracklets (>=2 dets in a tracklet, >=3 nights)": {
+  "of_301": 271,
+  "of_271": 271
+ },
+ "recovered by a linkage": {
+  "of_301": 270,
+  "of_271": 270
+ },
+ "detectable_271_check": 271,
+ "recovered_delta0": {
+  "denominator": 354,
+  "recovered": 302,
+  "completeness": 0.8531
+ },
+ "recovered_delta1.0": {
+  "denominator": 245,
+  "recovered": 221,
+  "completeness": 0.902
+ },
+ "completeness": 0.897,
+ "linking_efficiency_vs_271": 0.9963,
+ "recovered_not_in_denominator": [
+  "(2008 UC358)",
+  "(2011 SN359)",
+  "(2011 WJ186)",
+  "(2013 AS170)",
+  "(2013 AT173)",
+  "(2014 HD627)",
+  "(2014 HD722)",
+  "(2014 HE474)",
+  "(2014 HH323)",
+  "(2014 HH470)",
+  "(2014 HJ637)",
+  "(2014 HL721)",
+  "(2014 HM452)",
+  "(2014 HN662)",
+  "(2014 HP249)",
+  "(2014 HQ662)",
+  "(2014 HR599)",
+  "(2014 HS632)",
+  "(2014 HT532)",
+  "(2014 HW594)",
+  "(2014 HY618)",
+  "(2015 PG358)",
+  "(2015 PN32)",
+  "(2015 TL448)",
+  "(2015 VO214)",
+  "(2016 TM182)",
+  "(2017 UM188)",
+  "(2019 SH201)",
+  "(2019 SR142)",
+  "(2020 QM29)",
+  "(2022 UB25)",
+  "637835 (2015 PC6)",
+  "640666 (2001 WW95)",
+  "849206 (2005 TB212)",
+  "869459 (2016 PV233)"
+ ],
+ "linkages": 385,
+ "class_counts": {
+  "pure_known": 302,
+  "no_known_label": 77,
+  "mislink_known_plus_unlabelled": 6
+ },
+ "purity_strict": 0.7844,
+ "mislink_fraction": 0.0156,
+ "pure_known_linkages_distinct_objects": 302,
+ "pure_known_linkages_duplicates": 0
+}

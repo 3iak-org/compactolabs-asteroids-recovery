@@ -1,0 +1,20 @@
+--- a/classes/StochasticOrbit_class.f90
++++ b/classes/StochasticOrbit_class.f90
+@@ -6607,7 +6607,7 @@
+     INTEGER, DIMENSION(6) :: n0, n0_
+     INTEGER, DIMENSION(2) :: obs_pair
+     INTEGER :: ndof, i, itrial, err, nobs, j, norb_acc
+-    INTEGER, PARAMETER :: burnin_max = 50    ! Make user-defined parameter? 
++    INTEGER, PARAMETER :: burnin_max = 2000  ! check-recovery patch: was 50 (see verify/TOOLS.md) 
+     LOGICAL, DIMENSION(:,:), POINTER :: obs_masks => NULL()
+     LOGICAL :: accepted, first = .TRUE., burn_in = .TRUE., frst_found = .FALSE., burnin_case=.FALSE.
+ 
+@@ -7306,7 +7306,7 @@
+     INTEGER, DIMENSION(2) :: obs_pair
+     INTEGER :: ndof, i, itrial, err, nobs, j, count_rms, norb_acc
+     INTEGER, PARAMETER :: rms_prm = 3    ! 3 or 5? Make user-defined parameter? this%rms_prm
+-    INTEGER, PARAMETER :: burnin_max = 50    ! Make user-defined parameter?
++    INTEGER, PARAMETER :: burnin_max = 2000  ! check-recovery patch: was 50 (see verify/TOOLS.md)
+     LOGICAL, DIMENSION(:,:), POINTER :: obs_masks => NULL()
+     LOGICAL :: accepted, first = .TRUE., burn_in = .TRUE., rms_found = .FALSE.
+ 

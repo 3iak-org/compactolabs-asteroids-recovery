@@ -1,0 +1,27 @@
+Orbital elements:  L00137
+   Perihelion 2014 Apr 6.16086 +/- 144 TT =  3:51:38 (JD 2456753.66086)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M   4.07679409 +/- 31               (J2000 ecliptic)
+n   0.21640018 +/- 0.00215          Peri.  347.52831 +/- 34
+a   2.74766824 +/- 0.0182           Node   218.60442 +/- 1.1
+e   0.0691240 +/- 0.055             Incl.    3.06289 +/- 0.51
+P   4.55456                H 19.11  G  0.15   U  8.8
+q 2.55773838 +/- 0.168    Q 2.93759811 +/- 0.132
+From 15 observations 2014 Apr. 23-25; mean residual 0".04
+# State vector (heliocentric equatorial J2000):
+#   -2.196578127888  -1.195754596426  -0.538588845829 AU
+#   +5.637430355565  -9.010854296391  -3.265548264485 mAU/day
+# MOIDs: Me  2.115286 Ve  1.837080 Ea  1.553361 Ma  0.929588
+# MOIDs: Ju  2.021050 Sa  6.177416 Ur 15.689827 Ne 26.881667
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:49 (JD 2461346.825574)
+# Full range of obs: 2014 Apr. 23-25 (15 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 619.4 meters (assuming 10% albedo)
+# Score: -0.238744
+#  $Name=L00137  $Ty=2014  $Tm=04  $Td=06.160856  $MA=4.07679
+#  $ecc=0.0691240  $Eqnx=2000.
+#  $a=2.7476682  $Peri=347.52832  $Node=218.60443  $Incl=3.06290
+#  $EpJD=2456772.500  $q=2.557738  $T=2456753.660857  $H=19.1
+# Sigmas avail: 1

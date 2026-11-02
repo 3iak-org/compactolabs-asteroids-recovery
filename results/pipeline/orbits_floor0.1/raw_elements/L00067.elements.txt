@@ -1,0 +1,27 @@
+Orbital elements:  L00067
+   Perihelion 2013 Feb 18.35566 +/- 25.1 TT =  8:32:09 (JD 2456341.85566)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M  98.18891491 +/- 4.1              (J2000 ecliptic)
+n   0.22800465 +/- 0.00456          Peri.  238.19544 +/- 8
+a   2.65362920 +/- 0.0354           Node   211.76603 +/- 0.23
+e   0.2117724 +/- 0.0614            Incl.   12.83993 +/- 1.8
+P   4.32275                H 17.33  G  0.15   U  9.2
+q 2.09166363 +/- 0.135    Q 3.21559476 +/- 0.206
+From 15 observations 2014 Apr. 23-25; mean residual 0".02
+# State vector (heliocentric equatorial J2000):
+#   -2.443177176241  -1.327895516529  -0.588476190090 AU
+#   +3.102491649981  -9.183483206099  -1.656937255446 mAU/day
+# MOIDs: Me  1.795963 Ve  1.391745 Ea  1.137694 Ma  0.642805
+# MOIDs: Ju  2.176297 Sa  6.851926 Ur 15.584536 Ne 27.075603
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:42 (JD 2461346.825496)
+# Full range of obs: 2014 Apr. 23-25 (15 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 1403.1 meters (assuming 10% albedo)
+# Score: -0.205402
+#  $Name=L00067  $Ty=2013  $Tm=02  $Td=18.355660  $MA=98.18891
+#  $ecc=0.2117725  $Eqnx=2000.
+#  $a=2.6536292  $Peri=238.19545  $Node=211.76604  $Incl=12.83993
+#  $EpJD=2456772.500  $q=2.091664  $T=2456341.855660  $H=17.3
+# Sigmas avail: 1

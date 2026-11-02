@@ -1,0 +1,27 @@
+Orbital elements:  L00079
+   Perihelion 2016 Jan 22.77525 +/- 154 TT = 18:36:21 (JD 2457410.27525)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 199.43230977 +/- 43               (J2000 ecliptic)
+n   0.25176218 +/- 0.00657          Peri.  343.45123 +/- 38
+a   2.48394732 +/- 0.0432           Node    32.56920 +/- 0.6
+e   0.1310320 +/- 0.146             Incl.    5.04199 +/- 1.8
+P   3.91484                H 17.76  G  0.15   U  9.5
+q 2.15847067 +/- 0.4    Q 2.80942397 +/- 0.314
+From 15 observations 2014 Apr. 23-25; mean residual 0".02
+# State vector (heliocentric equatorial J2000):
+#   -2.392173360182  -1.328411089618  -0.569224125159 AU
+#   +5.273982504595  -7.008902110684  -3.960546778132 mAU/day
+# MOIDs: Me  1.808023 Ve  1.433357 Ea  1.159848 Ma  0.728217
+# MOIDs: Ju  2.644858 Sa  6.534766 Ur 15.499170 Ne 27.442810
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:44 (JD 2461346.825510)
+# Full range of obs: 2014 Apr. 23-25 (15 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 1153.1 meters (assuming 10% albedo)
+# Score: -0.255794
+#  $Name=L00079  $Ty=2016  $Tm=01  $Td=22.775245  $MA=199.43231
+#  $ecc=0.1310320  $Eqnx=2000.
+#  $a=2.4839473  $Peri=343.45123  $Node=32.56921  $Incl=5.04199
+#  $EpJD=2456772.500  $q=2.158471  $T=2457410.275246  $H=17.8
+# Sigmas avail: 1

@@ -1,0 +1,28 @@
+Orbital elements:  L00063
+   Perihelion 2012 Feb 5.17016 +/- 96.1 TT =  4:05:02 (JD 2455962.67016)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 143.05478217 +/- 10               (J2000 ecliptic)
+n   0.17664795 +/- 0.0108           Peri.  205.47534 +/- 8
+a   3.14579422 +/- 0.128            Node   210.80917 +/- 0.26
+e   0.1987619 +/- 0.258             Incl.    8.76491 +/- 3.7
+P   5.57950                H 16.25  G  0.15   U  9.8
+q 2.52053005 +/- 0.914    Q 3.77105839 +/- 0.66
+From 14 observations 2014 Apr. 23-25; mean residual 0".02
+# State vector (heliocentric equatorial J2000):
+#   -3.166090797209  -1.722873942699  -0.748353293353 AU
+#   +3.364504431856  -7.224623476698  -1.783566931274 mAU/day
+# MOIDs: Me  2.208509 Ve  1.799230 Ea  1.534707 Ma  1.032347
+# MOIDs: Ju  1.626349 Sa  6.057917 Ur 14.763878 Ne 26.554315
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:42 (JD 2461346.825491)
+# Full range of obs: 2014 Apr. 23-25 (14 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Tisserand relative to Jupiter: 3.16031
+# Diameter 2314.2 meters (assuming 10% albedo)
+# Score: -0.218192
+#  $Name=L00063  $Ty=2012  $Tm=02  $Td=05.170164  $MA=143.05478
+#  $ecc=0.1987619  $Eqnx=2000.
+#  $a=3.1457942  $Peri=205.47534  $Node=210.80917  $Incl=8.76492
+#  $EpJD=2456772.500  $q=2.520530  $T=2455962.670165  $H=16.2
+# Sigmas avail: 1

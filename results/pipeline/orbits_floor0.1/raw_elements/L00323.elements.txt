@@ -1,0 +1,28 @@
+Orbital elements:  L00323
+   Perihelion 2015 Oct 21.58765 TT = 14:06:13 (JD 2457317.08765)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5   Earth MOID: 0.2121   Ma: 0.0772
+M 197.00330999                      (J2000 ecliptic)             Find_Orb
+n   0.29930294     Peri.  179.04232
+a   2.21341093     Node   204.86720
+e   0.4537501      Incl.    1.73856
+P   3.29301        H   18.49    G   0.15   q 1.20907532  Q 3.21774655
+From 13 observations 2014 Apr. 23-25; mean residual 0".15
+# State vector (heliocentric equatorial J2000):
+#   -2.737083824752  -1.519515320561  -0.647294570619 AU
+#   +4.316576326205  -5.336065510758  -2.081613242056 mAU/day
+# MOIDs: Me  0.872911 Ve  0.486327 Ea  0.212137 Ma  0.077152
+# MOIDs: Ju  2.234566 Sa  6.410011 Ur 15.153653 Ne 27.091520
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:49:04 (JD 2461346.825752)
+# Full range of obs: 2014 Apr. 23-25 (13 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Tisserand relative to Earth: 3.10213
+# Barbee-style encounter velocity: 2.9440 km/s
+# Diameter 822.2 meters (assuming 10% albedo)
+# Score: 0.255907
+#  $Name=L00323  $Ty=2015  $Tm=10  $Td=21.587650  $MA=197.00331
+#  $ecc=0.4537502  $Eqnx=2000.
+#  $a=2.2134109  $Peri=179.04233  $Node=204.86721  $Incl=1.73856
+#  $EpJD=2456772.500  $q=1.209075  $T=2457317.087651  $H=18.5
+# Sigmas avail: 0

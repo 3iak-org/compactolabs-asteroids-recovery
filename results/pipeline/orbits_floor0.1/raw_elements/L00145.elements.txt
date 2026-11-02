@@ -1,0 +1,27 @@
+Orbital elements:  L00145
+   Perihelion 2014 May 14.72984 +/- 260 TT = 17:30:58 (JD 2456792.22984)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 356.55381423 +/- 45               (J2000 ecliptic)
+n   0.17466868 +/- 0.00552          Peri.  306.53885 +/- 48
+a   3.16951407 +/- 0.0668           Node   268.47244 +/- 6
+e   0.0731471 +/- 0.16              Incl.    0.17654 +/- 0.024
+P   5.64273                H 18.35  G  0.15   U  9.4
+q 2.93767318 +/- 0.445    Q 3.40135497 +/- 0.579
+From 14 observations 2014 Apr. 23-25; mean residual 0".03
+# State vector (heliocentric equatorial J2000):
+#   -2.518196099147  -1.385797053913  -0.609135231344 AU
+#   +5.398018275493  -8.157837399844  -3.517937535050 mAU/day
+# MOIDs: Me  2.488751 Ve  2.215640 Ea  1.930980 Ma  1.319103
+# MOIDs: Ju  1.560762 Sa  5.704702 Ur 15.267506 Ne 26.414071
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:50 (JD 2461346.825584)
+# Full range of obs: 2014 Apr. 23-25 (14 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 878.8 meters (assuming 10% albedo)
+# Score: -0.172652
+#  $Name=L00145  $Ty=2014  $Tm=05  $Td=14.729843  $MA=356.55381
+#  $ecc=0.0731471  $Eqnx=2000.
+#  $a=3.1695141  $Peri=306.53885  $Node=268.47245  $Incl=0.17655
+#  $EpJD=2456772.500  $q=2.937673  $T=2456792.229843  $H=18.4
+# Sigmas avail: 1

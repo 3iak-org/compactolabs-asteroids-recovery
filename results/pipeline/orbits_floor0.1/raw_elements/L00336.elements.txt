@@ -1,0 +1,27 @@
+Orbital elements:  L00336
+   Perihelion 2016 Sep 15.12107 +/- 126 TT =  2:54:20 (JD 2457646.62107)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 190.54936898 +/- 34               (J2000 ecliptic)
+n   0.19385258 +/- 0.0124           Peri.  351.03040 +/- 26
+a   2.95679795 +/- 0.126            Node    32.79325 +/- 0.8
+e   0.1947218 +/- 0.217             Incl.   13.04811 +/- 5.6
+P   5.08432                H 16.53  G  0.15   U  9.9
+q 2.38104482 +/- 0.742    Q 3.53255109 +/- 0.491
+From 13 observations 2014 Apr. 25-27 (46.7 hr); mean residual 0".08
+# State vector (heliocentric equatorial J2000):
+#   -3.018044590068  -1.681571250882  -0.703147587662 AU
+#   +4.348199811936  -5.443873832063  -4.386117423027 mAU/day
+# MOIDs: Me  2.042891 Ve  1.656267 Ea  1.385493 Ma  0.945902
+# MOIDs: Ju  1.916564 Sa  6.024080 Ur 14.826042 Ne 26.772544
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:49:06 (JD 2461346.825764)
+# Full range of obs: 2014 Apr. 25-27 (46.7 hr) (13 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 2032.5 meters (assuming 10% albedo)
+# Score: -0.096853
+#  $Name=L00336  $Ty=2016  $Tm=09  $Td=15.121074  $MA=190.54937
+#  $ecc=0.1947218  $Eqnx=2000.
+#  $a=2.9567980  $Peri=351.03040  $Node=32.79326  $Incl=13.04812
+#  $EpJD=2456772.500  $q=2.381045  $T=2457646.621075  $H=16.5
+# Sigmas avail: 1

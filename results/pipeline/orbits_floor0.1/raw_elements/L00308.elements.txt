@@ -1,0 +1,27 @@
+Orbital elements:  L00308
+   Perihelion 2015 May 12.46474 +/- 149 TT = 11:09:13 (JD 2457154.96474)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 271.90868124 +/- 33               (J2000 ecliptic)
+n   0.23032533 +/- 0.00216          Peri.  103.95828 +/- 34
+a   2.63577445 +/- 0.0165           Node   212.47754 +/- 0.33
+e   0.1476794 +/- 0.0217            Incl.   12.21052 +/- 2.9
+P   4.27920                H 19.29  G  0.15   U  9.0
+q 2.24652468 +/- 0.0436    Q 3.02502422 +/- 0.0759
+From 12 observations 2014 Apr. 23-25; mean residual 0".04
+# State vector (heliocentric equatorial J2000):
+#   -2.282714655207  -1.284373435125  -0.566635197469 AU
+#   +6.573493630789  -8.010854957897  -1.091756993935 mAU/day
+# MOIDs: Me  1.845465 Ve  1.553493 Ea  1.271195 Ma  0.954786
+# MOIDs: Ju  2.341077 Sa  6.161600 Ur 15.369908 Ne 27.037255
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:49:03 (JD 2461346.825737)
+# Full range of obs: 2014 Apr. 23-25 (12 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 569.0 meters (assuming 10% albedo)
+# Score: -0.201494
+#  $Name=L00308  $Ty=2015  $Tm=05  $Td=12.464742  $MA=271.90868
+#  $ecc=0.1476795  $Eqnx=2000.
+#  $a=2.6357745  $Peri=103.95828  $Node=212.47755  $Incl=12.21052
+#  $EpJD=2456772.500  $q=2.246525  $T=2457154.964742  $H=19.3
+# Sigmas avail: 1

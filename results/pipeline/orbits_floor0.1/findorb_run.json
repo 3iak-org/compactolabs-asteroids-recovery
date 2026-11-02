@@ -1,0 +1,13 @@
+{
+ "command": "~/dev/projects/asteroids/.envs/pipeline/conda/bin/fo <single-linkage psv> -V -i -j -N <id> -tE mjd56772 -O <dir>",
+ "environ_template": "~/dev/projects/.sessions/asteroids/comp-floor/results/pipeline/config/findorb/environ.dat",
+ "fo_binary": "~/dev/projects/asteroids/.envs/pipeline/conda/bin/fo",
+ "host": "PC2",
+ "run_utc": "2026-11-01T01:43:03+00:00",
+ "linkages": 385,
+ "converged": 379,
+ "sigmas_avail_counts": {
+  "1": 379,
+  "0": 6
+ }
+}

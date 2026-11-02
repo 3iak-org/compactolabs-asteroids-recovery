@@ -1,0 +1,30 @@
+{
+ "linkages": 385,
+ "classes": {
+  "pure_known": 302,
+  "residue": 76,
+  "known_with_outlier_detection": 3,
+  "mislink_known_plus_other": 3,
+  "artifact": 1
+ },
+ "purity_strict": 0.7844,
+ "purity_if_outlier_detections_attached": 0.7922,
+ "mislink_fraction": 0.0078,
+ "residue_linkages_with_skybot_object_near_on_any_night": 1,
+ "control_pure_known_with_skybot_near": [
+  10,
+  10
+ ],
+ "residue_artifact_fraction_mean": 0.0122,
+ "pure_known_artifact_fraction_mean": 0.0086,
+ "residue_mag_median_quantiles_10_50_90": [
+  22.2,
+  22.68,
+  23.07
+ ],
+ "pure_known_mag_median_quantiles_10_50_90": [
+  19.82,
+  21.58,
+  22.67
+ ]
+}

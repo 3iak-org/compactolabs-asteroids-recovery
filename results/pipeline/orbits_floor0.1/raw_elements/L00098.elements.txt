@@ -1,0 +1,27 @@
+Orbital elements:  L00098
+   Perihelion 2014 Apr 26.96372 +/- 14.8 TT = 23:07:45 (JD 2456774.46372)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 359.51379282 +/- 3.6              (J2000 ecliptic)
+n   0.24759517 +/- 0.011            Peri.    0.92602 +/- 5.3
+a   2.51173948 +/- 0.0747           Node   211.88611 +/- 0.08
+e   0.1734022 +/- 0.0144            Incl.    3.77311 +/- 0.45
+P   3.98072                H 19.89  G  0.15   U  9.7
+q 2.07619830 +/- 0.098    Q 2.94728066 +/- 0.0514
+From 15 observations 2014 Apr. 23-25; mean residual 0".03
+# State vector (heliocentric equatorial J2000):
+#   -1.758603764898  -1.012777681238  -0.438507529090 AU
+#   +6.879203591660 -10.355017974834  -3.561925866021 mAU/day
+# MOIDs: Me  1.631723 Ve  1.354368 Ea  1.070331 Ma  0.466320
+# MOIDs: Ju  2.014386 Sa  6.208537 Ur 16.062780 Ne 26.869033
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:45 (JD 2461346.825531)
+# Full range of obs: 2014 Apr. 23-25 (15 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 433.4 meters (assuming 10% albedo)
+# Score: -0.216111
+#  $Name=L00098  $Ty=2014  $Tm=04  $Td=26.963718  $MA=359.51379
+#  $ecc=0.1734022  $Eqnx=2000.
+#  $a=2.5117395  $Peri=0.92602  $Node=211.88611  $Incl=3.77311
+#  $EpJD=2456772.500  $q=2.076198  $T=2456774.463718  $H=19.9
+# Sigmas avail: 1

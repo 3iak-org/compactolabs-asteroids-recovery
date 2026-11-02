@@ -1,0 +1,33 @@
+== itf https://www.minorplanetcenter.net/iau/ITF/itf.txt.gz
+HTTP/1.1 200 OK
+Last-Modified: Sun, 01 Nov 2026 02:26:43 GMT
+ETag: "7cfb84e-65f2dc29c07cc"
+Content-Length: 131053646
+download_start_utc 2026-11-01T02:48:32Z
+7f942b7b3542e2b61e6fcfa7b8a91bebebb2d25d528aafbf747e53a9dab61d74  itf.gz
+download_end_utc 2026-11-01T02:51:42Z filtered_rows 163470
+== UnnObs https://www.minorplanetcenter.net/iau/ECS/MPCAT-OBS/UnnObs.txt.gz
+HTTP/1.1 200 OK
+Last-Modified: Wed, 03 Jun 2026 02:23:04 GMT
+ETag: "1b2a782a-653501b89e304"
+Content-Length: 455768106
+download_start_utc 2026-11-01T02:51:43Z
+c1e7cb34f579f8d9efaf2d205964a70791c15e96c5dec07425417839e7cc6186  UnnObs.gz
+download_end_utc 2026-11-01T03:07:06Z filtered_rows 220029
+== CmtObs https://www.minorplanetcenter.net/iau/ECS/MPCAT-OBS/CmtObs.txt.gz
+HTTP/1.1 200 OK
+Last-Modified: Fri, 11 Sep 2026 20:30:58 GMT
+ETag: "182ba5a-65b3af64ea01a"
+Content-Length: 25344602
+download_start_utc 2026-11-01T03:07:07Z
+680c9ee88ef6f615c30ca4faa347a77d5bed5787c8bbc74d8c7257c62a2aa54f  CmtObs.gz
+download_end_utc 2026-11-01T03:07:52Z filtered_rows 16
+== NumObs https://www.minorplanetcenter.net/iau/ECS/MPCAT-OBS/NumObs.txt.gz
+HTTP/1.1 200 OK
+Last-Modified: Wed, 03 Jun 2026 02:22:44 GMT
+ETag: "21ef6e3ab-653501a528af2"
+Content-Length: 9109431211
+download_start_utc 2026-11-01T03:07:53Z
+b7e745370c0a7c338107764f9ae18fd207a95c693499ff84eac12477da7a72ca  -
+download_end_utc 2026-11-01T04:46:56Z filtered_rows 21548
+ALLDONE

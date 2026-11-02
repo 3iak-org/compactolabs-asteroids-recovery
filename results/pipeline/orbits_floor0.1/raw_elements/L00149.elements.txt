@@ -1,0 +1,28 @@
+Orbital elements:  L00149
+   Perihelion 2011 Dec 24.20079 +/- 291 TT =  4:49:08 (JD 2455919.70079)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5   Earth MOID: 0.7181      Find_Orb
+M 158.15985449 +/- 40               (J2000 ecliptic)
+n   0.18545966 +/- 0.0166           Peri.   26.00806 +/- 4.9
+a   3.04534432 +/- 0.182            Node    14.62698 +/- 10
+e   0.4383935 +/- 0.448             Incl.    1.42616 +/- 1.0
+P   5.31440                H 16.39  G  0.15   U 10.2
+q 1.71028490 +/- 1.47    Q 4.38040375 +/- 1.11
+From 12 observations 2014 Apr. 24-26 (46.7 hr); mean residual 0".03
+# State vector (heliocentric equatorial J2000):
+#   -3.711515894220  -2.039941793979  -0.917716185189 AU
+#   +2.529961650387  -5.207382700527  -2.425792106922 mAU/day
+# MOIDs: Me  1.389049 Ve  0.988194 Ea  0.718122 Ma  0.243043
+# MOIDs: Ju  1.054676 Sa  5.420724 Ur 14.121370 Ne 25.951681
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:50 (JD 2461346.825588)
+# Full range of obs: 2014 Apr. 24-26 (46.7 hr) (12 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Tisserand relative to Jupiter: 3.08338
+# Diameter 2167.5 meters (assuming 10% albedo)
+# Score: -0.069592
+#  $Name=L00149  $Ty=2011  $Tm=12  $Td=24.200790  $MA=158.15985
+#  $ecc=0.4383936  $Eqnx=2000.
+#  $a=3.0453443  $Peri=26.00807  $Node=14.62699  $Incl=1.42617
+#  $EpJD=2456772.500  $q=1.710285  $T=2455919.700790  $H=16.4
+# Sigmas avail: 1

@@ -1,0 +1,27 @@
+Orbital elements:  L00359
+   Perihelion 2014 Apr 20.68640 +/- 32.4 TT = 16:28:24 (JD 2456768.18640)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5   Earth MOID: 0.9762      Find_Orb
+M   1.21232647 +/- 9                (J2000 ecliptic)
+n   0.28104722 +/- 0.0212           Peri.  329.64121 +/- 9
+a   2.30825179 +/- 0.116            Node   240.76605 +/- 2.9
+e   0.1415444 +/- 0.0247            Incl.    0.48132 +/- 0.08
+P   3.50691                H 21.19  G  0.15   U 10.2
+q 1.98153163 +/- 0.156    Q 2.63497195 +/- 0.0753
+From 14 observations 2014 Apr. 23-25; mean residual 0".10
+# State vector (heliocentric equatorial J2000):
+#   -1.679834084214  -0.961244832671  -0.425472381468 AU
+#   +6.886100992901 -10.214795222692  -4.324032240808 mAU/day
+# MOIDs: Me  1.538099 Ve  1.260308 Ea  0.976218 Ma  0.362552
+# MOIDs: Ju  2.323715 Sa  6.510685 Ur 16.209200 Ne 27.183018
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:49:08 (JD 2461346.825787)
+# Full range of obs: 2014 Apr. 23-25 (14 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 237.1 meters (assuming 10% albedo)
+# Score: -0.103596
+#  $Name=L00359  $Ty=2014  $Tm=04  $Td=20.686395  $MA=1.21233
+#  $ecc=0.1415444  $Eqnx=2000.
+#  $a=2.3082518  $Peri=329.64121  $Node=240.76605  $Incl=0.48133
+#  $EpJD=2456772.500  $q=1.981532  $T=2456768.186396  $H=21.2
+# Sigmas avail: 1

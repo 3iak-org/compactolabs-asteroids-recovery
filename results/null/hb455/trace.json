@@ -1,0 +1,119 @@
+{
+ "n_labelled_detections": 14,
+ "n_in_input_dets": 14,
+ "n_in_pairdets": 14,
+ "nights": [
+  56769,
+  56771,
+  56772
+ ],
+ "exposures": 14,
+ "tracklets": {
+  "392": {
+   "n_members": 5,
+   "n_hb455": 5,
+   "pure": true,
+   "npts": 5
+  },
+  "653": {
+   "n_members": 5,
+   "n_hb455": 5,
+   "pure": true,
+   "npts": 5
+  },
+  "1727": {
+   "n_members": 4,
+   "n_hb455": 4,
+   "pure": true,
+   "npts": 4
+  }
+ },
+ "heliolinc_clusters_with_any_hb455": 89,
+ "heliolinc_clusters_with_all_hb455_tracklets": 31,
+ "max_hb455_dets_in_one_cluster": 14,
+ "min_cluster_size_with_all_hb455": 23,
+ "pure_hb455_cluster_in_heliolinc": false,
+ "in_link_purify_output": 0,
+ "subset_run_exit": 0,
+ "subset_accepted_clusters": 2,
+ "subset_log_lines": 1668,
+ "per_cluster_alone_outcomes": {
+  "rejected: rms still >1 arcsec (or time-duplicates) when the rejection budget ran out": 76,
+  "purified to rms<=1 arcsec": 8,
+  "rejected: fell below 3 nights or 6 detections during outlier removal": 5
+ },
+ "per_cluster_alone_outcomes_for_clusters_with_all_hb455_tracklets": {
+  "rejected: rms still >1 arcsec (or time-duplicates) when the rejection budget ran out": 29,
+  "purified to rms<=1 arcsec": 2
+ },
+ "first_fit_rms_arcsec_quantiles_min_med_max": [
+  23.638944,
+  52.176716,
+  178.302437
+ ],
+ "purified_clusters_final_hb455_dets": [
+  {
+   "heliolinc_cluster": 3424,
+   "final_n": 14.0,
+   "final_hb455": 5.0,
+   "final_top": "115840 (2003 UJ262)",
+   "final_top_n": 9.0
+  },
+  {
+   "heliolinc_cluster": 3663,
+   "final_n": 14.0,
+   "final_hb455": 5.0,
+   "final_top": "115840 (2003 UJ262)",
+   "final_top_n": 9.0
+  },
+  {
+   "heliolinc_cluster": 5009,
+   "final_n": 14.0,
+   "final_hb455": 5.0,
+   "final_top": "115840 (2003 UJ262)",
+   "final_top_n": 9.0
+  },
+  {
+   "heliolinc_cluster": 5446,
+   "final_n": 14.0,
+   "final_hb455": 5.0,
+   "final_top": "115840 (2003 UJ262)",
+   "final_top_n": 9.0
+  },
+  {
+   "heliolinc_cluster": 6094,
+   "final_n": 14.0,
+   "final_hb455": 5.0,
+   "final_top": "115840 (2003 UJ262)",
+   "final_top_n": 9.0
+  },
+  {
+   "heliolinc_cluster": 6941,
+   "final_n": 18.0,
+   "final_hb455": 0.0,
+   "final_top": "754945 (2016 VA9)",
+   "final_top_n": 18.0
+  },
+  {
+   "heliolinc_cluster": 7139,
+   "final_n": 14.0,
+   "final_hb455": 5.0,
+   "final_top": "115840 (2003 UJ262)",
+   "final_top_n": 9.0
+  },
+  {
+   "heliolinc_cluster": 7513,
+   "final_n": 14.0,
+   "final_hb455": 0.0,
+   "final_top": "115840 (2003 UJ262)",
+   "final_top_n": 14.0
+  }
+ ],
+ "synthetic_pure_hb455_cluster_through_link_purify": {
+  "seeded_from_heliolinc_cluster": 3663,
+  "log": [
+   "Fitting cluster 0 of 1: Best chi/N 0.007726, geodists 2.022722 and 2.025376 orbit a, e = 2.667663, 0.134917 astromrms = 0.087895 arcsec, dup=0",
+   "Accepted good cluster 1 with metric 5436.480904"
+  ]
+ }
+}

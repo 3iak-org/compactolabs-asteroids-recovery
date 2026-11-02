@@ -1,0 +1,27 @@
+Orbital elements:  L00285
+   Perihelion 2015 Dec 19.79976 +/- 73.7 TT = 19:11:39 (JD 2457376.29976)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5   Earth MOID: 0.9429      Find_Orb
+M 220.79877772 +/- 21               (J2000 ecliptic)
+n   0.23054202 +/- 0.00775          Peri.  156.30862 +/- 18
+a   2.63412254 +/- 0.059            Node   209.61928 +/- 0.18
+e   0.2649543 +/- 0.0971            Incl.   13.44093 +/- 3.3
+P   4.27518                H 18.14  G  0.15   U  9.6
+q 1.93620021 +/- 0.298    Q 3.33204487 +/- 0.183
+From 12 observations 2014 Apr. 23-26; mean residual 0".06
+# State vector (heliocentric equatorial J2000):
+#   -2.760760166700  -1.531522380352  -0.643283548903 AU
+#   +5.259818249515  -6.567584804893  -0.739186614848 mAU/day
+# MOIDs: Me  1.588847 Ve  1.221466 Ea  0.942905 Ma  0.537233
+# MOIDs: Ju  2.164974 Sa  6.179401 Ur 14.996148 Ne 26.958606
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:49:01 (JD 2461346.825712)
+# Full range of obs: 2014 Apr. 23-26 (12 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 966.5 meters (assuming 10% albedo)
+# Score: -0.131956
+#  $Name=L00285  $Ty=2015  $Tm=12  $Td=19.799761  $MA=220.79878
+#  $ecc=0.2649544  $Eqnx=2000.
+#  $a=2.6341225  $Peri=156.30863  $Node=209.61928  $Incl=13.44093
+#  $EpJD=2456772.500  $q=1.936200  $T=2457376.299762  $H=18.1
+# Sigmas avail: 1

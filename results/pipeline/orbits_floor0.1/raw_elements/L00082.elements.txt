@@ -1,0 +1,27 @@
+Orbital elements:  L00082
+   Perihelion 2012 May 25.73259 +/- 62.8 TT = 17:34:56 (JD 2456073.23259)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 150.00282725 +/- 10               (J2000 ecliptic)
+n   0.21451425 +/- 0.00576          Peri.   32.80667 +/- 7
+a   2.76374907 +/- 0.0495           Node    23.04908 +/- 1.8
+e   0.0917751 +/- 0.175             Incl.    3.56718 +/- 1.1
+P   4.59460                H 16.22  G  0.15   U  9.3
+q 2.51010551 +/- 0.528    Q 3.01739263 +/- 0.429
+From 15 observations 2014 Apr. 23-25; mean residual 0".03
+# State vector (heliocentric equatorial J2000):
+#   -2.571802495648  -1.386792448438  -0.628001106493 AU
+#   +4.498471020192  -7.461512761649  -3.879120901542 mAU/day
+# MOIDs: Me  2.196671 Ve  1.789469 Ea  1.521941 Ma  0.977028
+# MOIDs: Ju  2.275624 Sa  6.440458 Ur 15.391059 Ne 27.269880
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:44 (JD 2461346.825513)
+# Full range of obs: 2014 Apr. 23-25 (15 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 2345.1 meters (assuming 10% albedo)
+# Score: -0.234795
+#  $Name=L00082  $Ty=2012  $Tm=05  $Td=25.732594  $MA=150.00283
+#  $ecc=0.0917752  $Eqnx=2000.
+#  $a=2.7637491  $Peri=32.80668  $Node=23.04909  $Incl=3.56719
+#  $EpJD=2456772.500  $q=2.510106  $T=2456073.232594  $H=16.2
+# Sigmas avail: 1

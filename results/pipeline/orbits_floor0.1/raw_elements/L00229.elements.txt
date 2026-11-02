@@ -1,0 +1,27 @@
+Orbital elements:  L00229
+   Perihelion 2013 Dec 23.12270 +/- 786 TT =  2:56:40 (JD 2456649.62270)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M  24.44331389 +/- 150              (J2000 ecliptic)
+n   0.19892456 +/- 0.0016           Peri.  323.68718 +/- 160
+a   2.90632231 +/- 0.0156           Node   221.71795 +/- 1.1
+e   0.0220355 +/- 0.0321            Incl.    2.82723 +/- 0.34
+P   4.95468                H 17.03  G  0.15   U  8.7
+q 2.84227997 +/- 0.0789    Q 2.97036465 +/- 0.109
+From 14 observations 2014 Apr. 24-26 (46.7 hr); mean residual 0".04
+# State vector (heliocentric equatorial J2000):
+#   -2.443054375466  -1.332766101018  -0.606511970602 AU
+#   +5.198920364866  -8.336804830767  -3.071819415507 mAU/day
+# MOIDs: Me  2.404486 Ve  2.124662 Ea  1.842606 Ma  1.191834
+# MOIDs: Ju  1.989231 Sa  6.110893 Ur 15.442375 Ne 26.855176
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:58 (JD 2461346.825673)
+# Full range of obs: 2014 Apr. 24-26 (46.7 hr) (14 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 1617.3 meters (assuming 10% albedo)
+# Score: -0.228918
+#  $Name=L00229  $Ty=2013  $Tm=12  $Td=23.122695  $MA=24.44331
+#  $ecc=0.0220355  $Eqnx=2000.
+#  $a=2.9063223  $Peri=323.68718  $Node=221.71795  $Incl=2.82723
+#  $EpJD=2456772.500  $q=2.842280  $T=2456649.622696  $H=17.0
+# Sigmas avail: 1

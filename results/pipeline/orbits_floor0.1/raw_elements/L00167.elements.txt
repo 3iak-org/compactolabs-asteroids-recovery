@@ -1,0 +1,27 @@
+Orbital elements:  L00167
+   Perihelion 2016 Jun 17.39844 +/- 188 TT =  9:33:45 (JD 2457556.89844)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 189.09423301 +/- 43               (J2000 ecliptic)
+n   0.21788131 +/- 0.0032           Peri.  355.52679 +/- 38
+a   2.73520187 +/- 0.0267           Node    27.97652 +/- 0.40
+e   0.0700491 +/- 0.078             Incl.    7.62803 +/- 1.4
+P   4.52360                H 16.51  G  0.15   U  9.0
+q 2.54360344 +/- 0.238    Q 2.92680030 +/- 0.185
+From 18 observations 2014 Apr. 24-27; mean residual 0".05
+# State vector (heliocentric equatorial J2000):
+#   -2.496305508215  -1.388692514743  -0.627562366761 AU
+#   +5.105725548685  -6.967816896024  -4.421391321533 mAU/day
+# MOIDs: Me  2.196769 Ve  1.819270 Ea  1.546428 Ma  1.085055
+# MOIDs: Ju  2.404253 Sa  6.359783 Ur 15.386326 Ne 27.255794
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:52 (JD 2461346.825608)
+# Full range of obs: 2014 Apr. 24-27 (18 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 2051.0 meters (assuming 10% albedo)
+# Score: -0.126730
+#  $Name=L00167  $Ty=2016  $Tm=06  $Td=17.398441  $MA=189.09423
+#  $ecc=0.0700491  $Eqnx=2000.
+#  $a=2.7352019  $Peri=355.52680  $Node=27.97652  $Incl=7.62804
+#  $EpJD=2456772.500  $q=2.543603  $T=2457556.898442  $H=16.5
+# Sigmas avail: 1

@@ -1,0 +1,6 @@
+OpenOrb 99.73% intervals contain JPL in all 6 elements: 45/232 = 0.194 vs nominal >= 0.9838; P(X <= 45) = 10^-286.8; x 6 trials -> 10^-286.0
+OpenOrb 99.73% interval of i contains JPL: 45/232 = 0.194 vs nominal >= 0.9973; P(X <= 45) = 10^-inf; x 6 trials -> 10^-inf
+OpenOrb 99.73% interval of a contains JPL: 150/232 = 0.647 vs nominal >= 0.9973; P(X <= 150) = 10^-146.6; x 6 trials -> 10^-145.8
+find_orb per-element 3 sigma, all 6: 222/232 = 0.957 vs nominal >= 0.9838; P(X <= 222) = 10^-2.3; x 6 trials -> 10^-1.5
+find_orb 6-D 3 sigma (data-derived N): 179/232 = 0.772 vs nominal >= 0.9973; P(X <= 179) = 10^-83.4; x 6 trials -> 10^-82.6
+JPL inside F's 3-sigma likelihood region: 208/232 = 0.897 vs nominal >= 0.9973; P(X <= 208) = 10^-29.4; x 6 trials -> 10^-28.7

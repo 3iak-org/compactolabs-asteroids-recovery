@@ -1,0 +1,28 @@
+Orbital elements:  L00246
+   Perihelion 2014 Mar 30.20180 +/- 11.5 TT =  4:50:35 (JD 2456746.70180)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M   4.48282042 +/- 1.9              (J2000 ecliptic)
+n   0.17376486 +/- 0.00236          Peri.  172.81439 +/- 2.9
+a   3.18049510 +/- 0.0287           Node    31.30293 +/- 0.043
+e   0.2055888 +/- 0.00494           Incl.   15.40221 +/- 0.59
+P   5.67208                H 18.90  G  0.15   U  8.7
+q 2.52662081 +/- 0.0385    Q 3.83436939 +/- 0.0189
+From 17 observations 2014 Apr. 23-27; mean residual 0".07
+# State vector (heliocentric equatorial J2000):
+#   -2.166816704556  -1.199028181454  -0.516776884453 AU
+#   +5.692189500420  -7.855249262230  -6.840816654376 mAU/day
+# MOIDs: Me  2.093056 Ve  1.804848 Ea  1.523580 Ma  0.909602
+# MOIDs: Ju  1.121033 Sa  5.422796 Ur 15.670733 Ne 25.989974
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:57 (JD 2461346.825663)
+# Full range of obs: 2014 Apr. 23-27 (17 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Tisserand relative to Jupiter: 3.11129
+# Diameter 682.7 meters (assuming 10% albedo)
+# Score: -0.053881
+#  $Name=L00246  $Ty=2014  $Tm=03  $Td=30.201802  $MA=4.48282
+#  $ecc=0.2055888  $Eqnx=2000.
+#  $a=3.1804951  $Peri=172.81440  $Node=31.30294  $Incl=15.40222
+#  $EpJD=2456772.500  $q=2.526621  $T=2456746.701802  $H=18.9
+# Sigmas avail: 1

@@ -1,0 +1,27 @@
+Orbital elements:  L00178
+   Perihelion 2015 Feb 5.32232 +/- 178 TT =  7:44:08 (JD 2457058.82232)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 305.25903822 +/- 35               (J2000 ecliptic)
+n   0.19118649 +/- 0.00328          Peri.   37.58200 +/- 34
+a   2.98422275 +/- 0.0341           Node   235.43604 +/- 2.3
+e   0.0711275 +/- 0.0584            Incl.    0.36668 +/- 0.043
+P   5.15522                H 17.07  G  0.15   U  9.0
+q 2.77196220 +/- 0.142    Q 3.19648330 +/- 0.211
+From 14 observations 2014 Apr. 23-26; mean residual 0".04
+# State vector (heliocentric equatorial J2000):
+#   -2.454836368477  -1.365354992593  -0.600152969492 AU
+#   +5.892382291509  -7.818167503532  -3.322127248861 mAU/day
+# MOIDs: Me  2.309347 Ve  2.045008 Ea  1.755502 Ma  1.268431
+# MOIDs: Ju  1.860326 Sa  5.827391 Ur 15.237309 Ne 26.657912
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:53 (JD 2461346.825619)
+# Full range of obs: 2014 Apr. 23-26 (14 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 1587.5 meters (assuming 10% albedo)
+# Score: -0.192696
+#  $Name=L00178  $Ty=2015  $Tm=02  $Td=05.322320  $MA=305.25904
+#  $ecc=0.0711276  $Eqnx=2000.
+#  $a=2.9842228  $Peri=37.58200  $Node=235.43604  $Incl=0.36668
+#  $EpJD=2456772.500  $q=2.771962  $T=2457058.822321  $H=17.1
+# Sigmas avail: 1

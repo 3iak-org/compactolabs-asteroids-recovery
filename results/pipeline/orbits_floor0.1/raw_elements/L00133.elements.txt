@@ -1,0 +1,27 @@
+Orbital elements:  L00133
+   Perihelion 2012 Apr 21.33386 +/- 77 TT =  8:00:45 (JD 2456038.83386)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 160.13069674 +/- 15               (J2000 ecliptic)
+n   0.21826098 +/- 0.0027           Peri.   17.04277 +/- 11
+a   2.73202898 +/- 0.0226           Node    32.58003 +/- 0.26
+e   0.0494241 +/- 0.0898            Incl.    1.24684 +/- 0.23
+P   4.51573                H 17.88  G  0.15   U  8.8
+q 2.59700084 +/- 0.267    Q 2.86705712 +/- 0.222
+From 17 observations 2014 Apr. 23-26; mean residual 0".03
+# State vector (heliocentric equatorial J2000):
+#   -2.436437177699  -1.374173086762  -0.594583990820 AU
+#   +5.062061501001  -7.751289446095  -3.596009608421 mAU/day
+# MOIDs: Me  2.275827 Ve  1.874869 Ea  1.606326 Ma  1.043866
+# MOIDs: Ju  2.311485 Sa  6.383223 Ur 15.474800 Ne 27.215147
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:49 (JD 2461346.825570)
+# Full range of obs: 2014 Apr. 23-26 (17 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 1092.2 meters (assuming 10% albedo)
+# Score: -0.258564
+#  $Name=L00133  $Ty=2012  $Tm=04  $Td=21.333864  $MA=160.13070
+#  $ecc=0.0494241  $Eqnx=2000.
+#  $a=2.7320290  $Peri=17.04278  $Node=32.58003  $Incl=1.24684
+#  $EpJD=2456772.500  $q=2.597001  $T=2456038.833865  $H=17.9
+# Sigmas avail: 1

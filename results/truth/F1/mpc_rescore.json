@@ -1,0 +1,32 @@
+{
+ "linkages": 385,
+ "purity_1_first_score": 0.7844,
+ "pure_known": 302,
+ "added_by_designated_MPC_match": 0,
+ "purity_2K": 0.7844,
+ "added_by_ITF_match_ge90pct": 41,
+ "purity_2R_not_plan_definition": 0.8909,
+ "residue_n": 76,
+ "residue_verdicts": {
+  "itf_tracklets": 71,
+  "unmatched": 3,
+  "partial_match": 2
+ },
+ "residue_with_designated_match_any": 0,
+ "residue_itf_tracklets_per_linkage": {
+  "0": 3,
+  "1": 3,
+  "2": 24,
+  "3": 46
+ },
+ "residue_detections_matched_fraction": 0.8311,
+ "control_pure_known": {
+  "n": 20,
+  "designated_match": 3,
+  "unmatched": 17,
+  "other": {
+   "unmatched": 17,
+   "designated_object": 3
+  }
+ }
+}

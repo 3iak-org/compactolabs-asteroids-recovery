@@ -1,0 +1,27 @@
+Orbital elements:  L00342
+   Perihelion 2012 Oct 2.87756 +/- 207 TT = 21:03:41 (JD 2456203.37756)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 127.75263312 +/- 48               (J2000 ecliptic)
+n   0.22447301 +/- 0.0028           Peri.  221.54264 +/- 59
+a   2.68138978 +/- 0.0223           Node   213.41964 +/- 1.1
+e   0.1093048 +/- 0.258             Incl.    7.33477 +/- 4.4
+P   4.39076                H 18.47  G  0.15   U  9.1
+q 2.38830087 +/- 0.711    Q 2.97447868 +/- 0.669
+From 12 observations 2014 Apr. 25-27 (46.7 hr); mean residual 0".07
+# State vector (heliocentric equatorial J2000):
+#   -2.446062236482  -1.388836691689  -0.613360861323 AU
+#   +4.411928012837  -8.396453987795  -2.290606904404 mAU/day
+# MOIDs: Me  2.083571 Ve  1.670567 Ea  1.408063 Ma  0.861160
+# MOIDs: Ju  2.308416 Sa  6.633753 Ur 15.541733 Ne 27.277476
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:49:06 (JD 2461346.825770)
+# Full range of obs: 2014 Apr. 25-27 (46.7 hr) (12 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 833.1 meters (assuming 10% albedo)
+# Score: -0.169456
+#  $Name=L00342  $Ty=2012  $Tm=10  $Td=02.877558  $MA=127.75263
+#  $ecc=0.1093048  $Eqnx=2000.
+#  $a=2.6813898  $Peri=221.54264  $Node=213.41964  $Incl=7.33478
+#  $EpJD=2456772.500  $q=2.388301  $T=2456203.377558  $H=18.5
+# Sigmas avail: 1

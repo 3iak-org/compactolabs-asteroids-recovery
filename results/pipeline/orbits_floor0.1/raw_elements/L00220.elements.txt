@@ -1,0 +1,27 @@
+Orbital elements:  L00220
+   Perihelion 2012 Jun 5.22396 +/- 112 TT =  5:22:30 (JD 2456083.72396)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 160.46076153 +/- 20               (J2000 ecliptic)
+n   0.23296507 +/- 0.00832          Peri.   19.97347 +/- 7
+a   2.61582591 +/- 0.0623           Node    25.61327 +/- 1.7
+e   0.1503977 +/- 0.239             Incl.    5.31749 +/- 2.4
+P   4.23071                H 18.12  G  0.15   U  9.6
+q 2.22241163 +/- 0.677    Q 3.00924019 +/- 0.553
+From 15 observations 2014 Apr. 23-25; mean residual 0".05
+# State vector (heliocentric equatorial J2000):
+#   -2.566937423506  -1.399928205451  -0.634970358236 AU
+#   +4.357509701940  -7.056103921197  -3.987602581353 mAU/day
+# MOIDs: Me  1.903449 Ve  1.501423 Ea  1.231830 Ma  0.733138
+# MOIDs: Ju  2.391181 Sa  6.568949 Ur 15.403548 Ne 27.325338
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:57 (JD 2461346.825664)
+# Full range of obs: 2014 Apr. 23-25 (15 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 978.6 meters (assuming 10% albedo)
+# Score: -0.175597
+#  $Name=L00220  $Ty=2012  $Tm=06  $Td=05.223957  $MA=160.46076
+#  $ecc=0.1503977  $Eqnx=2000.
+#  $a=2.6158259  $Peri=19.97347  $Node=25.61328  $Incl=5.31749
+#  $EpJD=2456772.500  $q=2.222412  $T=2456083.723958  $H=18.1
+# Sigmas avail: 1

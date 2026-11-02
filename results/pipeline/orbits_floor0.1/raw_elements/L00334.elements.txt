@@ -1,0 +1,28 @@
+Orbital elements:  L00334
+   Perihelion 2014 Oct 28.75805 +/- 133 TT = 18:11:35 (JD 2456959.25805)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 327.71422586 +/- 22               (J2000 ecliptic)
+n   0.17287487 +/- 0.00165          Peri.  238.44530 +/- 18
+a   3.19140160 +/- 0.0204           Node    21.58596 +/- 2.7
+e   0.2082955 +/- 0.106             Incl.    0.78479 +/- 0.30
+P   5.70128                H 19.13  G  0.15   U  8.8
+q 2.52664681 +/- 0.339    Q 3.85615640 +/- 0.339
+From 14 observations 2014 Apr. 23-25; mean residual 0".06
+# State vector (heliocentric equatorial J2000):
+#   -2.282476479014  -1.289188231412  -0.565940728674 AU
+#   +7.188175422341  -7.953925973647  -3.609176037328 mAU/day
+# MOIDs: Me  2.060777 Ve  1.800291 Ea  1.511360 Ma  1.024899
+# MOIDs: Ju  1.213270 Sa  5.178332 Ur 14.917340 Ne 25.994318
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:49:05 (JD 2461346.825762)
+# Full range of obs: 2014 Apr. 23-25 (14 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Tisserand relative to Jupiter: 3.16224
+# Diameter 612.7 meters (assuming 10% albedo)
+# Score: -0.020589
+#  $Name=L00334  $Ty=2014  $Tm=10  $Td=28.758045  $MA=327.71423
+#  $ecc=0.2082956  $Eqnx=2000.
+#  $a=3.1914016  $Peri=238.44530  $Node=21.58597  $Incl=0.78480
+#  $EpJD=2456772.500  $q=2.526647  $T=2456959.258045  $H=19.1
+# Sigmas avail: 1

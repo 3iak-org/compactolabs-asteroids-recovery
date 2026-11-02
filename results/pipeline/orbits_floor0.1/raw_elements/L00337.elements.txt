@@ -1,0 +1,26 @@
+Orbital elements:  L00337
+   Perihelion 2016 Dec 24.38642 TT =  9:16:26 (JD 2457746.88642)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 180.16943693                      (J2000 ecliptic)
+n   0.18455774     Peri.    2.18359
+a   3.05525779     Node    28.09906
+e   0.0534665      Incl.    9.10732
+P   5.34038        H   18.64    G   0.15   q 2.89190361  Q 3.21861197
+From 7 observations 2014 Apr. 23-25; mean residual 0".07
+# State vector (heliocentric equatorial J2000):
+#   -2.775876526359  -1.486288933617  -0.667018437816 AU
+#   +4.671368964246  -6.696821505441  -4.511447853230 mAU/day
+# MOIDs: Me  2.551295 Ve  2.168449 Ea  1.896247 Ma  1.416097
+# MOIDs: Ju  2.053254 Sa  6.080567 Ur 15.104341 Ne 26.924173
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:49:06 (JD 2461346.825765)
+# Full range of obs: 2014 Apr. 23-25 (7 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 769.2 meters (assuming 10% albedo)
+# Score: -0.209859
+#  $Name=L00337  $Ty=2016  $Tm=12  $Td=24.386416  $MA=180.16944
+#  $ecc=0.0534666  $Eqnx=2000.
+#  $a=3.0552578  $Peri=2.18360  $Node=28.09906  $Incl=9.10732
+#  $EpJD=2456772.500  $q=2.891904  $T=2457746.886417  $H=18.6
+# Sigmas avail: 0

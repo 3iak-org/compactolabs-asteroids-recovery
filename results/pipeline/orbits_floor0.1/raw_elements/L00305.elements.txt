@@ -1,0 +1,27 @@
+Orbital elements:  L00305
+   Perihelion 2012 Aug 28.76145 +/- 142 TT = 18:16:28 (JD 2456168.26145)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 133.05796562 +/- 29               (J2000 ecliptic)
+n   0.22020767 +/- 0.00368          Peri.   42.10337 +/- 47
+a   2.71590402 +/- 0.0302           Node    28.58791 +/- 0.8
+e   0.0926346 +/- 0.308             Incl.   13.65960 +/- 9
+P   4.47581                H 18.87  G  0.15   U  9.1
+q 2.46431726 +/- 0.809    Q 2.96749078 +/- 0.869
+From 11 observations 2014 Apr. 23-25; mean residual 0".05
+# State vector (heliocentric equatorial J2000):
+#   -2.488677225778  -1.352834325241  -0.616850754504 AU
+#   +4.337761554573  -6.818422828505  -5.466776555410 mAU/day
+# MOIDs: Me  2.158318 Ve  1.755797 Ea  1.492235 Ma  0.977700
+# MOIDs: Ju  2.362186 Sa  6.627399 Ur 15.503836 Ne 27.277065
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:49:03 (JD 2461346.825734)
+# Full range of obs: 2014 Apr. 23-25 (11 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 690.6 meters (assuming 10% albedo)
+# Score: -0.156586
+#  $Name=L00305  $Ty=2012  $Tm=08  $Td=28.761445  $MA=133.05797
+#  $ecc=0.0926346  $Eqnx=2000.
+#  $a=2.7159040  $Peri=42.10338  $Node=28.58792  $Incl=13.65961
+#  $EpJD=2456772.500  $q=2.464317  $T=2456168.261445  $H=18.9
+# Sigmas avail: 1

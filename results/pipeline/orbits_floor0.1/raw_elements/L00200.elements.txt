@@ -1,0 +1,27 @@
+Orbital elements:  L00200
+   Perihelion 2016 Feb 1.88704 +/- 132 TT = 21:17:20 (JD 2457420.38704)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5   Earth MOID: 0.8269      Find_Orb
+M 195.58982090 +/- 48               (J2000 ecliptic)
+n   0.25376364 +/- 0.0238           Peri.    2.35341 +/- 28
+a   2.47086931 +/- 0.155            Node    19.00319 +/- 6
+e   0.2615531 +/- 0.34              Incl.    1.63783 +/- 1.1
+P   3.88396                H 16.33  G  0.15   U 10.3
+q 1.82460562 +/- 0.953    Q 3.11713299 +/- 0.644
+From 12 observations 2014 Apr. 24-27; mean residual 0".05
+# State vector (heliocentric equatorial J2000):
+#   -2.663516824775  -1.451659891648  -0.649197329916 AU
+#   +4.731685469567  -6.302175510920  -2.985721112218 mAU/day
+# MOIDs: Me  1.484813 Ve  1.101069 Ea  0.826885 Ma  0.393653
+# MOIDs: Ju  2.336979 Sa  6.409064 Ur 15.223567 Ne 27.181309
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:55 (JD 2461346.825643)
+# Full range of obs: 2014 Apr. 24-27 (12 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 2231.4 meters (assuming 10% albedo)
+# Score: -0.119366
+#  $Name=L00200  $Ty=2016  $Tm=02  $Td=01.887038  $MA=195.58982
+#  $ecc=0.2615532  $Eqnx=2000.
+#  $a=2.4708693  $Peri=2.35342  $Node=19.00320  $Incl=1.63784
+#  $EpJD=2456772.500  $q=1.824606  $T=2457420.387038  $H=16.3
+# Sigmas avail: 1

@@ -1,0 +1,27 @@
+Orbital elements:  L00093
+   Perihelion 2012 May 26.17293 +/- 240 TT =  4:09:00 (JD 2456073.67293)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 121.31685624 +/- 44               (J2000 ecliptic)
+n   0.17360068 +/- 0.00386          Peri.   51.54274 +/- 60
+a   3.18250014 +/- 0.0472           Node    28.69493 +/- 0.59
+e   0.1003355 +/- 0.256             Incl.   15.93980 +/- 8
+P   5.67744                H 16.98  G  0.15   U  9.2
+q 2.86318208 +/- 0.855    Q 3.50181819 +/- 0.763
+From 15 observations 2014 Apr. 23-25; mean residual 0".03
+# State vector (heliocentric equatorial J2000):
+#   -2.898897598553  -1.563403834900  -0.713736441793 AU
+#   +3.827153005125  -6.218617104600  -5.414188019094 mAU/day
+# MOIDs: Me  2.559635 Ve  2.163108 Ea  1.905308 Ma  1.379142
+# MOIDs: Ju  1.908603 Sa  6.279139 Ur 15.057231 Ne 26.798356
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:45 (JD 2461346.825525)
+# Full range of obs: 2014 Apr. 23-25 (15 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 1648.2 meters (assuming 10% albedo)
+# Score: -0.196978
+#  $Name=L00093  $Ty=2012  $Tm=05  $Td=26.172926  $MA=121.31686
+#  $ecc=0.1003356  $Eqnx=2000.
+#  $a=3.1825001  $Peri=51.54274  $Node=28.69494  $Incl=15.93980
+#  $EpJD=2456772.500  $q=2.863182  $T=2456073.672927  $H=17.0
+# Sigmas avail: 1

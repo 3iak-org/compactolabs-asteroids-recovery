@@ -1,0 +1,27 @@
+Orbital elements:  L00153
+   Perihelion 2015 Aug 1.41729 +/- 81.9 TT = 10:00:53 (JD 2457235.91729)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 255.17066541 +/- 20               (J2000 ecliptic)
+n   0.22620937 +/- 0.00403          Peri.  121.12508 +/- 18
+a   2.66765082 +/- 0.0317           Node   213.60488 +/- 0.39
+e   0.1861664 +/- 0.0196            Incl.   11.51809 +/- 1.4
+P   4.35706                H 18.28  G  0.15   U  9.2
+q 2.17102371 +/- 0.0658    Q 3.16427792 +/- 0.0531
+From 12 observations 2014 Apr. 24-26 (46.7 hr); mean residual 0".03
+# State vector (heliocentric equatorial J2000):
+#   -2.467053023020  -1.340949259577  -0.612018901450 AU
+#   +6.232345507060  -7.412026192247  -1.107850660903 mAU/day
+# MOIDs: Me  1.791307 Ve  1.470983 Ea  1.187752 Ma  0.845300
+# MOIDs: Ju  2.353910 Sa  6.114417 Ur 15.183251 Ne 27.003281
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:51 (JD 2461346.825592)
+# Full range of obs: 2014 Apr. 24-26 (46.7 hr) (12 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 908.0 meters (assuming 10% albedo)
+# Score: -0.209561
+#  $Name=L00153  $Ty=2015  $Tm=08  $Td=01.417286  $MA=255.17067
+#  $ecc=0.1861665  $Eqnx=2000.
+#  $a=2.6676508  $Peri=121.12509  $Node=213.60489  $Incl=11.51809
+#  $EpJD=2456772.500  $q=2.171024  $T=2457235.917286  $H=18.3
+# Sigmas avail: 1

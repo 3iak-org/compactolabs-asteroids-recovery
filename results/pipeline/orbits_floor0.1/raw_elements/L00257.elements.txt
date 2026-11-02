@@ -1,0 +1,27 @@
+Orbital elements:  L00257
+   Perihelion 2016 Mar 21.85630 +/- 35.1 TT = 20:33:04 (JD 2457469.35630)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5   Earth MOID: 0.9659      Find_Orb
+M 200.61732796 +/- 12               (J2000 ecliptic)
+n   0.22871669 +/- 0.00619          Peri.  108.26432 +/- 12
+a   2.64811881 +/- 0.0478           Node   270.21171 +/- 3.0
+e   0.2582524 +/- 0.0788            Incl.    0.76764 +/- 0.042
+P   4.30929                H 17.56  G  0.15   U  9.4
+q 1.96423562 +/- 0.244    Q 3.33200199 +/- 0.149
+From 16 observations 2014 Apr. 23-26; mean residual 0".06
+# State vector (heliocentric equatorial J2000):
+#   -2.828086044474  -1.551981099444  -0.714258913433 AU
+#   +4.760542837132  -6.159943468084  -2.601501504661 mAU/day
+# MOIDs: Me  1.622211 Ve  1.241278 Ea  0.965866 Ma  0.539915
+# MOIDs: Ju  2.126979 Sa  6.183250 Ur 15.000763 Ne 26.961432
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:58 (JD 2461346.825674)
+# Full range of obs: 2014 Apr. 23-26 (16 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 1262.6 meters (assuming 10% albedo)
+# Score: -0.085079
+#  $Name=L00257  $Ty=2016  $Tm=03  $Td=21.856297  $MA=200.61733
+#  $ecc=0.2582525  $Eqnx=2000.
+#  $a=2.6481188  $Peri=108.26432  $Node=270.21171  $Incl=0.76765
+#  $EpJD=2456772.500  $q=1.964236  $T=2457469.356298  $H=17.6
+# Sigmas avail: 1

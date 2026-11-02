@@ -1,0 +1,27 @@
+Orbital elements:  L00351
+   Perihelion 2015 Mar 24.76312 +/- 198 TT = 18:18:53 (JD 2457106.26312)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5   Earth MOID: 0.9133      Find_Orb
+M 257.85528595 +/- 59               (J2000 ecliptic)
+n   0.30603954 +/- 0.00359          Peri.  118.91744 +/- 54
+a   2.18080926 +/- 0.0171           Node   207.40960 +/- 0.6
+e   0.1176144 +/- 0.0162            Incl.    2.25436 +/- 0.7
+P   3.22052                H 19.93  G  0.15   U  9.3
+q 1.92431468 +/- 0.0221    Q 2.43730385 +/- 0.0534
+From 9 observations 2014 Apr. 24-26 (46.7 hr); mean residual 0".06
+# State vector (heliocentric equatorial J2000):
+#   -1.928899324549  -1.087135177405  -0.464402231430 AU
+#   +6.890919546260  -8.287861864788  -3.120205770782 mAU/day
+# MOIDs: Me  1.509849 Ve  1.200967 Ea  0.913283 Ma  0.550652
+# MOIDs: Ju  2.821976 Sa  6.665866 Ur 15.867003 Ne 27.571514
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:49:07 (JD 2461346.825779)
+# Full range of obs: 2014 Apr. 24-26 (46.7 hr) (9 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 424.0 meters (assuming 10% albedo)
+# Score: -0.212086
+#  $Name=L00351  $Ty=2015  $Tm=03  $Td=24.763122  $MA=257.85529
+#  $ecc=0.1176144  $Eqnx=2000.
+#  $a=2.1808093  $Peri=118.91744  $Node=207.40961  $Incl=2.25436
+#  $EpJD=2456772.500  $q=1.924315  $T=2457106.263122  $H=19.9
+# Sigmas avail: 1

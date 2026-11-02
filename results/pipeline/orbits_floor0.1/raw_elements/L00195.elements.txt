@@ -1,0 +1,28 @@
+Orbital elements:  L00195
+   Perihelion 2015 Aug 28.78140 +/- 172 TT = 18:45:13 (JD 2457263.28140)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 263.33880129 +/- 42               (J2000 ecliptic)
+n   0.19695367 +/- 0.0176           Peri.   83.78661 +/- 51
+a   2.92567891 +/- 0.175            Node   252.15137 +/- 9
+e   0.2739010 +/- 0.0962            Incl.    0.89883 +/- 0.21
+P   5.00426                H 18.35  G  0.15   U 10.1
+q 2.12433241 +/- 0.404    Q 3.72702542 +/- 0.102
+From 15 observations 2014 Apr. 23-25; mean residual 0".04
+# State vector (heliocentric equatorial J2000):
+#   -2.770184946971  -1.486192834112  -0.680867575345 AU
+#   +6.479889833780  -5.914318146140  -2.425201099620 mAU/day
+# MOIDs: Me  1.728388 Ve  1.399537 Ea  1.114433 Ma  0.747205
+# MOIDs: Ju  1.659369 Sa  5.494813 Ur 14.573315 Ne 26.404479
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:55 (JD 2461346.825638)
+# Full range of obs: 2014 Apr. 23-25 (15 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Tisserand relative to Jupiter: 3.22066
+# Diameter 877.3 meters (assuming 10% albedo)
+# Score: -0.124388
+#  $Name=L00195  $Ty=2015  $Tm=08  $Td=28.781400  $MA=263.33880
+#  $ecc=0.2739010  $Eqnx=2000.
+#  $a=2.9256789  $Peri=83.78662  $Node=252.15138  $Incl=0.89884
+#  $EpJD=2456772.500  $q=2.124332  $T=2457263.281401  $H=18.4
+# Sigmas avail: 1

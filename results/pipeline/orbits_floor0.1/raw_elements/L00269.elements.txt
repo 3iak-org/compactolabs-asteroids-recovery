@@ -1,0 +1,27 @@
+Orbital elements:  L00269
+   Perihelion 2013 Jul 12.58565 +/- 127 TT = 14:03:20 (JD 2456486.08565)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M  61.65822434 +/- 23               (J2000 ecliptic)
+n   0.21527631 +/- 0.0127           Peri.  103.54723 +/- 35
+a   2.75722297 +/- 0.108            Node    26.76473 +/- 0.8
+e   0.1775022 +/- 0.0685            Incl.    7.27049 +/- 1.9
+P   4.57834                H 18.83  G  0.15   U  9.9
+q 2.26780965 +/- 0.0998    Q 3.24663628 +/- 0.316
+From 15 observations 2014 Apr. 23-27; mean residual 0".07
+# State vector (heliocentric equatorial J2000):
+#   -2.216090686453  -1.236738529497  -0.566264383093 AU
+#   +4.047511913278  -8.715416966696  -5.285884909781 mAU/day
+# MOIDs: Me  1.929502 Ve  1.552324 Ea  1.295532 Ma  0.634377
+# MOIDs: Ju  1.844393 Sa  6.480065 Ur 15.842083 Ne 26.799293
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:59 (JD 2461346.825687)
+# Full range of obs: 2014 Apr. 23-27 (15 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 704.0 meters (assuming 10% albedo)
+# Score: -0.129407
+#  $Name=L00269  $Ty=2013  $Tm=07  $Td=12.585651  $MA=61.65822
+#  $ecc=0.1775023  $Eqnx=2000.
+#  $a=2.7572230  $Peri=103.54723  $Node=26.76474  $Incl=7.27050
+#  $EpJD=2456772.500  $q=2.267810  $T=2456486.085651  $H=18.8
+# Sigmas avail: 1

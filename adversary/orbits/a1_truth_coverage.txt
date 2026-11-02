@@ -1,0 +1,77 @@
+linkages with OpenOrb fit + converged elliptic find_orb + JPL reference: 273
+
+[the 7 [C]] n=7
+  OpenOrb 99.73% (oorb.csv) contains JPL, per element: {'a': 7, 'e': 7, 'i': 7, 'node': 7, 'argperi': 7, 'M': 7, 'q': 7}; all 6: 7/7
+  OpenOrb 99.73% (my recompute) all 6: 7/7
+  find_orb |z|<=3, per element: {'a': 7, 'e': 7, 'i': 7, 'node': 7, 'argperi': 7, 'M': 7}; all 6: 7/7
+  find_orb 6-D D2<=20.06 (raw solve, PD covariances only): 4/7; floored 1e-14: 4/7; 1e-12: 4/7; 1e-10: 5/7; 1e-8: 7/7
+
+[agree (5)] n=5
+  OpenOrb 99.73% (oorb.csv) contains JPL, per element: {'a': 5, 'e': 5, 'i': 5, 'node': 5, 'argperi': 5, 'M': 5, 'q': 5}; all 6: 5/5
+  OpenOrb 99.73% (my recompute) all 6: 5/5
+  find_orb |z|<=3, per element: {'a': 5, 'e': 5, 'i': 5, 'node': 5, 'argperi': 5, 'M': 5}; all 6: 5/5
+  find_orb 6-D D2<=20.06 (raw solve, PD covariances only): 4/5; floored 1e-14: 4/5; 1e-12: 4/5; 1e-10: 4/5; 1e-8: 5/5
+
+[agree-weak] n=32
+  OpenOrb 99.73% (oorb.csv) contains JPL, per element: {'a': 18, 'e': 3, 'i': 2, 'node': 2, 'argperi': 11, 'M': 3, 'q': 9}; all 6: 2/32
+  OpenOrb 99.73% (my recompute) all 6: 2/32
+  find_orb |z|<=3, per element: {'a': 31, 'e': 32, 'i': 32, 'node': 32, 'argperi': 29, 'M': 30}; all 6: 28/32
+  find_orb 6-D D2<=20.06 (raw solve, PD covariances only): 0/2; floored 1e-14: 8/32; 1e-12: 24/32; 1e-10: 31/32; 1e-8: 32/32
+
+[disagree-width] n=234
+  OpenOrb 99.73% (oorb.csv) contains JPL, per element: {'a': 153, 'e': 63, 'i': 54, 'node': 54, 'argperi': 82, 'M': 80, 'q': 84}; all 6: 54/234
+  OpenOrb 99.73% (my recompute) all 6: 53/234
+  find_orb |z|<=3, per element: {'a': 233, 'e': 232, 'i': 234, 'node': 234, 'argperi': 230, 'M': 229}; all 6: 226/234
+  find_orb 6-D D2<=20.06 (raw solve, PD covariances only): 166/234; floored 1e-14: 166/234; 1e-12: 182/234; 1e-10: 233/234; 1e-8: 234/234
+
+[disagree-centre] n=2
+  OpenOrb 99.73% (oorb.csv) contains JPL, per element: {'a': 2, 'e': 0, 'i': 0, 'node': 0, 'argperi': 0, 'M': 0, 'q': 0}; all 6: 0/2
+  OpenOrb 99.73% (my recompute) all 6: 0/2
+  find_orb |z|<=3, per element: {'a': 1, 'e': 1, 'i': 1, 'node': 1, 'argperi': 0, 'M': 1}; all 6: 0/2
+  find_orb 6-D D2<=20.06 (raw solve, PD covariances only): 0/2; floored 1e-14: 0/2; 1e-12: 0/2; 1e-10: 1/2; 1e-8: 1/2
+
+[all] n=273
+  OpenOrb 99.73% (oorb.csv) contains JPL, per element: {'a': 178, 'e': 71, 'i': 61, 'node': 61, 'argperi': 98, 'M': 88, 'q': 98}; all 6: 61/273
+  OpenOrb 99.73% (my recompute) all 6: 60/273
+  find_orb |z|<=3, per element: {'a': 270, 'e': 270, 'i': 272, 'node': 272, 'argperi': 264, 'M': 265}; all 6: 259/273
+  find_orb 6-D D2<=20.06 (raw solve, PD covariances only): 170/243; floored 1e-14: 178/273; 1e-12: 210/273; 1e-10: 269/273; 1e-8: 272/273
+
+[all pure_known] n=269
+  OpenOrb 99.73% (oorb.csv) contains JPL, per element: {'a': 174, 'e': 70, 'i': 60, 'node': 60, 'argperi': 97, 'M': 87, 'q': 97}; all 6: 60/269
+  OpenOrb 99.73% (my recompute) all 6: 59/269
+  find_orb |z|<=3, per element: {'a': 267, 'e': 267, 'i': 269, 'node': 269, 'argperi': 263, 'M': 262}; all 6: 258/269
+  find_orb 6-D D2<=20.06 (raw solve, PD covariances only): 169/240; floored 1e-14: 177/269; 1e-12: 209/269; 1e-10: 266/269; 1e-8: 269/269
+
+[JPL condition code <= 5 (good truth)] n=232
+  OpenOrb 99.73% (oorb.csv) contains JPL, per element: {'a': 150, 'e': 54, 'i': 45, 'node': 45, 'argperi': 82, 'M': 67, 'q': 76}; all 6: 45/232
+  OpenOrb 99.73% (my recompute) all 6: 44/232
+  find_orb |z|<=3, per element: {'a': 230, 'e': 229, 'i': 231, 'node': 231, 'argperi': 225, 'M': 226}; all 6: 222/232
+  find_orb 6-D D2<=20.06 (raw solve, PD covariances only): 157/204; floored 1e-14: 165/232; 1e-12: 194/232; 1e-10: 231/232; 1e-8: 231/232
+
+[JPL condition code <= 5, agree+agree-weak] n=31
+  OpenOrb 99.73% (oorb.csv) contains JPL, per element: {'a': 17, 'e': 4, 'i': 3, 'node': 3, 'argperi': 12, 'M': 4, 'q': 9}; all 6: 3/31
+  OpenOrb 99.73% (my recompute) all 6: 3/31
+  find_orb |z|<=3, per element: {'a': 30, 'e': 31, 'i': 31, 'node': 31, 'argperi': 29, 'M': 29}; all 6: 28/31
+  find_orb 6-D D2<=20.06 (raw solve, PD covariances only): 3/3; floored 1e-14: 11/31; 1e-12: 27/31; 1e-10: 31/31; 1e-8: 31/31
+
+[JPL condition code >= 6 (short-arc truth)] n=41
+  OpenOrb 99.73% (oorb.csv) contains JPL, per element: {'a': 28, 'e': 17, 'i': 16, 'node': 16, 'argperi': 16, 'M': 21, 'q': 22}; all 6: 16/41
+  OpenOrb 99.73% (my recompute) all 6: 16/41
+  find_orb |z|<=3, per element: {'a': 40, 'e': 41, 'i': 41, 'node': 41, 'argperi': 39, 'M': 39}; all 6: 37/41
+  find_orb 6-D D2<=20.06 (raw solve, PD covariances only): 13/39; floored 1e-14: 13/41; 1e-12: 16/41; 1e-10: 38/41; 1e-8: 41/41
+
+per-linkage, the 7:
+linkage_id    verdict              object  jpl_cc  jpl_arc_d  sbdb_sigma_a    SBDB_verdict  SBDB_dchi2    a_jpl  oo_lo_a  oo_hi_a  fo_minus_jpl_a  fo_sigma_a  fo_max_abs_z  oo_all6_in  fo_all6_in_3sig  D2_raw_nbody  D2_raw_2body  D2_floor1e-14_nbody  min_eig_over_max
+    L00075      agree 667726 (2011 SH102)       0       5676  1.721000e-08           agree     1.56663 2.332427 2.305139 2.359167       -0.003778     0.00762      0.566101        True             True      2.739803      2.742655             2.739756      2.312355e-11
+    L00129      agree         (2014 GM95)       2       7269  1.020000e-06           agree     6.24626 2.553033 2.519223 2.597157        0.000347     0.00964      0.378479        True             True     11.128562     11.140675            11.128533      1.341701e-11
+    L00138      agree        (2014 HN594)       9          2           NaN disagree-centre    91.15130 2.390360 2.365847 2.465537        0.014430     0.01180      1.837202        True             True    136.932325    136.935362           136.932132      2.835768e-11
+    L00233      agree        (2014 HQ364)       9          4  2.235300e-01           agree     4.96139 2.304322 2.244846 2.382483        0.002957     0.01790      0.178484        True             True      7.851024      7.854328             7.851022      2.419191e-11
+    L00242 agree-weak        (2014 HF613)       9          2           NaN disagree-centre   192.38100 2.214282 2.092686 2.875852       -0.043842     0.03670      1.194599        True             True    268.229560    268.234768           268.230520      1.150319e-11
+    L00246 agree-weak        (2014 HB274)       9          5  1.091700e-01           agree    19.97720 3.174587 3.105387 3.914151        0.005908     0.02870      0.285296        True             True     23.997413     24.002566            23.997360      1.252631e-11
+    L00282      agree 890621 (2014 HJ127)       0       6316  2.433200e-08           agree     8.51464 2.551761 2.529544 2.702636        0.003917     0.00914      0.447654        True             True     12.518350     12.518201            12.518351      2.760144e-11
+  7: element a: OpenOrb in [True, True, True, True, True, True, True]
+  7: element e: OpenOrb in [True, True, True, True, True, True, True]
+  7: element i: OpenOrb in [True, True, True, True, True, True, True]
+  7: element node: OpenOrb in [True, True, True, True, True, True, True]
+  7: element argperi: OpenOrb in [True, True, True, True, True, True, True]
+  7: element M: OpenOrb in [True, True, True, True, True, True, True]

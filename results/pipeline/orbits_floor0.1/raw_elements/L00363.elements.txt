@@ -1,0 +1,27 @@
+Orbital elements:  L00363
+   Perihelion 2012 Nov 11.08246 +/- 78.2 TT =  1:58:44 (JD 2456242.58246)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 124.57516871 +/- 18               (J2000 ecliptic)
+n   0.23508406 +/- 0.00041          Peri.  208.14449 +/- 25
+a   2.60008327 +/- 0.00303          Node   228.36569 +/- 5.5
+e   0.1154613 +/- 0.195             Incl.    1.71335 +/- 0.6
+P   4.19258                H 17.68  G  0.15   U  8.1
+q 2.29987407 +/- 0.509    Q 2.90029247 +/- 0.506
+From 13 observations 2014 Apr. 24-27; mean residual 0".07
+# State vector (heliocentric equatorial J2000):
+#   -2.390130827621  -1.313466073887  -0.596456731153 AU
+#   +4.338940709805  -8.278317772663  -3.290494369528 mAU/day
+# MOIDs: Me  1.993212 Ve  1.579397 Ea  1.314892 Ma  0.730036
+# MOIDs: Ju  2.324888 Sa  6.702468 Ur 15.625381 Ne 27.324728
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:49:08 (JD 2461346.825791)
+# Full range of obs: 2014 Apr. 24-27 (13 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 1197.9 meters (assuming 10% albedo)
+# Score: -0.210747
+#  $Name=L00363  $Ty=2012  $Tm=11  $Td=11.082456  $MA=124.57517
+#  $ecc=0.1154614  $Eqnx=2000.
+#  $a=2.6000833  $Peri=208.14450  $Node=228.36569  $Incl=1.71335
+#  $EpJD=2456772.500  $q=2.299874  $T=2456242.582457  $H=17.7
+# Sigmas avail: 1

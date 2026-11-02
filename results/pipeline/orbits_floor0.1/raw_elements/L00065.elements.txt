@@ -1,0 +1,27 @@
+Orbital elements:  L00065
+   Perihelion 2011 Oct 27.27580 +/- 148 TT =  6:37:09 (JD 2455861.77580)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 160.57901882 +/- 22               (J2000 ecliptic)
+n   0.17632014 +/- 0.00497          Peri.  193.49102 +/- 16
+a   3.14969209 +/- 0.0592           Node   213.81591 +/- 0.47
+e   0.0981660 +/- 0.103             Incl.    8.82190 +/- 1.5
+P   5.58988                H 16.23  G  0.15   U  9.3
+q 2.84049925 +/- 0.379    Q 3.45888493 +/- 0.261
+From 14 observations 2014 Apr. 24-26 (46.7 hr); mean residual 0".02
+# State vector (heliocentric equatorial J2000):
+#   -2.943956777859  -1.630571337732  -0.732862940432 AU
+#   +4.289906864854  -7.503449208347  -1.782128946296 mAU/day
+# MOIDs: Me  2.521796 Ve  2.117610 Ea  1.850138 Ma  1.354895
+# MOIDs: Ju  1.935306 Sa  6.092020 Ur 14.948129 Ne 26.869284
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:42 (JD 2461346.825493)
+# Full range of obs: 2014 Apr. 24-26 (46.7 hr) (14 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 2329.1 meters (assuming 10% albedo)
+# Score: -0.253770
+#  $Name=L00065  $Ty=2011  $Tm=10  $Td=27.275800  $MA=160.57902
+#  $ecc=0.0981661  $Eqnx=2000.
+#  $a=3.1496921  $Peri=193.49103  $Node=213.81592  $Incl=8.82191
+#  $EpJD=2456772.500  $q=2.840499  $T=2455861.775800  $H=16.2
+# Sigmas avail: 1

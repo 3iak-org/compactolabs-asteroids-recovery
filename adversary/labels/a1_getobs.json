@@ -1,0 +1,12 @@
+{
+ "recovered": 305,
+ "conf_rows": 305,
+ "conf_set_equal_recovered": true,
+ "our_detections": 4457,
+ "matched": 4211,
+ "frac": 0.9448,
+ "objects_full": 204,
+ "objects_partial": 100,
+ "objects_none": 1,
+ "objects_without_W84_in_window": []
+}

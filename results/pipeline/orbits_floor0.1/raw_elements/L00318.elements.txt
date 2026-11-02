@@ -1,0 +1,27 @@
+Orbital elements:  L00318
+   Perihelion 2014 May 12.84664 +/- 5.72 TT = 20:19:09 (JD 2456790.34664)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5   Earth MOID: 0.7194      Find_Orb
+M 354.35097546 +/- 2.0              (J2000 ecliptic)
+n   0.31653152 +/- 0.0162           Peri.    4.70555 +/- 2.8
+a   2.13234792 +/- 0.0726           Node   215.81676 +/- 0.29
+e   0.1899920 +/- 0.00162           Incl.    3.52234 +/- 0.33
+P   3.11377                H 22.32  G  0.15   U 10.0
+q 1.72721878 +/- 0.0592    Q 2.53747706 +/- 0.0863
+From 10 observations 2014 Apr. 23-25; mean residual 0".06
+# State vector (heliocentric equatorial J2000):
+#   -1.465912344948  -0.840473566654  -0.371942736858 AU
+#   +7.837851766426 -11.245800667104  -3.921743139104 mAU/day
+# MOIDs: Me  1.275800 Ve  1.004414 Ea  0.719353 Ma  0.134432
+# MOIDs: Ju  2.431207 Sa  6.584071 Ur 16.381119 Ne 27.275267
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:49:04 (JD 2461346.825746)
+# Full range of obs: 2014 Apr. 23-25 (10 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 141.5 meters (assuming 10% albedo)
+# Score: -0.109690
+#  $Name=L00318  $Ty=2014  $Tm=05  $Td=12.846641  $MA=354.35098
+#  $ecc=0.1899920  $Eqnx=2000.
+#  $a=2.1323479  $Peri=4.70555  $Node=215.81676  $Incl=3.52234
+#  $EpJD=2456772.500  $q=1.727219  $T=2456790.346641  $H=22.3
+# Sigmas avail: 1

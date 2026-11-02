@@ -1,0 +1,27 @@
+Orbital elements:  L00142
+   Perihelion 2015 Jul 15.39341 +/- 812 TT =  9:26:30 (JD 2457218.89341)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 282.43495012 +/- 140              (J2000 ecliptic)
+n   0.17375939 +/- 0.00603          Peri.  280.69950 +/- 130
+a   3.18056186 +/- 0.0736           Node    11.66434 +/- 2.6
+e   0.0343535 +/- 0.0596            Incl.    0.65708 +/- 0.11
+P   5.67226                H 16.49  G  0.15   U  9.4
+q 3.07129820 +/- 0.119    Q 3.28982552 +/- 0.266
+From 11 observations 2014 Apr. 23-27; mean residual 0".03
+# State vector (heliocentric equatorial J2000):
+#   -2.711444587955  -1.485310114499  -0.656990313343 AU
+#   +5.265966628974  -7.438799396260  -3.338230349918 mAU/day
+# MOIDs: Me  2.615363 Ve  2.343599 Ea  2.054883 Ma  1.560542
+# MOIDs: Ju  1.765060 Sa  5.740657 Ur 15.041379 Ne 26.575998
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:50 (JD 2461346.825580)
+# Full range of obs: 2014 Apr. 23-27 (11 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 2066.6 meters (assuming 10% albedo)
+# Score: -0.216570
+#  $Name=L00142  $Ty=2015  $Tm=07  $Td=15.393408  $MA=282.43495
+#  $ecc=0.0343536  $Eqnx=2000.
+#  $a=3.1805619  $Peri=280.69951  $Node=11.66435  $Incl=0.65708
+#  $EpJD=2456772.500  $q=3.071298  $T=2457218.893409  $H=16.5
+# Sigmas avail: 1

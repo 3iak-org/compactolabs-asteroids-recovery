@@ -1,0 +1,91 @@
+rows: 344; max |f_raw - f_in_check| = 2.96e-03
+negative-eigenvalue covariances: 41 of 344 compared rows (of 379 in jsonl: 42)
+negative-eigenvalue covariance NOT among compared rows: L00314: my_status=fitted, F_verdict=one-failed, SBDB_verdict=no-orbit, F_flags=nan
+neg-eig rows by verdict: {'agree-weak': 41}
+neg-eig rows without F-cov-not-PD flag: []
+
+[agree(5)] n=5
+  min_eig/max range 1.34e-11 .. 2.84e-11; corr min eig range 5.84e-11 .. 1.68e-10
+  f_raw             : f_in range 0.906 .. 0.968, median 0.959; pass(>=0.9) 5/5
+  f_floor1e-14      : f_in range 0.906 .. 0.968, median 0.959; pass(>=0.9) 5/5
+  f_floor1e-12      : f_in range 0.906 .. 0.968, median 0.959; pass(>=0.9) 5/5
+  f_floor1e-10      : f_in range 0.929 .. 0.995, median 0.981; pass(>=0.9) 5/5
+  f_floor1e-08      : f_in range 0.937 .. 0.998, median 0.995; pass(>=0.9) 5/5
+  f_corrfloor1e-14  : f_in range 0.906 .. 0.968, median 0.959; pass(>=0.9) 5/5
+  f_corrfloor1e-12  : f_in range 0.906 .. 0.968, median 0.959; pass(>=0.9) 5/5
+  f_corrfloor1e-10  : f_in range 0.910 .. 0.976, median 0.970; pass(>=0.9) 5/5
+  f_corrfloor1e-08  : f_in range 0.910 .. 0.978, median 0.971; pass(>=0.9) 5/5
+  perturbed draws: frac PD range 1.00 .. 1.00; raw f_in over all draws 0.906 .. 0.968; rows whose pass/fail flips in some draw (raw): 0; floor1e-14 f_in over draws 0.906 .. 0.968
+
+[agree-weak PD (L00242,L00246)] n=2
+  min_eig/max range 1.15e-11 .. 1.25e-11; corr min eig range 3.84e-11 .. 8.74e-11
+  f_raw             : f_in range 0.960 .. 0.961, median 0.961; pass(>=0.9) 2/2
+  f_floor1e-14      : f_in range 0.960 .. 0.961, median 0.961; pass(>=0.9) 2/2
+  f_floor1e-12      : f_in range 0.960 .. 0.961, median 0.961; pass(>=0.9) 2/2
+  f_floor1e-10      : f_in range 0.972 .. 0.981, median 0.976; pass(>=0.9) 2/2
+  f_floor1e-08      : f_in range 0.972 .. 0.983, median 0.978; pass(>=0.9) 2/2
+  f_corrfloor1e-14  : f_in range 0.960 .. 0.961, median 0.961; pass(>=0.9) 2/2
+  f_corrfloor1e-12  : f_in range 0.960 .. 0.961, median 0.961; pass(>=0.9) 2/2
+  f_corrfloor1e-10  : f_in range 0.965 .. 0.972, median 0.968; pass(>=0.9) 2/2
+  f_corrfloor1e-08  : f_in range 0.965 .. 0.972, median 0.969; pass(>=0.9) 2/2
+  perturbed draws: frac PD range 1.00 .. 1.00; raw f_in over all draws 0.954 .. 0.965; rows whose pass/fail flips in some draw (raw): 0; floor1e-14 f_in over draws 0.954 .. 0.965
+
+[agree-weak non-PD (41)] n=41
+  min_eig/max range -1.45e-12 .. -3.16e-15; corr min eig range -4.07e-12 .. -9.51e-15
+  f_raw             : f_in range 1.000 .. 1.000, median 1.000; pass(>=0.9) 41/41
+  f_floor1e-14      : f_in range 0.000 .. 0.025, median 0.000; pass(>=0.9) 0/41
+  f_floor1e-12      : f_in range 0.000 .. 0.284, median 0.000; pass(>=0.9) 0/41
+  f_floor1e-10      : f_in range 0.000 .. 0.997, median 0.000; pass(>=0.9) 1/41
+  f_floor1e-08      : f_in range 0.000 .. 1.000, median 0.112; pass(>=0.9) 10/41
+  f_corrfloor1e-14  : f_in range 0.000 .. 0.042, median 0.000; pass(>=0.9) 0/41
+  f_corrfloor1e-12  : f_in range 0.000 .. 0.347, median 0.000; pass(>=0.9) 0/41
+  f_corrfloor1e-10  : f_in range 0.000 .. 0.966, median 0.000; pass(>=0.9) 1/41
+  f_corrfloor1e-08  : f_in range 0.000 .. 0.996, median 0.000; pass(>=0.9) 1/41
+  perturbed draws: frac PD range 0.05 .. 0.53; raw f_in over all draws 0.000 .. 1.000; rows whose pass/fail flips in some draw (raw): 41; floor1e-14 f_in over draws 0.000 .. 0.239
+
+[disagree-width] n=294
+  min_eig/max range 8.50e-15 .. 8.10e-12; corr min eig range 2.46e-14 .. 4.90e-11
+  f_raw             : f_in range 0.000 .. 0.660, median 0.000; pass(>=0.9) 0/294
+  f_floor1e-14      : f_in range 0.000 .. 0.660, median 0.000; pass(>=0.9) 0/294
+  f_floor1e-12      : f_in range 0.000 .. 0.660, median 0.000; pass(>=0.9) 0/294
+  f_floor1e-10      : f_in range 0.000 .. 0.972, median 0.000; pass(>=0.9) 2/294
+  f_floor1e-08      : f_in range 0.000 .. 1.000, median 0.153; pass(>=0.9) 12/294
+  f_corrfloor1e-14  : f_in range 0.000 .. 0.660, median 0.000; pass(>=0.9) 0/294
+  f_corrfloor1e-12  : f_in range 0.000 .. 0.660, median 0.000; pass(>=0.9) 0/294
+  f_corrfloor1e-10  : f_in range 0.000 .. 0.922, median 0.000; pass(>=0.9) 1/294
+  f_corrfloor1e-08  : f_in range 0.000 .. 0.986, median 0.000; pass(>=0.9) 2/294
+  perturbed draws: frac PD range 0.46 .. 1.00; raw f_in over all draws 0.000 .. 1.000; rows whose pass/fail flips in some draw (raw): 157; floor1e-14 f_in over draws 0.000 .. 0.661
+
+[disagree-centre] n=2
+  min_eig/max range 1.92e-13 .. 7.60e-12; corr min eig range 1.72e-12 .. 4.73e-11
+  f_raw             : f_in range 0.372 .. 0.905, median 0.638; pass(>=0.9) 1/2
+  f_floor1e-14      : f_in range 0.372 .. 0.905, median 0.638; pass(>=0.9) 1/2
+  f_floor1e-12      : f_in range 0.529 .. 0.905, median 0.717; pass(>=0.9) 1/2
+  f_floor1e-10      : f_in range 0.997 .. 1.000, median 0.999; pass(>=0.9) 2/2
+  f_floor1e-08      : f_in range 0.998 .. 1.000, median 0.999; pass(>=0.9) 2/2
+  f_corrfloor1e-14  : f_in range 0.372 .. 0.905, median 0.638; pass(>=0.9) 1/2
+  f_corrfloor1e-12  : f_in range 0.715 .. 0.905, median 0.810; pass(>=0.9) 1/2
+  f_corrfloor1e-10  : f_in range 0.991 .. 1.000, median 0.995; pass(>=0.9) 2/2
+  f_corrfloor1e-08  : f_in range 0.993 .. 1.000, median 0.996; pass(>=0.9) 2/2
+  perturbed draws: frac PD range 0.78 .. 1.00; raw f_in over all draws 0.020 .. 1.000; rows whose pass/fail flips in some draw (raw): 2; floor1e-14 f_in over draws 0.020 .. 0.917
+
+the 7:
+linkage_id    verdict  f_in_check    f_raw  min_eig_over_max  corr_min_eig  f_floor1e-10  f_floor1e-08  f_corrfloor1e-10  f_corrfloor1e-08  pert_frac_PD  pert_f_raw_min  pert_f_raw_max  pert_frac_pass_raw
+    L00075      agree    0.962473 0.962473      2.312355e-11  1.314123e-10      0.995085      0.997555          0.976270          0.977533           1.0        0.961543        0.963908                 1.0
+    L00129      agree    0.905805 0.905805      1.341701e-11  5.842273e-11      0.929227      0.936935          0.909564          0.909564           1.0        0.905805        0.905819                 1.0
+    L00138      agree    0.939431 0.939431      2.835768e-11  1.623029e-10      0.971004      0.995364          0.958766          0.961827           1.0        0.938470        0.939532                 1.0
+    L00233      agree    0.967673 0.967773      2.419191e-11  1.439402e-10      0.993906      0.997262          0.975531          0.977093           1.0        0.964475        0.968054                 1.0
+    L00242 agree-weak    0.961256 0.961256      1.150319e-11  3.837357e-11      0.980633      0.983220          0.971936          0.971936           1.0        0.953923        0.965162                 1.0
+    L00246 agree-weak    0.960049 0.960049      1.252631e-11  8.743818e-11      0.971930      0.972284          0.964643          0.965178           1.0        0.958455        0.960049                 1.0
+    L00282      agree    0.959130 0.959130      2.760144e-11  1.679106e-10      0.980646      0.986464          0.969506          0.971026           1.0        0.959130        0.959130                 1.0
+
+T2-pass counts among T1-pass rows under each variant (check: 49 pass incl. 41 artefacts):
+  f_raw             : T2 pass 48/342
+  f_floor1e-14      : T2 pass 7/342
+  f_floor1e-12      : T2 pass 7/342
+  f_floor1e-10      : T2 pass 10/342
+  f_floor1e-08      : T2 pass 29/342
+  f_corrfloor1e-14  : T2 pass 7/342
+  f_corrfloor1e-12  : T2 pass 7/342
+  f_corrfloor1e-10  : T2 pass 9/342
+  f_corrfloor1e-08  : T2 pass 10/342

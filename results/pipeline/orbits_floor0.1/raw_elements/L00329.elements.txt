@@ -1,0 +1,27 @@
+Orbital elements:  L00329
+   Perihelion 2015 Mar 7.22389 +/- 1380 TT =  5:22:24 (JD 2457088.72389)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 298.23777209 +/- 270              (J2000 ecliptic)
+n   0.19531170 +/- 0.019            Peri.  244.52538 +/- 260
+a   2.94205328 +/- 0.191            Node    36.63978 +/- 5.0
+e   0.0777360 +/- 0.288             Incl.    2.10710 +/- 2.1
+P   5.04633                H 19.29  G  0.15   U 10.3
+q 2.71334954 +/- 0.671    Q 3.17075703 +/- 1.05
+From 10 observations 2014 Apr. 23-25; mean residual 0".06
+# State vector (heliocentric equatorial J2000):
+#   -2.436153422390  -1.358098430956  -0.577998333837 AU
+#   +5.974940748847  -7.598478888548  -3.709137249464 mAU/day
+# MOIDs: Me  2.253064 Ve  1.985811 Ea  1.697547 Ma  1.233867
+# MOIDs: Ju  1.915561 Sa  5.859553 Ur 15.244065 Ne 26.704045
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:49:05 (JD 2461346.825757)
+# Full range of obs: 2014 Apr. 23-25 (10 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 571.0 meters (assuming 10% albedo)
+# Score: -0.178991
+#  $Name=L00329  $Ty=2015  $Tm=03  $Td=07.223893  $MA=298.23777
+#  $ecc=0.0777361  $Eqnx=2000.
+#  $a=2.9420533  $Peri=244.52539  $Node=36.63979  $Incl=2.10711
+#  $EpJD=2456772.500  $q=2.713350  $T=2457088.723894  $H=19.3
+# Sigmas avail: 1

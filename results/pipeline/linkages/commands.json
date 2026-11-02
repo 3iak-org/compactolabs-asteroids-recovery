@@ -1,0 +1,40 @@
+[
+ {
+  "step": "make_tracklets",
+  "cmd": "nice -n 10 ~/dev/projects/asteroids/.envs/pipeline/bin/make_tracklets -dets dets.csv -imgs imgs.txt -outimgs outimgs.txt -pairdets pairdets.csv -tracklets tracklets.csv -trk2det trk2det.csv -colformat colformat.txt -imrad 1.2 -maxtime 1.5 -mintime 0.03 -maxGCR 0.5 -mintrkpts 2 -max_netl 2 -minvel 0.0 -maxvel 1.5 -minarc 1.0 -earth ~/dev/projects/.sessions/asteroids/comp-recovery/results/pipeline/config/earth/earth_helio_ecl_2014mar-jun.csv -obscode ~/dev/projects/asteroids/.envs/pipeline/testdata/heliolinx-aux-03e3411/ObsCodesNew.txt",
+  "exit": 0,
+  "seconds": 0.6
+ },
+ {
+  "step": "heliolinc",
+  "cmd": "nice -n 10 ~/dev/projects/asteroids/.envs/pipeline/bin/heliolinc -imgs outimgs.txt -pairdets pairdets.csv -tracklets tracklets.csv -trk2det trk2det.csv -obspos ~/dev/projects/.sessions/asteroids/comp-recovery/results/pipeline/config/earth/earth_helio_ecl_2014mar-jun.csv -heliodist ~/dev/projects/asteroids/.envs/pipeline/testdata/heliolinx-aux-03e3411/radhypo_mb02a.txt -clustrad 100000.0 -npt 3 -minobsnights 3 -mintimespan 1.0 -mingeodist 0.1 -maxgeodist 100.0 -geologstep 1.5 -use_univar 0 -outsum sum.csv -clust2det clust2det.csv",
+  "exit": 0,
+  "seconds": 7.7
+ },
+ {
+  "step": "link_purify",
+  "cmd": "nice -n 10 ~/dev/projects/asteroids/.envs/pipeline/bin/link_purify -imgs outimgs.txt -pairdet pairdets.csv -lflist lflist -maxrms 100000.0 -outsum LPsum.csv -clust2det LPclust2det.csv",
+  "exit": 0,
+  "seconds": 181.7
+ },
+ {
+  "file": "pairdets.csv",
+  "data_lines": 28513
+ },
+ {
+  "file": "tracklets.csv",
+  "data_lines": 27070
+ },
+ {
+  "file": "sum.csv",
+  "data_lines": 8093
+ },
+ {
+  "file": "LPsum.csv",
+  "data_lines": 385
+ },
+ {
+  "file": "LPclust2det.csv",
+  "data_lines": 5482
+ }
+]

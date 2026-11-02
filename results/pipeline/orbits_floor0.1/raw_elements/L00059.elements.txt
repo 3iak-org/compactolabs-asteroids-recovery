@@ -1,0 +1,27 @@
+Orbital elements:  L00059
+   Perihelion 2012 Nov 19.47038 +/- 126 TT = 11:17:20 (JD 2456250.97038)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 110.42987689 +/- 27               (J2000 ecliptic)
+n   0.21174229 +/- 0.00152          Peri.  233.55426 +/- 33
+a   2.78781730 +/- 0.0134           Node   215.05836 +/- 0.9
+e   0.1209677 +/- 0.111             Incl.    3.14274 +/- 0.8
+P   4.65475                H 17.32  G  0.15   U  8.7
+q 2.45058131 +/- 0.319    Q 3.12505329 +/- 0.296
+From 15 observations 2014 Apr. 23-25; mean residual 0".02
+# State vector (heliocentric equatorial J2000):
+#   -2.511397711790  -1.396325144466  -0.616932633511 AU
+#   +4.126548132839  -8.308498820537  -3.027900040237 mAU/day
+# MOIDs: Me  2.144595 Ve  1.732303 Ea  1.468282 Ma  0.867913
+# MOIDs: Ju  2.073458 Sa  6.573454 Ur 15.493822 Ne 27.063765
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:42 (JD 2461346.825486)
+# Full range of obs: 2014 Apr. 23-25 (15 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 1410.4 meters (assuming 10% albedo)
+# Score: -0.252832
+#  $Name=L00059  $Ty=2012  $Tm=11  $Td=19.470381  $MA=110.42988
+#  $ecc=0.1209678  $Eqnx=2000.
+#  $a=2.7878173  $Peri=233.55426  $Node=215.05837  $Incl=3.14275
+#  $EpJD=2456772.500  $q=2.450581  $T=2456250.970381  $H=17.3
+# Sigmas avail: 1

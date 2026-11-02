@@ -1,0 +1,7 @@
+roundtrip kep->cart->kep, 306 JPL orbits, max abs err: {'a': np.float64(1.4210854715202004e-14), 'e': np.float64(1.4183099139586375e-14), 'i': np.float64(1.7124635043330727e-12), 'node': np.float64(5.684341886080802e-14), 'argperi': np.float64(2.4726887204451486e-12), 'M': np.float64(2.5011104298755527e-12)}
+2-body +30 d / -30 d round trip, max |dr| au, |dv| au/d: (8.881784197001252e-16, 2.6020852139652106e-18)
+2-body 30 d vs analytic M advance, max |dM| deg: 1.389821591146756e-11
+find_orb elements@56772 -> 2-body -> covar epoch vs state_vect: n, median, max |dr| au: (378, 3.565965618516142e-09, 7.031771721210692e-09)
+my weighted 0.135/50/99.865% of a,e,i vs oorb.csv, 60 linkages: median, max rel diff: (0.002395844385220822, 0.3190976558754131)
+n-body minus 2-body position after dt (dt, median, max au), 40 JPL orbits: [(1.0, 2.4386915300972003e-09, 3.1880286950799676e-09), (2.0, 9.73887164862676e-09, 1.2684103978934122e-08)]
+n-body 2 d round trip max |dr| au: 4.440892098500626e-16

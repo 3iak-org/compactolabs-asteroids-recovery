@@ -1,0 +1,26 @@
+Orbital elements:  L00261
+   Perihelion 2011 Jun 16.50236 TT = 12:03:23 (JD 2455729.00236)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 179.99311824                      (J2000 ecliptic)
+n   0.17249020     Peri.    0.74905
+a   3.19614467     Node    29.86711
+e   0.0070292      Incl.    8.49604
+P   5.71399        H   18.16    G   0.15   q 3.17367806  Q 3.21861128
+From 8 observations 2014 Apr. 24-26 (46.7 hr); mean residual 0".05
+# State vector (heliocentric equatorial J2000):
+#   -2.770353681084  -1.500810055609  -0.657395048603 AU
+#   +4.812847414200  -6.899859736435  -4.529903998245 mAU/day
+# MOIDs: Me  2.743770 Ve  2.449088 Ea  2.176284 Ma  1.556488
+# MOIDs: Ju  1.777578 Sa  5.891174 Ur 15.079628 Ne 26.644054
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:58 (JD 2461346.825678)
+# Full range of obs: 2014 Apr. 24-26 (46.7 hr) (8 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 959.7 meters (assuming 10% albedo)
+# Score: -0.179246
+#  $Name=L00261  $Ty=2011  $Tm=06  $Td=16.502360  $MA=179.99312
+#  $ecc=0.0070293  $Eqnx=2000.
+#  $a=3.1961447  $Peri=0.74905  $Node=29.86711  $Incl=8.49605
+#  $EpJD=2456772.500  $q=3.173678  $T=2455729.002360  $H=18.2
+# Sigmas avail: 0

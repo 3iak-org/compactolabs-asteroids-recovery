@@ -1,0 +1,27 @@
+Orbital elements:  L00297
+   Perihelion 2015 Jun 18.80445 +/- 126 TT = 19:18:24 (JD 2457192.30445)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 265.40142141 +/- 29               (J2000 ecliptic)
+n   0.22533962 +/- 0.0035           Peri.  300.20120 +/- 27
+a   2.67451066 +/- 0.0277           Node    20.88171 +/- 1.1
+e   0.1379607 +/- 0.0057            Incl.    3.18201 +/- 0.48
+P   4.37388                H 18.21  G  0.15   U  9.1
+q 2.30553303 +/- 0.0356    Q 3.04348829 +/- 0.0246
+From 18 observations 2014 Apr. 23-27; mean residual 0".08
+# State vector (heliocentric equatorial J2000):
+#   -2.357122185429  -1.294337642611  -0.590790024732 AU
+#   +6.404981565592  -7.067747704148  -3.651933851789 mAU/day
+# MOIDs: Me  1.882179 Ve  1.577381 Ea  1.294436 Ma  0.917580
+# MOIDs: Ju  2.243529 Sa  6.065799 Ur 15.277770 Ne 26.983517
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:49:02 (JD 2461346.825725)
+# Full range of obs: 2014 Apr. 23-27 (18 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 938.5 meters (assuming 10% albedo)
+# Score: -0.151878
+#  $Name=L00297  $Ty=2015  $Tm=06  $Td=18.804449  $MA=265.40142
+#  $ecc=0.1379608  $Eqnx=2000.
+#  $a=2.6745107  $Peri=300.20120  $Node=20.88172  $Incl=3.18201
+#  $EpJD=2456772.500  $q=2.305533  $T=2457192.304449  $H=18.2
+# Sigmas avail: 1

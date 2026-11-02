@@ -1,0 +1,104 @@
+linkage_id,n_det,n_matched,n_designated,n_itf,n_unmatched,top_designation,top_designation_count,n_designations,itf_tracklets,n_itf_tracklets,final_class,top_object,is_control,mpc_verdict
+L00001,15,0,0,0,15,,0,0,,0,pure_known,132389 (2002 GJ90),True,unmatched
+L00034,14,0,0,0,14,,0,0,,0,pure_known,469863 (2005 UH25),True,unmatched
+L00040,14,0,0,0,14,,0,0,,0,pure_known,210937 (2001 TH184),True,unmatched
+L00048,19,0,0,0,19,,0,0,,0,pure_known,353587 (2011 TK2),True,unmatched
+L00049,15,0,0,0,15,,0,0,,0,pure_known,741225 (2005 TG31),True,unmatched
+L00056,14,0,0,0,14,,0,0,,0,pure_known,302245 (2001 WC104),True,unmatched
+L00080,17,0,0,0,17,,0,0,,0,pure_known,474982 (2005 TS102),True,unmatched
+L00101,15,15,0,15,0,,0,0,N024865;N051869;N127366,3,residue,,False,itf_tracklets
+L00104,12,12,12,0,0,2012 YR25,12,1,,0,pure_known,(2012 YR25),True,designated_object
+L00118,13,13,0,13,0,,0,0,N024574;N051654;N127019,3,residue,,False,itf_tracklets
+L00128,15,0,0,0,15,,0,0,,0,pure_known,393944 (2005 UR172),True,unmatched
+L00132,15,0,0,0,15,,0,0,,0,pure_known,587087 (2005 TP35),True,unmatched
+L00133,17,10,10,0,7,2015 PY133,10,1,,0,pure_known,(2015 PY133),True,designated_object
+L00134,16,0,0,0,16,,0,0,,0,pure_known,287377 (2002 VW12),True,unmatched
+L00135,19,0,0,0,19,,0,0,,0,pure_known,394073 (2005 YN168),True,unmatched
+L00140,15,15,0,15,0,,0,0,N024854;N051846;N127321,3,residue,,False,itf_tracklets
+L00143,19,18,18,0,1,2013 AQ140,18,1,,0,pure_known,(2013 AQ140),True,designated_object
+L00145,14,14,0,14,0,,0,0,N024740;N051773;N127189,3,residue,,False,itf_tracklets
+L00146,15,15,0,15,0,,0,0,N024724;N051743;N127188,3,residue,,False,itf_tracklets
+L00150,8,4,0,4,4,,0,0,N127230,1,residue,,False,itf_tracklets
+L00157,17,0,0,0,17,,0,0,,0,residue,,False,unmatched
+L00161,13,0,0,0,13,,0,0,,0,pure_known,551114 (2012 WM11),True,unmatched
+L00163,15,0,0,0,15,,0,0,,0,pure_known,(2014 HB624),True,unmatched
+L00166,14,10,0,10,4,,0,0,N024984;N051945,2,residue,,False,itf_tracklets
+L00175,14,10,0,10,4,,0,0,N024985;N127445,2,residue,,False,itf_tracklets
+L00178,14,0,0,0,14,,0,0,,0,pure_known,480592 (2015 MJ85),True,unmatched
+L00180,19,14,0,14,5,,0,0,N024736;N051772;N127204,3,residue,,False,itf_tracklets
+L00181,13,12,0,12,1,,0,0,N024538;N051414;N126965,3,residue,,False,itf_tracklets
+L00186,14,14,0,14,0,,0,0,N024862;N051866;N127339,3,residue,,False,itf_tracklets
+L00188,15,14,0,14,1,,0,0,N024838;N051856;N127309,3,residue,,False,itf_tracklets
+L00203,12,12,0,12,0,,0,0,N024553;N051389;N126955,3,residue,,False,itf_tracklets
+L00206,13,12,0,12,1,,0,0,N024863;N051875;N127337,3,residue,,False,itf_tracklets
+L00215,14,14,0,14,0,,0,0,N024704;N051727;N127167,3,residue,,False,itf_tracklets
+L00225,12,9,0,9,3,,0,0,N024800;N127236,2,residue,,False,itf_tracklets
+L00226,14,13,0,13,1,,0,0,N024650;N051670;N127061,3,residue,,False,itf_tracklets
+L00228,19,0,0,0,19,,0,0,,0,known_with_outlier_detection,56170 Rolandovillazon (1999 FK6),False,unmatched
+L00235,13,10,0,10,3,,0,0,N024861;N127350,2,residue,,False,itf_tracklets
+L00237,12,8,0,8,4,,0,0,N090105;N127470,2,residue,,False,itf_tracklets
+L00239,19,13,0,13,6,,0,0,N024974;N051933;N127472,3,residue,,False,itf_tracklets
+L00243,14,0,0,0,14,,0,0,,0,pure_known,494459 (2016 VQ9),True,unmatched
+L00249,13,13,0,13,0,,0,0,N024723;N051740;N127199,3,residue,,False,itf_tracklets
+L00251,14,14,0,14,0,,0,0,N024707;N051713;N127157,3,residue,,False,itf_tracklets
+L00252,18,15,0,15,3,,0,0,N024591;N051494;N127003,3,residue,,False,itf_tracklets
+L00253,15,14,0,14,1,,0,0,N024645;N051685;N127114,3,residue,,False,itf_tracklets
+L00254,13,9,0,9,4,,0,0,N024949;N127420,2,residue,,False,itf_tracklets
+L00255,13,13,0,13,0,,0,0,N024706;N051735;N127174,3,residue,,False,itf_tracklets
+L00258,11,9,0,9,2,,0,0,N051818;N127259,2,residue,,False,itf_tracklets
+L00259,12,9,0,9,3,,0,0,N024689;N127131,2,residue,,False,itf_tracklets
+L00261,8,6,0,6,2,,0,0,N024621;N127089,2,residue,,False,itf_tracklets
+L00264,13,13,0,13,0,,0,0,N024853;N051877;N127313,3,residue,,False,itf_tracklets
+L00265,12,12,0,12,0,,0,0,N024646;N051682;N127069,3,residue,,False,itf_tracklets
+L00266,14,14,0,14,0,,0,0,N024592;N051581;N127043,3,residue,,False,itf_tracklets
+L00267,15,15,0,15,0,,0,0,N024879;N051862;N127368,3,residue,,False,itf_tracklets
+L00269,15,9,0,9,6,,0,0,N051833;N127285,2,residue,,False,itf_tracklets
+L00270,11,8,0,8,3,,0,0,N090072;N127358,2,residue,,False,itf_tracklets
+L00272,14,13,0,13,1,,0,0,N024578;N051554;N127012,3,residue,,False,itf_tracklets
+L00275,14,14,0,14,0,,0,0,N024717;N051729;N127175,3,residue,,False,itf_tracklets
+L00276,18,15,0,15,3,,0,0,N024886;N051890;N127382,3,residue,,False,itf_tracklets
+L00280,21,0,0,0,21,,0,0,,0,residue,,False,unmatched
+L00287,12,10,0,10,2,,0,0,N024599;N051650,2,residue,,False,itf_tracklets
+L00288,12,9,0,9,3,,0,0,N051599;N127037,2,residue,,False,itf_tracklets
+L00289,15,15,0,15,0,,0,0,N024839;N051878;N127306,3,residue,,False,itf_tracklets
+L00295,11,11,0,11,0,,0,0,N024629;N051665;N127051,3,residue,,False,itf_tracklets
+L00302,15,15,0,15,0,,0,0,N024539;N051375;N126954,3,residue,,False,itf_tracklets
+L00305,11,11,0,11,0,,0,0,N024587;N051647;N127047,3,residue,,False,itf_tracklets
+L00307,12,10,0,10,2,,0,0,N024781;N051803;N127243,3,residue,,False,itf_tracklets
+L00312,10,8,0,8,2,,0,0,N024605;N127078,2,residue,,False,itf_tracklets
+L00314,9,2,0,2,7,,0,0,N024944,1,residue,,False,partial_match
+L00317,12,7,0,7,5,,0,0,N024967;N090104,2,residue,,False,itf_tracklets
+L00321,14,14,0,14,0,,0,0,N024966;N051930;N127460,3,residue,,False,itf_tracklets
+L00328,14,14,0,14,0,,0,0,N024836;N051871;N127319,3,residue,,False,itf_tracklets
+L00329,10,10,0,10,0,,0,0,N024888;N051879;N127361,3,residue,,False,itf_tracklets
+L00330,10,6,0,6,4,,0,0,N024652;N127066,2,residue,,False,itf_tracklets
+L00331,12,9,0,9,3,,0,0,N024720;N127155,2,residue,,False,itf_tracklets
+L00332,13,13,0,13,0,,0,0,N051814;N090050;N127294,3,residue,,False,itf_tracklets
+L00334,14,14,0,14,0,,0,0,N024978;N051941;N127473,3,residue,,False,itf_tracklets
+L00335,14,13,0,13,1,,0,0,N024656;N051684;N127081,3,residue,,False,itf_tracklets
+L00337,7,5,0,5,2,,0,0,N024544;N051470;N126946,3,artifact,,False,itf_tracklets
+L00338,12,9,0,9,3,,0,0,N024840;N051854,2,residue,,False,itf_tracklets
+L00341,11,11,0,11,0,,0,0,N024613;N051657;N127073,3,residue,,False,itf_tracklets
+L00342,12,5,0,5,7,,0,0,N025082,1,residue,,False,partial_match
+L00343,13,13,0,13,0,,0,0,N024588;N051559;N127025,3,residue,,False,itf_tracklets
+L00344,12,9,0,9,3,,0,0,N024905;N127407,2,residue,,False,itf_tracklets
+L00345,12,12,0,12,0,,0,0,N024867;N051885;N127341,3,residue,,False,itf_tracklets
+L00347,10,0,0,0,10,,0,0,,0,residue,,False,unmatched
+L00353,12,12,0,12,0,,0,0,N024676;N051708;N127143,3,residue,,False,itf_tracklets
+L00354,13,13,0,13,0,,0,0,N024883;N051872;N127353,3,residue,,False,itf_tracklets
+L00356,9,7,0,7,2,,0,0,N051754;N127202,2,residue,,False,itf_tracklets
+L00357,11,0,0,0,11,,0,0,,0,pure_known,634484 (2011 SK295),True,unmatched
+L00359,14,0,0,0,14,,0,0,,0,pure_known,(2014 HS632),True,unmatched
+L00360,12,12,0,12,0,,0,0,N024803;N051808;N127270,3,residue,,False,itf_tracklets
+L00362,12,10,0,10,2,,0,0,N024885;N127377,2,residue,,False,itf_tracklets
+L00369,13,0,0,0,13,,0,0,,0,known_with_outlier_detection,394829 (2008 SH144),False,unmatched
+L00370,11,11,0,11,0,,0,0,N024895;N051852;N127326,3,residue,,False,itf_tracklets
+L00371,13,10,0,10,3,,0,0,N024988;N127461,2,residue,,False,itf_tracklets
+L00372,15,14,0,14,1,,0,0,N024642;N051628;N127075,3,residue,,False,itf_tracklets
+L00374,11,11,0,11,0,,0,0,N024627;N051689;N127087,3,residue,,False,itf_tracklets
+L00375,12,10,0,10,2,,0,0,N024965;N051908,2,residue,,False,itf_tracklets
+L00380,8,6,0,6,2,,0,0,N024796;N051786,2,residue,,False,itf_tracklets
+L00381,11,0,0,0,11,,0,0,,0,known_with_outlier_detection,304217 (2006 QH142),False,unmatched
+L00383,14,14,5,9,0,2015 PA360,5,1,N024637;N127053,2,mislink_known_plus_other,(2015 PA360),False,itf_tracklets
+L00384,13,5,0,5,8,,0,0,N127106,1,mislink_known_plus_other,693986 (2015 PE18),False,partial_match
+L00385,9,9,2,7,0,2015 PY133,2,1,N024996;N127489,2,mislink_known_plus_other,(2015 PY133),False,itf_tracklets

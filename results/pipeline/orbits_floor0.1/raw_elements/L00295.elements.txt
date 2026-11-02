@@ -1,0 +1,27 @@
+Orbital elements:  L00295
+   Perihelion 2014 Apr 23.39561 +/- 312 TT =  9:29:41 (JD 2456770.89561)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M   0.34554849 +/- 60               (J2000 ecliptic)
+n   0.21537735 +/- 0.00452          Peri.  357.08565 +/- 70
+a   2.75636051 +/- 0.0385           Node   213.51624 +/- 1.2
+e   0.0674111 +/- 0.152             Incl.    1.68955 +/- 0.7
+P   4.57619                H 19.85  G  0.15   U  9.3
+q 2.57055115 +/- 0.455    Q 2.94216987 +/- 0.378
+From 11 observations 2014 Apr. 23-25; mean residual 0".05
+# State vector (heliocentric equatorial J2000):
+#   -2.203407741793  -1.213338789400  -0.529675845065 AU
+#   +5.702077590715  -8.846232922424  -3.479438435409 mAU/day
+# MOIDs: Me  2.124068 Ve  1.848953 Ea  1.564903 Ma  0.944029
+# MOIDs: Ju  2.015956 Sa  6.160220 Ur 15.665008 Ne 26.874055
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:49:02 (JD 2461346.825723)
+# Full range of obs: 2014 Apr. 23-25 (11 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 439.9 meters (assuming 10% albedo)
+# Score: -0.238965
+#  $Name=L00295  $Ty=2014  $Tm=04  $Td=23.395613  $MA=0.34555
+#  $ecc=0.0674111  $Eqnx=2000.
+#  $a=2.7563605  $Peri=357.08566  $Node=213.51625  $Incl=1.68956
+#  $EpJD=2456772.500  $q=2.570551  $T=2456770.895614  $H=19.9
+# Sigmas avail: 1

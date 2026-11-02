@@ -1,0 +1,27 @@
+Orbital elements:  L00347
+   Perihelion 2014 Nov 2.30955 +/- 112 TT =  7:25:45 (JD 2456963.80955)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5   Earth MOID: 0.8519      Find_Orb
+M 305.44522765 +/- 27               (J2000 ecliptic)
+n   0.28516492 +/- 0.0213           Peri.  295.10433 +/- 18
+a   2.28597765 +/- 0.114            Node   350.08059 +/- 9
+e   0.1825914 +/- 0.0327            Incl.    0.17980 +/- 0.06
+P   3.45627                H 21.06  G  0.15   U 10.2
+q 1.86857764 +/- 0.162    Q 2.70337766 +/- 0.0804
+From 10 observations 2014 Apr. 23-25; mean residual 0".07
+# State vector (heliocentric equatorial J2000):
+#   -1.795200393138  -1.002726698448  -0.439481810709 AU
+#   +8.064339725925  -8.546904264296  -3.732208378473 mAU/day
+# MOIDs: Me  1.412861 Ve  1.141247 Ea  0.851890 Ma  0.418250
+# MOIDs: Ju  2.435716 Sa  6.326465 Ur 15.776634 Ne 27.199382
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:49:06 (JD 2461346.825775)
+# Full range of obs: 2014 Apr. 23-25 (10 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 252.9 meters (assuming 10% albedo)
+# Score: -0.106588
+#  $Name=L00347  $Ty=2014  $Tm=11  $Td=02.309548  $MA=305.44523
+#  $ecc=0.1825915  $Eqnx=2000.
+#  $a=2.2859777  $Peri=295.10433  $Node=350.08059  $Incl=0.17981
+#  $EpJD=2456772.500  $q=1.868578  $T=2456963.809548  $H=21.1
+# Sigmas avail: 1

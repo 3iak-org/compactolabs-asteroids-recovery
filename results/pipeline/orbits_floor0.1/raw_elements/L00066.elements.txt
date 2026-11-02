@@ -1,0 +1,27 @@
+Orbital elements:  L00066
+   Perihelion 2014 Jul 5.75158 +/- 34 TT = 18:02:16 (JD 2456844.25158)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 346.52766184 +/- 6                (J2000 ecliptic)
+n   0.18776363 +/- 0.00072          Peri.  102.42116 +/- 10
+a   3.02038092 +/- 0.00772          Node   125.00169 +/- 0.9
+e   0.0953885 +/- 0.0501            Incl.    0.21831 +/- 0.006
+P   5.24919                H 17.19  G  0.15   U  8.0
+q 2.73227122 +/- 0.145    Q 3.30849063 +/- 0.16
+From 23 observations 2014 Apr. 23-27; mean residual 0".04
+# State vector (heliocentric equatorial J2000):
+#   -2.348468378064  -1.302553492035  -0.553365440616 AU
+#   +5.830554000114  -8.403343839598  -3.641313492645 mAU/day
+# MOIDs: Me  2.275247 Ve  2.008691 Ea  1.722568 Ma  1.138540
+# MOIDs: Ju  1.666120 Sa  5.774916 Ur 15.394572 Ne 26.504432
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:42 (JD 2461346.825495)
+# Full range of obs: 2014 Apr. 23-27 (23 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 1496.1 meters (assuming 10% albedo)
+# Score: -0.200869
+#  $Name=L00066  $Ty=2014  $Tm=07  $Td=05.751581  $MA=346.52766
+#  $ecc=0.0953885  $Eqnx=2000.
+#  $a=3.0203809  $Peri=102.42117  $Node=125.00169  $Incl=0.21832
+#  $EpJD=2456772.500  $q=2.732271  $T=2456844.251582  $H=17.2
+# Sigmas avail: 1

@@ -1,0 +1,26 @@
+Orbital elements:  L00379
+   Perihelion 2016 Sep 8.88351 TT = 21:12:15 (JD 2457640.38351)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 180.18827717                      (J2000 ecliptic)
+n   0.20718416     Peri.  178.19350
+a   2.82855746     Node   213.14594
+e   0.0071716      Incl.    6.13483
+P   4.75716        H   19.05    G   0.15   q 2.80827214  Q 2.84884279
+From 14 observations 2014 Apr. 23-25; mean residual 0".12
+# State vector (heliocentric equatorial J2000):
+#   -2.428134541972  -1.363589790906  -0.600574870510 AU
+#   +5.278227113932  -8.328774144719  -2.428568543929 mAU/day
+# MOIDs: Me  2.380771 Ve  2.085057 Ea  1.810230 Ma  1.201964
+# MOIDs: Ju  2.150455 Sa  6.216685 Ur 15.449544 Ne 27.002594
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:49:09 (JD 2461346.825807)
+# Full range of obs: 2014 Apr. 23-25 (14 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 637.3 meters (assuming 10% albedo)
+# Score: 0.006705
+#  $Name=L00379  $Ty=2016  $Tm=09  $Td=08.883512  $MA=180.18828
+#  $ecc=0.0071716  $Eqnx=2000.
+#  $a=2.8285575  $Peri=178.19350  $Node=213.14594  $Incl=6.13484
+#  $EpJD=2456772.500  $q=2.808272  $T=2457640.383513  $H=19.0
+# Sigmas avail: 0

@@ -1,0 +1,27 @@
+Orbital elements:  L00172
+   Perihelion 2015 Oct 23.60064 +/- 77.6 TT = 14:24:55 (JD 2457319.10064)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5   Earth MOID: 0.9451      Find_Orb
+M 227.83057048 +/- 23               (J2000 ecliptic)
+n   0.24180255 +/- 0.00878          Peri.  339.67812 +/- 18
+a   2.55169519 +/- 0.0618           Node    20.08584 +/- 1.9
+e   0.2363041 +/- 0.0798            Incl.    2.66009 +/- 0.58
+P   4.07608                H 18.00  G  0.15   U  9.6
+q 1.94871907 +/- 0.25    Q 3.15467130 +/- 0.128
+From 15 observations 2014 Apr. 24-27; mean residual 0".05
+# State vector (heliocentric equatorial J2000):
+#   -2.585306469881  -1.418742405131  -0.644233606383 AU
+#   +5.729778547390  -6.141930885444  -3.088939858886 mAU/day
+# MOIDs: Me  1.581790 Ve  1.223096 Ea  0.945079 Ma  0.552833
+# MOIDs: Ju  2.286226 Sa  6.191863 Ur 15.132263 Ne 27.067826
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:53 (JD 2461346.825613)
+# Full range of obs: 2014 Apr. 24-27 (15 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 1030.6 meters (assuming 10% albedo)
+# Score: -0.188640
+#  $Name=L00172  $Ty=2015  $Tm=10  $Td=23.600638  $MA=227.83057
+#  $ecc=0.2363041  $Eqnx=2000.
+#  $a=2.5516952  $Peri=339.67813  $Node=20.08584  $Incl=2.66010
+#  $EpJD=2456772.500  $q=1.948719  $T=2457319.100638  $H=18.0
+# Sigmas avail: 1

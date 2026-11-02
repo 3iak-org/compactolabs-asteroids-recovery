@@ -1,0 +1,27 @@
+Orbital elements:  L00173
+   Perihelion 2015 May 13.04815 +/- 90 TT =  1:09:20 (JD 2457155.54815)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5   Earth MOID: 0.9154      Find_Orb
+M 257.88443841 +/- 25               (J2000 ecliptic)
+n   0.26658674 +/- 0.00312          Peri.  349.74961 +/- 19
+a   2.39098588 +/- 0.0187           Node   343.71996 +/- 5.5
+e   0.1943871 +/- 0.0389            Incl.    0.72634 +/- 0.10
+P   3.69714                H 18.33  G  0.15   U  9.1
+q 1.92620892 +/- 0.106    Q 2.85576284 +/- 0.076
+From 13 observations 2014 Apr. 23-25; mean residual 0".04
+# State vector (heliocentric equatorial J2000):
+#   -2.199878110307  -1.206114265550  -0.549010469176 AU
+#   +6.836586133406  -7.075359506416  -3.143751360226 mAU/day
+# MOIDs: Me  1.522718 Ve  1.200106 Ea  0.915448 Ma  0.546646
+# MOIDs: Ju  2.494909 Sa  6.310511 Ur 15.442508 Ne 27.235200
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:53 (JD 2461346.825614)
+# Full range of obs: 2014 Apr. 23-25 (13 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 886.3 meters (assuming 10% albedo)
+# Score: -0.175199
+#  $Name=L00173  $Ty=2015  $Tm=05  $Td=13.048154  $MA=257.88444
+#  $ecc=0.1943872  $Eqnx=2000.
+#  $a=2.3909859  $Peri=349.74961  $Node=343.71996  $Incl=0.72635
+#  $EpJD=2456772.500  $q=1.926209  $T=2457155.548154  $H=18.3
+# Sigmas avail: 1

@@ -1,0 +1,27 @@
+Orbital elements:  L00364
+   Perihelion 2012 Jun 8.56745 +/- 65.5 TT = 13:37:07 (JD 2456087.06745)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 120.62517568 +/- 14               (J2000 ecliptic)
+n   0.17598401 +/- 0.00432          Peri.   46.66771 +/- 26
+a   3.15370133 +/- 0.0516           Node    30.65960 +/- 0.13
+e   0.1438264 +/- 0.184             Incl.   10.98680 +/- 3.6
+P   5.60055                H 17.20  G  0.15   U  9.2
+q 2.70011576 +/- 0.622    Q 3.60728689 +/- 0.521
+From 12 observations 2014 Apr. 23-27; mean residual 0".08
+# State vector (heliocentric equatorial J2000):
+#   -2.943471829715  -1.611030808632  -0.700631013706 AU
+#   +3.561020824860  -6.631518505563  -4.707702318754 mAU/day
+# MOIDs: Me  2.393730 Ve  1.988768 Ea  1.728146 Ma  1.174210
+# MOIDs: Ju  1.815520 Sa  6.282903 Ur 15.015843 Ne 26.724647
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:49:08 (JD 2461346.825792)
+# Full range of obs: 2014 Apr. 23-27 (12 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 1494.4 meters (assuming 10% albedo)
+# Score: -0.098577
+#  $Name=L00364  $Ty=2012  $Tm=06  $Td=08.567445  $MA=120.62518
+#  $ecc=0.1438264  $Eqnx=2000.
+#  $a=3.1537013  $Peri=46.66772  $Node=30.65961  $Incl=10.98680
+#  $EpJD=2456772.500  $q=2.700116  $T=2456087.067446  $H=17.2
+# Sigmas avail: 1

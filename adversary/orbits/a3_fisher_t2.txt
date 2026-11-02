@@ -1,0 +1,48 @@
+rows 344
+validation: my chi2(F) vs check's 2-body chi2(F): median diff 0.0026, max |diff| 1.3400
+validation: my 2-body chi2 of 200 top-weight samples vs OpenOrb n-body samples_chi2: median of per-row median diff 0.002; max over rows of max|diff| 1.241
+validation: my N^-1 vs find_orb covariance, per-row max |log sigma ratio| over the 6 diagonals: median 0.1249, max 1.2552
+
+[7 [C]] n=7
+  f_in_check    : range 0.906 .. 0.968, median 0.960, pass(>=0.9) 7/7
+  f_floor1e-14  : range 0.906 .. 0.968, median 0.960, pass(>=0.9) 7/7
+  f_fisher      : range 0.928 .. 0.995, median 0.981, pass(>=0.9) 7/7
+  f_lr_oorb     : range 0.936 .. 0.997, median 0.986, pass(>=0.9) 7/7
+
+[41 non-PD agree-weak] n=41
+  f_in_check    : range 1.000 .. 1.000, median 1.000, pass(>=0.9) 41/41
+  f_floor1e-14  : range 0.000 .. 0.025, median 0.000, pass(>=0.9) 0/41
+  f_fisher      : range 0.000 .. 0.103, median 0.000, pass(>=0.9) 0/41
+  f_lr_oorb     : range 0.201 .. 0.999, median 0.995, pass(>=0.9) 37/41
+
+[disagree-width] n=294
+  f_in_check    : range 0.000 .. 0.660, median 0.000, pass(>=0.9) 0/294
+  f_floor1e-14  : range 0.000 .. 0.660, median 0.000, pass(>=0.9) 0/294
+  f_fisher      : range 0.000 .. 0.661, median 0.000, pass(>=0.9) 0/294
+  f_lr_oorb     : range 0.000 .. 0.999, median 0.927, pass(>=0.9) 158/294
+
+[disagree-centre] n=2
+  f_in_check    : range 0.372 .. 0.905, median 0.638, pass(>=0.9) 1/2
+  f_floor1e-14  : range 0.372 .. 0.905, median 0.638, pass(>=0.9) 1/2
+  f_fisher      : range 0.000 .. 0.019, median 0.009, pass(>=0.9) 0/2
+  f_lr_oorb     : range 0.999 .. 1.000, median 0.999, pass(>=0.9) 2/2
+
+the 7:
+linkage_id    verdict  f_in_check  f_fisher  f_lr_oorb  median_D2_fisher  median_lr  chi2_F_mine  chi2_F_2body_check
+    L00075      agree    0.962473  0.993770   0.994281          8.163304   8.059524     7.153950             7.14140
+    L00129      agree    0.905805  0.927520   0.935716          9.974056   9.853694     3.413259             3.40887
+    L00138      agree    0.939431  0.994568   0.995443          7.930704   7.815900     4.033196             4.02580
+    L00233      agree    0.967673  0.994990   0.996503          8.047910   7.994784     3.835361             3.82647
+    L00242 agree-weak    0.961256  0.978280   0.985625          9.271988   8.624897     2.544377             2.53166
+    L00246 agree-weak    0.960049  0.968018   0.971028          9.610062   9.964374     5.727433             5.72256
+    L00282      agree    0.959130  0.980835   0.980961          9.211067   9.126578    36.664988            36.66320
+
+rows passing T2 with the data-derived information matrix (f_fisher >= 0.9):
+linkage_id    verdict  f_in_check  f_floor1e-14  f_fisher  f_lr_oorb
+    L00075      agree    0.962473      0.962473  0.993770   0.994281
+    L00129      agree    0.905805      0.905805  0.927520   0.935716
+    L00138      agree    0.939431      0.939431  0.994568   0.995443
+    L00233      agree    0.967673      0.967773  0.994990   0.996503
+    L00242 agree-weak    0.961256      0.961256  0.978280   0.985625
+    L00246 agree-weak    0.960049      0.960049  0.968018   0.971028
+    L00282      agree    0.959130      0.959130  0.980835   0.980961

@@ -1,0 +1,27 @@
+Orbital elements:  L00276
+   Perihelion 2015 Jun 1.14626 +/- 197 TT =  3:30:37 (JD 2457174.64626)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 284.53518616 +/- 39               (J2000 ecliptic)
+n   0.18765514 +/- 0.00746          Peri.  263.21537 +/- 39
+a   3.02154503 +/- 0.0801           Node    41.37866 +/- 1.8
+e   0.1561327 +/- 0.0272            Incl.    0.30405 +/- 0.06
+P   5.25223                H 18.43  G  0.15   U  9.6
+q 2.54978274 +/- 0.0221    Q 3.49330732 +/- 0.174
+From 18 observations 2014 Apr. 23-26; mean residual 0".08
+# State vector (heliocentric equatorial J2000):
+#   -2.544421011645  -1.415928699696  -0.610844500337 AU
+#   +6.480484364330  -7.025080006156  -3.103854957506 mAU/day
+# MOIDs: Me  2.111013 Ve  1.822349 Ea  1.534244 Ma  1.141836
+# MOIDs: Ju  1.731301 Sa  5.570293 Ur 14.896491 Ne 26.477713
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:49:00 (JD 2461346.825702)
+# Full range of obs: 2014 Apr. 23-26 (18 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 848.3 meters (assuming 10% albedo)
+# Score: -0.047731
+#  $Name=L00276  $Ty=2015  $Tm=06  $Td=01.146263  $MA=284.53519
+#  $ecc=0.1561328  $Eqnx=2000.
+#  $a=3.0215450  $Peri=263.21537  $Node=41.37867  $Incl=0.30405
+#  $EpJD=2456772.500  $q=2.549783  $T=2457174.646264  $H=18.4
+# Sigmas avail: 1

@@ -1,0 +1,302 @@
+designation,S1_labelled_in_pull,S2_passes_input_rule,S3_tracklets_on_3_nights,S4_recovered,detectable_2arcsec
+(2005 TO19),True,True,True,True,True
+(2005 UD37),True,True,True,True,True
+(2010 CZ71),False,False,False,False,False
+(2010 DS111),True,True,True,True,True
+(2011 QB84),True,True,True,True,True
+(2011 RF23),True,True,True,True,True
+(2011 SW241),False,False,False,False,False
+(2012 YR25),True,True,True,True,True
+(2013 AQ140),True,True,True,True,True
+(2013 AW181),True,True,True,True,True
+(2014 GA95),True,True,True,True,True
+(2014 GM95),True,True,True,True,True
+(2014 GT95),True,True,True,True,True
+(2014 GV84),True,True,True,True,True
+(2014 HA294),True,True,True,True,True
+(2014 HB274),True,True,True,True,True
+(2014 HB455),True,True,True,False,True
+(2014 HB539),True,True,True,True,True
+(2014 HB624),True,True,True,True,True
+(2014 HB635),True,True,True,True,True
+(2014 HE312),False,False,False,False,False
+(2014 HE354),True,True,True,True,True
+(2014 HE467),True,True,True,True,True
+(2014 HF16),True,True,True,True,True
+(2014 HF295),True,True,True,True,True
+(2014 HF400),True,True,True,True,True
+(2014 HF467),True,True,True,True,True
+(2014 HF486),True,True,True,True,True
+(2014 HF613),True,True,True,True,True
+(2014 HG246),True,True,True,True,True
+(2014 HG400),True,True,True,True,True
+(2014 HG622),True,True,True,True,True
+(2014 HH246),True,True,True,True,True
+(2014 HH400),True,True,True,True,True
+(2014 HH447),True,True,True,True,True
+(2014 HJ461),True,True,True,True,True
+(2014 HK366),True,True,True,True,True
+(2014 HK624),True,True,True,True,True
+(2014 HL16),True,True,True,True,True
+(2014 HM455),True,True,True,True,True
+(2014 HM601),True,True,True,True,True
+(2014 HN254),True,True,True,True,True
+(2014 HN356),True,True,True,True,True
+(2014 HN594),True,True,True,True,True
+(2014 HP308),True,True,True,True,True
+(2014 HP347),True,True,True,True,True
+(2014 HP662),True,True,True,True,True
+(2014 HQ311),False,False,False,False,False
+(2014 HQ364),True,True,True,True,True
+(2014 HQ400),True,True,True,True,True
+(2014 HR595),True,True,True,True,True
+(2014 HR720),True,True,True,True,True
+(2014 HS275),True,True,True,True,True
+(2014 HT579),True,True,True,True,True
+(2014 HT583),True,True,True,True,True
+(2014 HU338),True,True,True,True,True
+(2014 HU582),False,False,False,False,False
+(2014 HU620),True,True,True,True,True
+(2014 HW126),True,True,True,True,True
+(2014 HW265),True,True,True,True,True
+(2014 HX277),True,True,True,True,True
+(2014 HX359),True,True,True,True,True
+(2014 HX623),True,True,True,True,True
+(2014 HY236),True,True,True,True,True
+(2014 HZ15),True,True,True,True,True
+(2015 MQ181),True,True,True,True,True
+(2015 OQ153),True,True,True,True,True
+(2015 PN118),True,True,True,True,True
+(2015 PY133),True,True,True,True,True
+(2015 RR151),False,False,False,False,False
+(2015 RW391),True,True,True,True,True
+(2016 TE158),True,True,True,True,True
+(2016 TS171),True,True,True,True,True
+(2016 UB260),True,True,True,True,True
+(2016 UK99),True,True,True,True,True
+(2016 UN209),False,False,False,False,False
+(2016 UP176),True,True,True,True,True
+(2016 UW92),True,True,True,True,True
+(2016 WD14),False,False,False,False,False
+(2018 BX122),True,True,True,True,True
+(2018 NT49),True,True,True,True,True
+(2021 FE51),True,True,True,True,True
+(2021 FX49),False,False,False,False,False
+(2021 GR173),False,False,False,False,False
+(2021 HN29),True,True,True,True,True
+(2021 KU5),True,True,True,True,True
+(2021 LJ20),True,True,True,True,True
+(2021 TB101),True,True,True,True,True
+(2025 KF53),False,False,False,False,False
+(2025 MS246),True,True,True,True,True
+(2025 NY454),False,False,False,False,False
+(2025 OG301),False,False,False,False,False
+(2025 PH59),True,True,True,True,True
+(2026 RA157),False,False,False,False,False
+104135 (2000 EG63),True,True,True,True,True
+106376 (2000 VW13),True,True,True,True,True
+110246 (2001 SJ235),True,True,True,True,True
+113750 (2002 TL166),True,True,True,True,True
+115807 (2003 UJ238),True,True,True,True,True
+115840 (2003 UJ262),True,True,True,True,True
+117489 (2005 CB16),True,True,True,True,True
+126648 (2002 CV193),False,False,False,False,False
+129337 (2005 UE74),True,True,True,True,True
+130012 (1999 VR53),True,True,True,True,True
+130581 (2000 RQ71),True,True,True,True,True
+132389 (2002 GJ90),True,True,True,True,True
+136784 (1996 WT1),True,True,True,True,True
+140207 (2001 SC228),True,True,True,True,True
+140295 (2001 SH304),True,True,True,True,True
+140887 (2001 VD28),True,True,True,True,True
+141401 (2002 AD134),True,True,True,True,True
+153004 (2000 JU30),True,True,True,True,True
+153994 (2002 AM169),True,True,True,True,True
+157977 (2000 HN6),True,True,True,True,True
+159169 (2005 SP49),True,True,True,True,True
+162287 (1999 VN107),True,True,True,True,True
+164495 (2006 FG53),True,True,True,True,True
+165016 (2000 CV98),True,True,True,True,True
+169540 (2002 EK81),True,True,True,True,True
+171341 (2006 KP4),True,True,True,True,True
+171646 (2000 FL14),True,True,True,True,True
+175 Andromache (A877 TA),False,False,False,False,False
+184235 (2004 RR186),True,True,True,True,True
+185140 (2006 SE129),True,True,True,True,True
+190977 (2001 XO98),True,True,True,True,True
+194342 (2001 UU151),True,True,True,True,True
+197600 (2004 JC3),True,True,True,True,True
+203191 (2001 CV15),True,True,True,True,True
+20440 McClintock (1999 JO31),True,True,True,True,True
+204825 (2007 PS18),True,True,True,True,True
+208791 (2002 QT49),True,True,True,True,True
+209334 (2004 BT147),True,True,True,True,True
+210937 (2001 TH184),True,True,True,True,True
+214630 (2006 RU98),True,True,True,True,True
+216264 (2006 WU44),True,True,True,True,True
+21819 (1999 TX32),False,False,False,False,False
+234435 (2001 SS41),True,True,True,True,True
+23472 Rolfriekher (1990 TZ10),True,True,True,True,True
+235715 (2004 TG122),True,True,True,True,True
+245512 (2005 SQ54),True,True,True,True,True
+248992 (2007 GG9),True,True,True,True,True
+261037 (2005 SR143),True,True,True,True,True
+280838 (2005 UX153),True,True,True,True,True
+285510 (2000 EG51),True,True,True,True,True
+286226 (2001 UY133),True,True,True,True,True
+287101 (2002 RL141),True,True,True,True,True
+287377 (2002 VW12),True,True,True,True,True
+290029 (2005 QE26),True,True,True,True,True
+293968 (2007 TD51),True,True,True,True,True
+297474 (2000 TT27),True,True,True,True,True
+298717 (2004 FV57),True,True,True,True,True
+300482 (2007 TB126),True,True,True,True,True
+302245 (2001 WC104),True,True,True,True,True
+303496 (2005 EA129),True,True,True,True,True
+304217 (2006 QH142),True,True,True,True,True
+305367 (2008 BL53),True,True,True,True,True
+307731 (2003 US196),True,True,True,True,True
+308430 (2005 SH144),True,True,True,True,True
+310230 (2011 SP239),True,True,True,True,True
+322434 (2011 SM221),True,True,True,True,True
+322498 (2011 UC398),True,True,True,True,True
+342840 (2008 XU55),True,True,True,True,True
+346557 (2008 UM346),True,True,True,True,True
+352316 (2007 US82),True,True,True,True,True
+352715 (2008 SU202),True,True,True,True,True
+353587 (2011 TK2),True,True,True,True,True
+355056 (2006 SR144),True,True,True,True,True
+355445 (2007 VX110),True,True,True,True,True
+356778 (2011 UA291),True,True,True,True,True
+357762 (2005 SM110),True,True,True,True,True
+391577 (2007 TW268),False,False,False,False,False
+392365 (2010 GW130),True,True,True,True,True
+392640 (2011 UY122),True,True,True,True,True
+392960 (2012 WZ29),True,True,True,True,True
+393413 (2001 QL102),True,True,True,True,True
+393455 (2001 VB18),True,True,True,True,True
+393944 (2005 UR172),True,True,True,True,True
+394023 (2005 WW9),True,True,True,True,True
+394073 (2005 YN168),True,True,True,True,True
+394215 (2006 SY250),False,False,False,False,False
+39444 (3264 T-3),True,True,True,True,True
+394460 (2007 RY229),True,True,True,True,True
+394829 (2008 SH144),True,True,True,True,True
+394940 (2008 XT41),True,True,True,True,True
+395467 (2011 UX9),True,True,True,True,True
+395481 (2011 UW50),True,True,True,True,True
+395507 (2011 US118),True,True,True,True,True
+396941 (2005 JF25),True,True,True,True,True
+399224 (2014 GP42),True,True,True,True,True
+399244 (2014 HG19),True,True,True,True,True
+440394 (2005 JN32),True,True,True,True,True
+440600 (2005 VD32),False,False,False,False,False
+441250 (2007 VY255),True,True,True,True,True
+441560 (2008 TP176),True,True,True,True,True
+442693 (2012 UD72),True,True,True,True,True
+444368 (2005 YD2),True,True,True,True,True
+447252 (2005 UA255),True,True,True,True,True
+452249 (2015 TH94),True,True,True,True,True
+454868 (2015 TB23),False,False,False,False,False
+469863 (2005 UH25),True,True,True,True,True
+474824 (2005 SK43),True,True,True,True,True
+474982 (2005 TS102),True,True,True,True,True
+476090 (2007 TA61),True,True,True,True,True
+477028 (2008 YY172),True,True,True,True,True
+478067 (2011 UR6),True,True,True,True,True
+47831 (2000 ED112),True,True,True,True,True
+479888 (2014 HP16),True,True,True,True,True
+480592 (2015 MJ85),True,True,True,True,True
+482671 (2013 CX22),True,True,True,True,True
+483143 (2015 OT44),True,True,True,True,True
+483802 (2005 WO13),True,True,True,True,True
+489605 (2007 TR194),True,True,True,True,True
+489933 (2008 RY45),True,True,True,True,True
+491778 (2012 WH14),True,True,True,True,True
+493669 (2015 RT114),True,True,True,True,True
+494353 (2016 TW76),True,True,True,True,True
+494453 (2016 UD144),True,True,True,True,True
+494459 (2016 VQ9),True,True,True,True,True
+506737 (2006 VW38),True,True,True,True,True
+512378 (2016 NQ64),True,True,True,True,True
+515555 (2014 HD16),True,True,True,True,True
+52867 (1998 SD25),True,True,True,True,True
+529871 (2010 RE181),True,True,True,True,True
+533406 (2014 GQ57),True,True,True,True,True
+533435 (2014 GW64),True,True,True,True,True
+533451 (2014 HE16),False,False,False,False,False
+537767 (2015 VH37),True,True,True,True,True
+5498 Gustafsson (1980 FT3),False,False,False,False,False
+551114 (2012 WM11),True,True,True,True,True
+555936 (2014 HE19),True,True,True,True,True
+555937 (2014 HJ19),True,True,True,True,True
+56170 Rolandovillazon (1999 FK6),True,True,True,True,True
+574535 (2010 RA157),False,False,False,False,False
+58321 (1994 PQ38),True,True,True,True,True
+587087 (2005 TP35),True,True,True,True,True
+587133 (2005 UN121),True,True,True,True,True
+609549 (2005 FJ8),False,False,False,False,False
+634484 (2011 SK295),True,True,True,True,True
+641983 (2004 VU123),True,True,True,True,True
+642925 (2005 VN18),True,True,True,True,True
+64606 (2001 XF23),True,True,True,True,True
+653011 (2014 HY126),True,True,True,True,True
+655946 (2015 TG147),True,True,True,True,True
+657618 (2016 TP40),True,True,True,True,True
+662048 (2005 UA226),True,True,True,True,True
+663006 (2006 WH30),False,False,False,False,False
+663083 (2006 WZ234),True,True,True,True,True
+663132 (2006 YF67),True,True,True,True,True
+667726 (2011 SH102),True,True,True,True,True
+667733 (2011 SZ109),True,True,True,True,True
+667773 (2011 SV169),True,True,True,True,True
+669406 (2012 VH117),True,True,True,True,True
+674757 (2015 RM284),True,True,True,True,True
+682552 (2006 UT128),True,True,True,True,True
+693986 (2015 PE18),True,True,True,True,True
+694047 (2015 PR143),True,True,True,True,True
+699706 (2020 TL65),True,True,True,True,True
+707977 (2011 TE23),True,True,True,True,True
+709464 (2013 BU31),True,True,True,True,True
+710959 (2014 HN16),True,True,True,True,True
+714477 (2015 OV20),True,True,True,True,True
+714652 (2015 PR107),True,True,True,True,True
+723876 (2007 RX136),True,True,True,True,True
+723990 (2007 TX27),True,True,True,True,True
+741225 (2005 TG31),True,True,True,True,True
+743342 (2008 SU260),True,True,True,True,True
+746240 (2011 UU72),True,True,True,True,True
+748026 (2013 CN254),True,True,True,True,True
+749324 (2014 HX126),True,True,True,True,True
+752765 (2015 TF63),True,True,True,True,True
+754945 (2016 VA9),True,True,True,True,True
+776015 (2007 RL367),True,True,True,True,True
+776179 (2007 TQ492),True,True,True,True,True
+776869 (2008 FN139),True,True,True,True,True
+779359 (2011 SN73),True,True,True,True,True
+780888 (2013 AQ6),True,True,True,True,True
+785483 (2015 OG139),True,True,True,True,True
+800697 (2014 HN303),True,True,True,True,True
+812815 (2005 WH97),True,True,True,True,True
+813857 (2007 TB493),True,True,True,True,True
+816833 (2011 UQ232),True,True,True,True,True
+816912 (2011 UQ455),True,True,True,True,True
+819297 (2014 HC19),True,True,True,True,True
+822608 (2015 TM284),True,True,True,True,True
+836893 (2012 VZ33),True,True,True,True,True
+837008 (2012 XW148),False,False,False,False,False
+838517 (2014 HB283),True,True,True,True,True
+846573 (2019 YR20),False,False,False,False,False
+846841 (2020 QU44),True,True,True,True,True
+849085 (2005 SE67),True,True,True,True,True
+8500 Hori (1990 TU),True,True,True,True,True
+85256 (1993 TC14),True,True,True,True,True
+85534 (1997 WB26),True,True,True,True,True
+856377 (2011 SL317),True,True,True,True,True
+858145 (2012 UN162),False,False,False,False,False
+86132 (1999 RJ165),True,True,True,True,True
+881879 (2015 QP42),True,True,True,True,True
+887730 (2006 WX154),True,True,True,True,True
+890621 (2014 HJ127),True,True,True,True,True
+89611 (2001 XR182),False,False,False,False,False
+92770 (2000 QO129),True,True,True,True,True

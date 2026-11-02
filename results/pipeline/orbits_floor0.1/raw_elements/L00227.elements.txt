@@ -1,0 +1,27 @@
+Orbital elements:  L00227
+   Perihelion 2015 Jul 5.03066 +/- 110 TT =  0:44:09 (JD 2457208.53066)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5   Earth MOID: 0.7615      Find_Orb
+M 253.91758113 +/- 33               (J2000 ecliptic)
+n   0.24329119 +/- 0.0147           Peri.  129.26997 +/- 36
+a   2.54127575 +/- 0.102            Node   216.43799 +/- 2.5
+e   0.3045084 +/- 0.142             Incl.    2.80397 +/- 1.2
+P   4.05114                H 18.97  G  0.15   U 10.0
+q 1.76743586 +/- 0.429    Q 3.31511565 +/- 0.234
+From 13 observations 2014 Apr. 23-25; mean residual 0".04
+# State vector (heliocentric equatorial J2000):
+#   -2.531245711765  -1.366518019178  -0.608476811486 AU
+#   +6.607455123987  -6.050709421882  -2.138850359755 mAU/day
+# MOIDs: Me  1.386904 Ve  1.045861 Ea  0.761459 Ma  0.395663
+# MOIDs: Ju  2.111553 Sa  5.976064 Ur 14.974169 Ne 26.863779
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:58 (JD 2461346.825671)
+# Full range of obs: 2014 Apr. 23-25 (13 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 661.0 meters (assuming 10% albedo)
+# Score: -0.144024
+#  $Name=L00227  $Ty=2015  $Tm=07  $Td=05.030662  $MA=253.91758
+#  $ecc=0.3045084  $Eqnx=2000.
+#  $a=2.5412758  $Peri=129.26998  $Node=216.43799  $Incl=2.80398
+#  $EpJD=2456772.500  $q=1.767436  $T=2457208.530663  $H=19.0
+# Sigmas avail: 1

@@ -1,0 +1,27 @@
+Orbital elements:  L00260
+   Perihelion 2015 Jan 16.99029 +/- 200 TT = 23:46:01 (JD 2457039.49029)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 295.87512995 +/- 47               (J2000 ecliptic)
+n   0.24017678 +/- 0.00189          Peri.  257.82760 +/- 45
+a   2.56319725 +/- 0.0134           Node    30.72654 +/- 0.030
+e   0.1172476 +/- 0.0508            Incl.    1.07195 +/- 0.32
+P   4.10368                H 18.03  G  0.15   U  8.9
+q 2.26266828 +/- 0.142    Q 2.86372622 +/- 0.116
+From 13 observations 2014 Apr. 23-27; mean residual 0".05
+# State vector (heliocentric equatorial J2000):
+#   -2.096947348971  -1.184473379587  -0.514319680338 AU
+#   +6.874790231382  -7.997966136470  -3.693579753192 mAU/day
+# MOIDs: Me  1.807824 Ve  1.534916 Ea  1.246344 Ma  0.811817
+# MOIDs: Ju  2.265607 Sa  6.169184 Ur 15.554719 Ne 27.037064
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:58 (JD 2461346.825678)
+# Full range of obs: 2014 Apr. 23-27 (13 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 1018.8 meters (assuming 10% albedo)
+# Score: -0.182724
+#  $Name=L00260  $Ty=2015  $Tm=01  $Td=16.990290  $MA=295.87513
+#  $ecc=0.1172477  $Eqnx=2000.
+#  $a=2.5631973  $Peri=257.82760  $Node=30.72655  $Incl=1.07195
+#  $EpJD=2456772.500  $q=2.262668  $T=2457039.490291  $H=18.0
+# Sigmas avail: 1

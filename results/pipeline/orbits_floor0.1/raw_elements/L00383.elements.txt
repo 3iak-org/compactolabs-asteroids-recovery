@@ -1,0 +1,28 @@
+Orbital elements:  L00383
+   Perihelion 2014 Mar 13.75913 +/- 22.5 TT = 18:13:08 (JD 2456730.25913)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5   Earth MOID: 0.3705   Ma: 0.0182
+M  19.90295196 +/- 7                (J2000 ecliptic)             Find_Orb
+n   0.47117761 +/- 0.0709           Peri.  290.80708 +/- 13
+a   1.63560947 +/- 0.164            Node   254.38375 +/- 1.0
+e   0.1631480 +/- 0.0416            Incl.    0.08012 +/- 0.014
+P   2.092/764.029d         H 23.49  G  0.15   U 11.0
+q 1.36876301 +/- 0.0702    Q 1.90245592 +/- 0.259
+7 of 14 observations 2014 Apr. 23-25; mean residual 0".18
+# State vector (heliocentric equatorial J2000):
+#   -1.167731309703  -0.693255611837  -0.301966977353 AU
+#   +7.611472555890 -12.537672730472  -5.418969184397 mAU/day
+# MOIDs: Me  0.952051 Ve  0.650770 Ea  0.370548 Ma  0.018222
+# MOIDs: Ju  3.051540 Sa  7.326185 Ur 16.904417 Ne 27.943241
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:49:10 (JD 2461346.825810)
+# Full range of obs: 2014 Apr. 23-25 (14 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Tisserand relative to Earth: 3.13494
+# Diameter 82.5 meters (assuming 10% albedo)
+# Score: 0.407046
+#  $Name=L00383  $Ty=2014  $Tm=03  $Td=13.759130  $MA=19.90295
+#  $ecc=0.1631480  $Eqnx=2000.
+#  $a=1.6356095  $Peri=290.80708  $Node=254.38375  $Incl=0.08012
+#  $EpJD=2456772.500  $q=1.368763  $T=2456730.259131  $H=23.5
+# Sigmas avail: 1

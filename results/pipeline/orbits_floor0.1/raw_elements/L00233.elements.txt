@@ -1,0 +1,27 @@
+Orbital elements:  L00233
+   Perihelion 2014 Jul 2.67755 +/- 0.89 TT = 16:15:40 (JD 2456841.17755)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5   Earth MOID: 0.8499      Find_Orb
+M 340.68615427 +/- 0.19             (J2000 ecliptic)
+n   0.28122502 +/- 0.00328          Peri.  210.17552 +/- 0.37
+a   2.30727880 +/- 0.0179           Node    30.83892 +/- 0.007
+e   0.1966936 +/- 0.00133           Incl.   10.48562 +/- 0.24
+P   3.50469                H 20.37  G  0.15   U  8.9
+q 1.85345168 +/- 0.017    Q 2.76110591 +/- 0.0191
+From 16 observations 2014 Apr. 23-27; mean residual 0".07
+# State vector (heliocentric equatorial J2000):
+#   -1.603767335788  -0.918471204387  -0.406309730582 AU
+#   +8.005463985789  -8.833804351177  -6.510080996788 mAU/day
+# MOIDs: Me  1.391235 Ve  1.135295 Ea  0.849907 Ma  0.298603
+# MOIDs: Ju  2.258032 Sa  6.344577 Ur 16.092699 Ne 27.073843
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:56 (JD 2461346.825649)
+# Full range of obs: 2014 Apr. 23-27 (16 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 346.5 meters (assuming 10% albedo)
+# Score: -0.090978
+#  $Name=L00233  $Ty=2014  $Tm=07  $Td=02.677550  $MA=340.68615
+#  $ecc=0.1966937  $Eqnx=2000.
+#  $a=2.3072788  $Peri=210.17553  $Node=30.83892  $Incl=10.48562
+#  $EpJD=2456772.500  $q=1.853452  $T=2456841.177551  $H=20.4
+# Sigmas avail: 1

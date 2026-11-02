@@ -1,0 +1,27 @@
+Orbital elements:  L00235
+   Perihelion 2014 May 19.53179 +/- 274 TT = 12:45:46 (JD 2456797.03179)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 355.46037176 +/- 50               (J2000 ecliptic)
+n   0.18505082 +/- 0.00176          Peri.  185.34969 +/- 60
+a   3.04982808 +/- 0.0193           Node    31.71711 +/- 0.49
+e   0.1143469 +/- 0.171             Incl.    6.40373 +/- 2.9
+P   5.32615                H 19.12  G  0.15   U  8.9
+q 2.70108959 +/- 0.537    Q 3.39856657 +/- 0.5
+From 13 observations 2014 Apr. 24-26 (46.7 hr); mean residual 0".04
+# State vector (heliocentric equatorial J2000):
+#   -2.308628517906  -1.289771898484  -0.556903071524 AU
+#   +5.801131317216  -8.057726843535  -4.835992849312 mAU/day
+# MOIDs: Me  2.252266 Ve  1.979296 Ea  1.694228 Ma  1.091789
+# MOIDs: Ju  1.565231 Sa  5.746593 Ur 15.455744 Ne 26.418218
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:56 (JD 2461346.825651)
+# Full range of obs: 2014 Apr. 24-26 (46.7 hr) (13 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 616.1 meters (assuming 10% albedo)
+# Score: -0.213814
+#  $Name=L00235  $Ty=2014  $Tm=05  $Td=19.531790  $MA=355.46037
+#  $ecc=0.1143469  $Eqnx=2000.
+#  $a=3.0498281  $Peri=185.34969  $Node=31.71711  $Incl=6.40374
+#  $EpJD=2456772.500  $q=2.701090  $T=2456797.031791  $H=19.1
+# Sigmas avail: 1

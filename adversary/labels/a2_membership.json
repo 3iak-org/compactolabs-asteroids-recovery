@@ -1,0 +1,35 @@
+{
+ "rec301_frac>=1.0": 267,
+ "rec301_frac>=0.95": 267,
+ "rec301_frac>=0.9": 270,
+ "rec301_frac>=0.8": 270,
+ "rec301_frac>=0.75": 270,
+ "rec301_frac>=0.5": 270,
+ "of_270_need_allowance_frac<1": 3,
+ "of_270_need_allowance_list": [
+  {
+   "linkage_id": "L00228",
+   "designation": "56170 Rolandovillazon (1999 FK6)",
+   "n_obj": 18,
+   "n_det": 19,
+   "frac": 0.9473684210526315
+  },
+  {
+   "linkage_id": "L00369",
+   "designation": "394829 (2008 SH144)",
+   "n_obj": 12,
+   "n_det": 13,
+   "frac": 0.9230769230769231
+  },
+  {
+   "linkage_id": "L00381",
+   "designation": "304217 (2006 QH142)",
+   "n_obj": 10,
+   "n_det": 11,
+   "frac": 0.9090909090909091
+  }
+ ],
+ "rec301_min_nights_2": 270,
+ "rec301_min_nights_4": 81,
+ "objects_301_in_>1_linkage": 2
+}

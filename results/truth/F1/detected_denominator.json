@@ -1,0 +1,14 @@
+{
+ "delta0.0": {
+  "denominator": 354,
+  "detected_>=3_nights_>=2_exp": 305
+ },
+ "delta0.5": {
+  "denominator": 301,
+  "detected_>=3_nights_>=2_exp": 271
+ },
+ "delta1.0": {
+  "denominator": 245,
+  "detected_>=3_nights_>=2_exp": 217
+ }
+}

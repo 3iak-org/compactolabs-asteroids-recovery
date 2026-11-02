@@ -1,0 +1,27 @@
+Orbital elements:  L00370
+   Perihelion 2014 Apr 20.17776 +/- 812 TT =  4:15:58 (JD 2456767.67776)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M   0.82481053 +/- 130              (J2000 ecliptic)
+n   0.17104305 +/- 0.0105           Peri.    2.85127 +/- 150
+a   3.21414717 +/- 0.132            Node   207.25537 +/- 1.7
+e   0.0609379 +/- 0.306             Incl.    7.09536 +/- 5.1
+P   5.76234                H 18.48  G  0.15   U  9.8
+q 3.01828352 +/- 0.86    Q 3.41001083 +/- 1.12
+From 11 observations 2014 Apr. 23-25; mean residual 0".12
+# State vector (heliocentric equatorial J2000):
+#   -2.586799803053  -1.436477107625  -0.595965302235 AU
+#   +5.214968161934  -8.458189337761  -2.296932080930 mAU/day
+# MOIDs: Me  2.573226 Ve  2.296310 Ea  2.013021 Ma  1.396445
+# MOIDs: Ju  1.549357 Sa  5.705532 Ur 15.232065 Ne 26.405399
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:49:09 (JD 2461346.825798)
+# Full range of obs: 2014 Apr. 23-25 (11 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 826.3 meters (assuming 10% albedo)
+# Score: -0.041211
+#  $Name=L00370  $Ty=2014  $Tm=04  $Td=20.177760  $MA=0.82481
+#  $ecc=0.0609380  $Eqnx=2000.
+#  $a=3.2141472  $Peri=2.85128  $Node=207.25538  $Incl=7.09536
+#  $EpJD=2456772.500  $q=3.018284  $T=2456767.677761  $H=18.5
+# Sigmas avail: 1

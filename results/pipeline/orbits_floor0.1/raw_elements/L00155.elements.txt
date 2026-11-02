@@ -1,0 +1,28 @@
+Orbital elements:  L00155
+   Perihelion 2012 Jan 25.78113 +/- 124 TT = 18:44:49 (JD 2455952.28113)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 142.40810735 +/- 15               (J2000 ecliptic)
+n   0.17362208 +/- 0.00764          Peri.   29.11347 +/- 3.1
+a   3.18223862 +/- 0.0933           Node    26.11265 +/- 0.9
+e   0.2204931 +/- 0.208             Incl.    5.60503 +/- 1.7
+P   5.67674                H 16.99  G  0.15   U  9.6
+q 2.48057686 +/- 0.734    Q 3.88390039 +/- 0.549
+From 18 observations 2014 Apr. 23-26; mean residual 0".05
+# State vector (heliocentric equatorial J2000):
+#   -3.271166834784  -1.733189750425  -0.779955510999 AU
+#   +3.161889541919  -6.360361088214  -3.604623324952 mAU/day
+# MOIDs: Me  2.168009 Ve  1.760803 Ea  1.493347 Ma  0.978803
+# MOIDs: Ju  1.524664 Sa  5.952962 Ur 14.660445 Ne 26.453258
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:51 (JD 2461346.825594)
+# Full range of obs: 2014 Apr. 23-26 (18 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Tisserand relative to Jupiter: 3.15339
+# Diameter 1642.6 meters (assuming 10% albedo)
+# Score: -0.037708
+#  $Name=L00155  $Ty=2012  $Tm=01  $Td=25.781132  $MA=142.40811
+#  $ecc=0.2204931  $Eqnx=2000.
+#  $a=3.1822386  $Peri=29.11347  $Node=26.11266  $Incl=5.60503
+#  $EpJD=2456772.500  $q=2.480577  $T=2455952.281132  $H=17.0
+# Sigmas avail: 1

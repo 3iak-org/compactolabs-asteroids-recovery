@@ -1,0 +1,27 @@
+Orbital elements:  L00374
+   Perihelion 2015 Apr 4.93667 +/- 243 TT = 22:28:48 (JD 2457117.43667)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5   Earth MOID: 0.8211      Find_Orb
+M 263.12875449 +/- 60               (J2000 ecliptic)
+n   0.28083776 +/- 0.00322          Peri.  301.51693 +/- 60
+a   2.30939936 +/- 0.0177           Node    28.79771 +/- 0.6
+e   0.2074729 +/- 0.114             Incl.    2.96713 +/- 2.1
+P   3.50953                H 19.95  G  0.15   U  9.4
+q 1.83026151 +/- 0.272    Q 2.78853720 +/- 0.253
+From 11 observations 2014 Apr. 23-25; mean residual 0".09
+# State vector (heliocentric equatorial J2000):
+#   -2.104878703659  -1.163927647823  -0.510258047891 AU
+#   +7.163662555238  -6.951296214770  -3.595255186085 mAU/day
+# MOIDs: Me  1.420444 Ve  1.102380 Ea  0.821114 Ma  0.448406
+# MOIDs: Ju  2.555776 Sa  6.369620 Ur 15.517133 Ne 27.295370
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:49:09 (JD 2461346.825802)
+# Full range of obs: 2014 Apr. 23-25 (11 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 421.6 meters (assuming 10% albedo)
+# Score: -0.113251
+#  $Name=L00374  $Ty=2015  $Tm=04  $Td=04.936674  $MA=263.12875
+#  $ecc=0.2074729  $Eqnx=2000.
+#  $a=2.3093994  $Peri=301.51694  $Node=28.79772  $Incl=2.96713
+#  $EpJD=2456772.500  $q=1.830262  $T=2457117.436674  $H=19.9
+# Sigmas avail: 1

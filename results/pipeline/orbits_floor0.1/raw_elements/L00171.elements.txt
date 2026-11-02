@@ -1,0 +1,28 @@
+Orbital elements:  L00171
+   Perihelion 2015 Jan 10.81189 +/- 187 TT = 19:29:07 (JD 2457033.31189)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 314.96909349 +/- 33               (J2000 ecliptic)
+n   0.17265664 +/- 0.00617          Peri.  247.66397 +/- 28
+a   3.19409021 +/- 0.0761           Node    23.25511 +/- 1.6
+e   0.1600846 +/- 0.0984            Incl.    4.93376 +/- 1.5
+P   5.70848                H 15.52  G  0.15   U  9.5
+q 2.68276544 +/- 0.25    Q 3.70541498 +/- 0.402
+From 15 observations 2014 Apr. 23-25; mean residual 0".04
+# State vector (heliocentric equatorial J2000):
+#   -2.471309746713  -1.345603332277  -0.619611636997 AU
+#   +6.562328283106  -7.265641533913  -4.111436035459 mAU/day
+# MOIDs: Me  2.218254 Ve  1.957787 Ea  1.671620 Ma  1.207888
+# MOIDs: Ju  1.426524 Sa  5.347247 Ur 14.909772 Ne 26.181821
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:52 (JD 2461346.825612)
+# Full range of obs: 2014 Apr. 23-25 (15 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Tisserand relative to Jupiter: 3.17008
+# Diameter 3237.3 meters (assuming 10% albedo)
+# Score: -0.046197
+#  $Name=L00171  $Ty=2015  $Tm=01  $Td=10.811888  $MA=314.96909
+#  $ecc=0.1600846  $Eqnx=2000.
+#  $a=3.1940902  $Peri=247.66397  $Node=23.25511  $Incl=4.93376
+#  $EpJD=2456772.500  $q=2.682765  $T=2457033.311888  $H=15.5
+# Sigmas avail: 1

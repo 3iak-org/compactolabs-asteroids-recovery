@@ -1,0 +1,28 @@
+Orbital elements:  L00360
+   Perihelion 2013 Mar 29.27558 +/- 97.7 TT =  6:36:49 (JD 2456380.77558)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M  66.87307383 +/- 8                (J2000 ecliptic)
+n   0.17071458 +/- 0.0236           Peri.   74.02574 +/- 33
+a   3.21826862 +/- 0.297            Node    32.62740 +/- 1.1
+e   0.3212547 +/- 0.224             Incl.   10.57972 +/- 5.4
+P   5.77342                H 18.89  G  0.15   U 10.3
+q 2.18438459 +/- 0.521    Q 4.25215265 +/- 1.11
+From 12 observations 2014 Apr. 23-25; mean residual 0".08
+# State vector (heliocentric equatorial J2000):
+#   -2.689397480286  -1.479974721038  -0.621651969801 AU
+#   +1.983617771359  -8.040258260224  -5.332014121829 mAU/day
+# MOIDs: Me  1.868795 Ve  1.477136 Ea  1.228586 Ma  0.634291
+# MOIDs: Ju  1.231804 Sa  5.890126 Ur 15.035061 Ne 26.008010
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:49:08 (JD 2461346.825788)
+# Full range of obs: 2014 Apr. 23-25 (12 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Tisserand relative to Jupiter: 3.08101
+# Diameter 686.1 meters (assuming 10% albedo)
+# Score: 0.080123
+#  $Name=L00360  $Ty=2013  $Tm=03  $Td=29.275577  $MA=66.87307
+#  $ecc=0.3212547  $Eqnx=2000.
+#  $a=3.2182686  $Peri=74.02575  $Node=32.62740  $Incl=10.57973
+#  $EpJD=2456772.500  $q=2.184385  $T=2456380.775577  $H=18.9
+# Sigmas avail: 1

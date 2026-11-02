@@ -1,0 +1,27 @@
+Orbital elements:  L00056
+   Perihelion 2012 Aug 28.91155 +/- 111 TT = 21:52:38 (JD 2456168.41155)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 109.18743408 +/- 21               (J2000 ecliptic)
+n   0.18074742 +/- 0.00171          Peri.   54.03459 +/- 33
+a   3.09804672 +/- 0.0195           Node    31.26685 +/- 0.38
+e   0.1623519 +/- 0.179             Incl.   12.52470 +/- 4.6
+P   5.45296                H 16.25  G  0.15   U  8.7
+q 2.59507275 +/- 0.566    Q 3.60102068 +/- 0.536
+From 14 observations 2014 Apr. 23-25; mean residual 0".02
+# State vector (heliocentric equatorial J2000):
+#   -2.861610209558  -1.564796303788  -0.671185887938 AU
+#   +3.349390513363  -6.749544205609  -5.044069618456 mAU/day
+# MOIDs: Me  2.288750 Ve  1.888745 Ea  1.632888 Ma  1.075345
+# MOIDs: Ju  1.851008 Sa  6.404700 Ur 15.114174 Ne 26.730062
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:41 (JD 2461346.825483)
+# Full range of obs: 2014 Apr. 23-25 (14 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 2308.3 meters (assuming 10% albedo)
+# Score: -0.249777
+#  $Name=L00056  $Ty=2012  $Tm=08  $Td=28.911551  $MA=109.18743
+#  $ecc=0.1623520  $Eqnx=2000.
+#  $a=3.0980467  $Peri=54.03460  $Node=31.26686  $Incl=12.52470
+#  $EpJD=2456772.500  $q=2.595073  $T=2456168.411552  $H=16.3
+# Sigmas avail: 1

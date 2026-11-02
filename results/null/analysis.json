@@ -1,0 +1,921 @@
+{
+ "real_frozen": {
+  "linkages": 385,
+  "by_class": {
+   "pure_known": 302,
+   "no_known_label": 77,
+   "mislink_known_plus_unlabelled": 6
+  },
+  "by_nights": {
+   "3": 295,
+   "4": 71,
+   "5": 19
+  }
+ },
+ "control": {
+  "n_realisations": 1,
+  "runs": [
+   "control_identity"
+  ],
+  "n_linkages": {
+   "n": 1,
+   "mean": 385.0,
+   "sd": null,
+   "min": 385.0,
+   "max": 385.0,
+   "values": [
+    385
+   ]
+  },
+  "unlabelled_linkages": {
+   "n": 1,
+   "mean": 77.0,
+   "sd": null,
+   "min": 77.0,
+   "max": 77.0,
+   "values": [
+    77
+   ]
+  },
+  "mostly_unlabelled_80pct": {
+   "n": 1,
+   "mean": 77.0,
+   "sd": null,
+   "min": 77.0,
+   "max": 77.0,
+   "values": [
+    77
+   ]
+  },
+  "multi_known_object_linkages": {
+   "n": 1,
+   "mean": 0.0,
+   "sd": null,
+   "min": 0.0,
+   "max": 0.0,
+   "values": [
+    0
+   ]
+  },
+  "n_linkages_3night": {
+   "n": 1,
+   "mean": 295.0,
+   "sd": null,
+   "min": 295.0,
+   "max": 295.0,
+   "values": [
+    295
+   ]
+  },
+  "n_linkages_4night": {
+   "n": 1,
+   "mean": 71.0,
+   "sd": null,
+   "min": 71.0,
+   "max": 71.0,
+   "values": [
+    71
+   ]
+  },
+  "n_linkages_5night": {
+   "n": 1,
+   "mean": 19.0,
+   "sd": null,
+   "min": 19.0,
+   "max": 19.0,
+   "values": [
+    19
+   ]
+  },
+  "tracklets": {
+   "n": 1,
+   "mean": 27070.0,
+   "sd": null,
+   "min": 27070.0,
+   "max": 27070.0,
+   "values": [
+    27070
+   ]
+  },
+  "heliolinc_clusters": {
+   "n": 1,
+   "mean": 8093.0,
+   "sd": null,
+   "min": 8093.0,
+   "max": 8093.0,
+   "values": [
+    8093
+   ]
+  }
+ },
+ "leaktest": {
+  "n_realisations": 1,
+  "runs": [
+   "leaktest_cyclic"
+  ],
+  "n_linkages": {
+   "n": 1,
+   "mean": 340.0,
+   "sd": null,
+   "min": 340.0,
+   "max": 340.0,
+   "values": [
+    340
+   ]
+  },
+  "unlabelled_linkages": {
+   "n": 1,
+   "mean": 75.0,
+   "sd": null,
+   "min": 75.0,
+   "max": 75.0,
+   "values": [
+    75
+   ]
+  },
+  "mostly_unlabelled_80pct": {
+   "n": 1,
+   "mean": 75.0,
+   "sd": null,
+   "min": 75.0,
+   "max": 75.0,
+   "values": [
+    75
+   ]
+  },
+  "multi_known_object_linkages": {
+   "n": 1,
+   "mean": 5.0,
+   "sd": null,
+   "min": 5.0,
+   "max": 5.0,
+   "values": [
+    5
+   ]
+  },
+  "n_linkages_3night": {
+   "n": 1,
+   "mean": 340.0,
+   "sd": null,
+   "min": 340.0,
+   "max": 340.0,
+   "values": [
+    340
+   ]
+  },
+  "n_linkages_4night": {
+   "n": 1,
+   "mean": 0.0,
+   "sd": null,
+   "min": 0.0,
+   "max": 0.0,
+   "values": [
+    0
+   ]
+  },
+  "n_linkages_5night": {
+   "n": 1,
+   "mean": 0.0,
+   "sd": null,
+   "min": 0.0,
+   "max": 0.0,
+   "values": [
+    0
+   ]
+  },
+  "tracklets": {
+   "n": 1,
+   "mean": 27070.0,
+   "sd": null,
+   "min": 27070.0,
+   "max": 27070.0,
+   "values": [
+    27070
+   ]
+  },
+  "heliolinc_clusters": {
+   "n": 1,
+   "mean": 7525.0,
+   "sd": null,
+   "min": 7525.0,
+   "max": 7525.0,
+   "values": [
+    7525
+   ]
+  }
+ },
+ "perm": {
+  "n_realisations": 10,
+  "runs": [
+   "perm_02413",
+   "perm_03142",
+   "perm_13024",
+   "perm_14203",
+   "perm_20314",
+   "perm_24130",
+   "perm_30241",
+   "perm_31420",
+   "perm_41302",
+   "perm_42031"
+  ],
+  "n_linkages": {
+   "n": 10,
+   "mean": 44.9,
+   "sd": 6.5903970543005475,
+   "min": 37.0,
+   "max": 58.0,
+   "values": [
+    45,
+    41,
+    41,
+    37,
+    50,
+    58,
+    47,
+    39,
+    40,
+    51
+   ]
+  },
+  "unlabelled_linkages": {
+   "n": 10,
+   "mean": 0.9,
+   "sd": 0.8755950357709132,
+   "min": 0.0,
+   "max": 2.0,
+   "values": [
+    1,
+    0,
+    2,
+    1,
+    1,
+    2,
+    0,
+    0,
+    0,
+    2
+   ]
+  },
+  "mostly_unlabelled_80pct": {
+   "n": 10,
+   "mean": 1.4,
+   "sd": 1.07496769977314,
+   "min": 0.0,
+   "max": 3.0,
+   "values": [
+    1,
+    1,
+    3,
+    1,
+    1,
+    3,
+    2,
+    0,
+    0,
+    2
+   ]
+  },
+  "multi_known_object_linkages": {
+   "n": 10,
+   "mean": 37.5,
+   "sd": 4.527692569068709,
+   "min": 33.0,
+   "max": 46.0,
+   "values": [
+    41,
+    36,
+    33,
+    33,
+    43,
+    46,
+    34,
+    35,
+    35,
+    39
+   ]
+  },
+  "n_linkages_3night": {
+   "n": 10,
+   "mean": 44.9,
+   "sd": 6.5903970543005475,
+   "min": 37.0,
+   "max": 58.0,
+   "values": [
+    45,
+    41,
+    41,
+    37,
+    50,
+    58,
+    47,
+    39,
+    40,
+    51
+   ]
+  },
+  "n_linkages_4night": {
+   "n": 10,
+   "mean": 0.0,
+   "sd": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "values": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "n_linkages_5night": {
+   "n": 10,
+   "mean": 0.0,
+   "sd": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "values": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "tracklets": {
+   "n": 10,
+   "mean": 27070.0,
+   "sd": 0.0,
+   "min": 27070.0,
+   "max": 27070.0,
+   "values": [
+    27070,
+    27070,
+    27070,
+    27070,
+    27070,
+    27070,
+    27070,
+    27070,
+    27070,
+    27070
+   ]
+  },
+  "heliolinc_clusters": {
+   "n": 10,
+   "mean": 4242.7,
+   "sd": 191.03812882947392,
+   "min": 3906.0,
+   "max": 4590.0,
+   "values": [
+    4300,
+    3972,
+    3906,
+    4284,
+    4320,
+    4281,
+    4210,
+    4590,
+    4330,
+    4234
+   ]
+  }
+ },
+ "plant": {
+  "n_realisations": 1,
+  "runs": [
+   "plant_identity"
+  ],
+  "n_linkages": {
+   "n": 1,
+   "mean": 404.0,
+   "sd": null,
+   "min": 404.0,
+   "max": 404.0,
+   "values": [
+    404
+   ]
+  },
+  "unlabelled_linkages": {
+   "n": 1,
+   "mean": 96.0,
+   "sd": null,
+   "min": 96.0,
+   "max": 96.0,
+   "values": [
+    96
+   ]
+  },
+  "mostly_unlabelled_80pct": {
+   "n": 1,
+   "mean": 96.0,
+   "sd": null,
+   "min": 96.0,
+   "max": 96.0,
+   "values": [
+    96
+   ]
+  },
+  "multi_known_object_linkages": {
+   "n": 1,
+   "mean": 0.0,
+   "sd": null,
+   "min": 0.0,
+   "max": 0.0,
+   "values": [
+    0
+   ]
+  },
+  "n_linkages_3night": {
+   "n": 1,
+   "mean": 306.0,
+   "sd": null,
+   "min": 306.0,
+   "max": 306.0,
+   "values": [
+    306
+   ]
+  },
+  "n_linkages_4night": {
+   "n": 1,
+   "mean": 73.0,
+   "sd": null,
+   "min": 73.0,
+   "max": 73.0,
+   "values": [
+    73
+   ]
+  },
+  "n_linkages_5night": {
+   "n": 1,
+   "mean": 25.0,
+   "sd": null,
+   "min": 25.0,
+   "max": 25.0,
+   "values": [
+    25
+   ]
+  },
+  "tracklets": {
+   "n": 1,
+   "mean": 27170.0,
+   "sd": null,
+   "min": 27170.0,
+   "max": 27170.0,
+   "values": [
+    27170
+   ]
+  },
+  "heliolinc_clusters": {
+   "n": 1,
+   "mean": 8236.0,
+   "sd": null,
+   "min": 8236.0,
+   "max": 8236.0,
+   "values": [
+    8236
+   ]
+  }
+ },
+ "repeat": {
+  "n_realisations": 1,
+  "runs": [
+   "repeat_perm_13024"
+  ],
+  "n_linkages": {
+   "n": 1,
+   "mean": 41.0,
+   "sd": null,
+   "min": 41.0,
+   "max": 41.0,
+   "values": [
+    41
+   ]
+  },
+  "unlabelled_linkages": {
+   "n": 1,
+   "mean": 2.0,
+   "sd": null,
+   "min": 2.0,
+   "max": 2.0,
+   "values": [
+    2
+   ]
+  },
+  "mostly_unlabelled_80pct": {
+   "n": 1,
+   "mean": 3.0,
+   "sd": null,
+   "min": 3.0,
+   "max": 3.0,
+   "values": [
+    3
+   ]
+  },
+  "multi_known_object_linkages": {
+   "n": 1,
+   "mean": 33.0,
+   "sd": null,
+   "min": 33.0,
+   "max": 33.0,
+   "values": [
+    33
+   ]
+  },
+  "n_linkages_3night": {
+   "n": 1,
+   "mean": 41.0,
+   "sd": null,
+   "min": 41.0,
+   "max": 41.0,
+   "values": [
+    41
+   ]
+  },
+  "n_linkages_4night": {
+   "n": 1,
+   "mean": 0.0,
+   "sd": null,
+   "min": 0.0,
+   "max": 0.0,
+   "values": [
+    0
+   ]
+  },
+  "n_linkages_5night": {
+   "n": 1,
+   "mean": 0.0,
+   "sd": null,
+   "min": 0.0,
+   "max": 0.0,
+   "values": [
+    0
+   ]
+  },
+  "tracklets": {
+   "n": 1,
+   "mean": 27070.0,
+   "sd": null,
+   "min": 27070.0,
+   "max": 27070.0,
+   "values": [
+    27070
+   ]
+  },
+  "heliolinc_clusters": {
+   "n": 1,
+   "mean": 3906.0,
+   "sd": null,
+   "min": 3906.0,
+   "max": 3906.0,
+   "values": [
+    3906
+   ]
+  }
+ },
+ "sky": {
+  "n_realisations": 10,
+  "runs": [
+   "sky_101",
+   "sky_102",
+   "sky_103",
+   "sky_104",
+   "sky_105",
+   "sky_106",
+   "sky_107",
+   "sky_108",
+   "sky_109",
+   "sky_110"
+  ],
+  "n_linkages": {
+   "n": 10,
+   "mean": 35.0,
+   "sd": 9.092121131323903,
+   "min": 25.0,
+   "max": 55.0,
+   "values": [
+    33,
+    35,
+    25,
+    29,
+    29,
+    35,
+    27,
+    45,
+    55,
+    37
+   ]
+  },
+  "unlabelled_linkages": {
+   "n": 10,
+   "mean": 0.5,
+   "sd": 0.7071067811865476,
+   "min": 0.0,
+   "max": 2.0,
+   "values": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    2,
+    0
+   ]
+  },
+  "mostly_unlabelled_80pct": {
+   "n": 10,
+   "mean": 1.2,
+   "sd": 0.9189365834726815,
+   "min": 0.0,
+   "max": 3.0,
+   "values": [
+    2,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    2,
+    3,
+    1
+   ]
+  },
+  "multi_known_object_linkages": {
+   "n": 10,
+   "mean": 27.5,
+   "sd": 7.245688373094719,
+   "min": 21.0,
+   "max": 44.0,
+   "values": [
+    28,
+    25,
+    22,
+    25,
+    21,
+    24,
+    22,
+    36,
+    44,
+    28
+   ]
+  },
+  "n_linkages_3night": {
+   "n": 10,
+   "mean": 35.0,
+   "sd": 9.092121131323903,
+   "min": 25.0,
+   "max": 55.0,
+   "values": [
+    33,
+    35,
+    25,
+    29,
+    29,
+    35,
+    27,
+    45,
+    55,
+    37
+   ]
+  },
+  "n_linkages_4night": {
+   "n": 10,
+   "mean": 0.0,
+   "sd": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "values": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "n_linkages_5night": {
+   "n": 10,
+   "mean": 0.0,
+   "sd": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "values": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "tracklets": {
+   "n": 10,
+   "mean": 27131.7,
+   "sd": 96.63338507529947,
+   "min": 27067.0,
+   "max": 27273.0,
+   "values": [
+    27075,
+    27067,
+    27273,
+    27068,
+    27271,
+    27271,
+    27073,
+    27077,
+    27070,
+    27072
+   ]
+  },
+  "heliolinc_clusters": {
+   "n": 10,
+   "mean": 3508.9,
+   "sd": 695.9491440551609,
+   "min": 2689.0,
+   "max": 4698.0,
+   "values": [
+    3382,
+    3183,
+    2913,
+    2689,
+    3050,
+    3109,
+    3371,
+    4323,
+    4698,
+    4371
+   ]
+  }
+ },
+ "features": {
+  "residue_real(no_known_label)": {
+   "n": 77,
+   "n_det_q10_50_90": [
+    10.0,
+    13.0,
+    15.0
+   ],
+   "astromRMS_q10_50_90": [
+    0.06452,
+    0.0957,
+    0.1511
+   ],
+   "mag_median_q10_50_90": [
+    22.206436920166016,
+    22.69122886657715,
+    23.112839126586916
+   ],
+   "frac_3night": 0.8961038961038961,
+   "orbit_a_q10_50_90": [
+    2.338237,
+    2.901549,
+    3.1966156000000003
+   ],
+   "orbit_e_q10_50_90": [
+    0.0620118,
+    0.152803,
+    0.31185240000000025
+   ]
+  },
+  "pure_known_real": {
+   "n": 302,
+   "n_det_q10_50_90": [
+    11.100000000000001,
+    14.0,
+    18.0
+   ],
+   "astromRMS_q10_50_90": [
+    0.02828,
+    0.06645000000000001,
+    0.13042000000000012
+   ],
+   "mag_median_q10_50_90": [
+    19.82015151977539,
+    21.583703994750977,
+    22.665845489501955
+   ],
+   "orbit_a_q10_50_90": [
+    2.2805879,
+    2.6509415,
+    3.1377061000000004
+   ]
+  },
+  "perm_all": {
+   "n": 449,
+   "n_det_q10_50_90": [
+    7.0,
+    11.0,
+    14.0
+   ],
+   "astromRMS_q10_50_90": [
+    0.5527599999999999,
+    0.8778,
+    0.9794200000000001
+   ],
+   "mag_median_q10_50_90": [
+    20.629854,
+    21.922047,
+    22.74342
+   ],
+   "frac_3night": 1.0,
+   "orbit_a_q10_50_90": [
+    -0.8793692,
+    -9.7e-05,
+    2.855968
+   ],
+   "orbit_e_q10_50_90": [
+    0.23512080000000002,
+    1.610807,
+    9714.9094878
+   ],
+   "frac_with_known_object_2plus_dets": 0.977728285077951
+  },
+  "perm_unlabelled": {
+   "n": 9,
+   "n_det_q10_50_90": [
+    6.8,
+    10.0,
+    12.4
+   ],
+   "astromRMS_q10_50_90": [
+    0.2454,
+    0.7476,
+    0.85936
+   ],
+   "mag_median_q10_50_90": [
+    22.4767722,
+    22.646652,
+    22.9337817
+   ]
+  },
+  "sky_all": {
+   "n": 350,
+   "n_det_q10_50_90": [
+    7.0,
+    11.0,
+    13.100000000000023
+   ],
+   "astromRMS_q10_50_90": [
+    0.63928,
+    0.88985,
+    0.98192
+   ],
+   "mag_median_q10_50_90": [
+    20.6836682,
+    21.83278525,
+    22.74739435
+   ],
+   "frac_3night": 1.0,
+   "orbit_a_q10_50_90": [
+    -1.1268749,
+    -7.25e-05,
+    2.244813300000004
+   ],
+   "orbit_e_q10_50_90": [
+    0.21733419999999998,
+    1.5411074999999999,
+    9246.043572900004
+   ],
+   "frac_with_known_object_2plus_dets": 0.9742857142857143
+  },
+  "sky_unlabelled": {
+   "n": 5,
+   "n_det_q10_50_90": [
+    6.4,
+    11.0,
+    13.2
+   ],
+   "astromRMS_q10_50_90": [
+    0.80854,
+    0.8709,
+    0.96996
+   ],
+   "mag_median_q10_50_90": [
+    22.6778406,
+    22.747206,
+    22.994667999999997
+   ]
+  }
+ }
+}

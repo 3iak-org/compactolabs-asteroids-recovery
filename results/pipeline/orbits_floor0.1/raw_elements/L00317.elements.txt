@@ -1,0 +1,27 @@
+Orbital elements:  L00317
+   Perihelion 2014 Apr 19.49360 +/- 128 TT = 11:50:46 (JD 2456766.99360)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M   1.26397554 +/- 29               (J2000 ecliptic)
+n   0.22954642 +/- 0.01             Peri.  180.99048 +/- 33
+a   2.64173367 +/- 0.0769           Node    29.40803 +/- 0.31
+e   0.0702123 +/- 0.0809            Incl.    9.30835 +/- 2.7
+P   4.29372                H 19.22  G  0.15   U  9.7
+q 2.45625143 +/- 0.285    Q 2.82721590 +/- 0.132
+From 12 observations 2014 Apr. 25-27 (46.7 hr); mean residual 0".07
+# State vector (heliocentric equatorial J2000):
+#   -2.086984960824  -1.181601896162  -0.530790260211 AU
+#   +5.903492533755  -8.008240311753  -5.472068185570 mAU/day
+# MOIDs: Me  2.010496 Ve  1.734944 Ea  1.450899 Ma  0.830933
+# MOIDs: Ju  2.128105 Sa  6.313026 Ur 15.794109 Ne 26.991834
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:49:04 (JD 2461346.825745)
+# Full range of obs: 2014 Apr. 25-27 (46.7 hr) (12 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 589.4 meters (assuming 10% albedo)
+# Score: -0.206948
+#  $Name=L00317  $Ty=2014  $Tm=04  $Td=19.493595  $MA=1.26398
+#  $ecc=0.0702123  $Eqnx=2000.
+#  $a=2.6417337  $Peri=180.99049  $Node=29.40804  $Incl=9.30835
+#  $EpJD=2456772.500  $q=2.456251  $T=2456766.993595  $H=19.2
+# Sigmas avail: 1

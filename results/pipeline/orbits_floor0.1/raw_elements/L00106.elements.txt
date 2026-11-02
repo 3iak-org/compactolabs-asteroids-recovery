@@ -1,0 +1,27 @@
+Orbital elements:  L00106
+   Perihelion 2014 Nov 4.75521 +/- 52.7 TT = 18:07:30 (JD 2456966.25521)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5   Earth MOID: 0.8184      Find_Orb
+M 302.57701064 +/- 12               (J2000 ecliptic)
+n   0.29636874 +/- 0.0136           Peri.  259.52878 +/- 14
+a   2.22799622 +/- 0.0683           Node    29.33552 +/- 0.20
+e   0.1797886 +/- 0.00569           Incl.    4.75377 +/- 0.9
+P   3.32561                H 19.86  G  0.15   U  9.9
+q 1.82742781 +/- 0.063    Q 2.62856463 +/- 0.0755
+From 15 observations 2014 Apr. 23-25; mean residual 0".03
+# State vector (heliocentric equatorial J2000):
+#   -1.754684351983  -1.005677344508  -0.444989427580 AU
+#   +8.195900136942  -8.050446032101  -4.581881283504 mAU/day
+# MOIDs: Me  1.371823 Ve  1.101051 Ea  0.818363 Ma  0.392262
+# MOIDs: Ju  2.536368 Sa  6.419103 Ur 15.830874 Ne 27.295221
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:46 (JD 2461346.825539)
+# Full range of obs: 2014 Apr. 23-25 (15 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 437.6 meters (assuming 10% albedo)
+# Score: -0.247453
+#  $Name=L00106  $Ty=2014  $Tm=11  $Td=04.755214  $MA=302.57701
+#  $ecc=0.1797886  $Eqnx=2000.
+#  $a=2.2279962  $Peri=259.52879  $Node=29.33552  $Incl=4.75377
+#  $EpJD=2456772.500  $q=1.827428  $T=2456966.255214  $H=19.9
+# Sigmas avail: 1

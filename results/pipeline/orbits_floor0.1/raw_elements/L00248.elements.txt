@@ -1,0 +1,27 @@
+Orbital elements:  L00248
+   Perihelion 2014 Aug 3.92819 +/- 42.8 TT = 22:16:35 (JD 2456873.42819)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 339.45374428 +/- 8                (J2000 ecliptic)
+n   0.20357301 +/- 0.000983         Peri.  202.30408 +/- 13
+a   2.86190962 +/- 0.00921          Node    32.33048 +/- 0.9
+e   0.0717497 +/- 0.197             Incl.    1.97963 +/- 0.9
+P   4.84154                H 19.19  G  0.15   U  8.2
+q 2.65656846 +/- 0.556    Q 3.06725079 +/- 0.572
+From 14 observations 2014 Apr. 23-25; mean residual 0".05
+# State vector (heliocentric equatorial J2000):
+#   -2.291445229752  -1.261204853524  -0.544359764435 AU
+#   +5.834657418986  -8.256498758600  -3.988840097989 mAU/day
+# MOIDs: Me  2.194956 Ve  1.932675 Ea  1.645338 Ma  1.067595
+# MOIDs: Ju  1.913425 Sa  5.994488 Ur 15.497292 Ne 26.748723
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:57 (JD 2461346.825665)
+# Full range of obs: 2014 Apr. 23-25 (14 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 597.0 meters (assuming 10% albedo)
+# Score: -0.189268
+#  $Name=L00248  $Ty=2014  $Tm=08  $Td=03.928190  $MA=339.45374
+#  $ecc=0.0717497  $Eqnx=2000.
+#  $a=2.8619096  $Peri=202.30408  $Node=32.33049  $Incl=1.97964
+#  $EpJD=2456772.500  $q=2.656568  $T=2456873.428191  $H=19.2
+# Sigmas avail: 1

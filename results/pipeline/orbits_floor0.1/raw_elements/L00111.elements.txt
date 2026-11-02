@@ -1,0 +1,28 @@
+Orbital elements:  L00111
+   Perihelion 2015 Apr 5.28378 +/- 233 TT =  6:48:38 (JD 2457117.78378)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 301.38751871 +/- 42               (J2000 ecliptic)
+n   0.16975162 +/- 0.0092           Peri.  301.03892 +/- 33
+a   3.23042820 +/- 0.117            Node   348.93277 +/- 7
+e   0.1853695 +/- 0.0576            Incl.    0.57679 +/- 0.12
+P   5.80618                H 17.36  G  0.15   U  9.7
+q 2.63160526 +/- 0.0918    Q 3.82925114 +/- 0.324
+From 12 observations 2014 Apr. 23-25; mean residual 0".03
+# State vector (heliocentric equatorial J2000):
+#   -2.575833300890  -1.422160818546  -0.638795286571 AU
+#   +6.739999736851  -7.053606635832  -3.127001412506 mAU/day
+# MOIDs: Me  2.179683 Ve  1.904008 Ea  1.615081 Ma  1.198534
+# MOIDs: Ju  1.347487 Sa  5.208513 Ur 14.667487 Ne 26.099762
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:47 (JD 2461346.825545)
+# Full range of obs: 2014 Apr. 23-25 (12 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Tisserand relative to Jupiter: 3.15920
+# Diameter 1384.2 meters (assuming 10% albedo)
+# Score: -0.066518
+#  $Name=L00111  $Ty=2015  $Tm=04  $Td=05.283776  $MA=301.38752
+#  $ecc=0.1853695  $Eqnx=2000.
+#  $a=3.2304282  $Peri=301.03893  $Node=348.93278  $Incl=0.57680
+#  $EpJD=2456772.500  $q=2.631605  $T=2457117.783777  $H=17.4
+# Sigmas avail: 1

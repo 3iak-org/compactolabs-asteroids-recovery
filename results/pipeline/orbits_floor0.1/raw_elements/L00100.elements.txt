@@ -1,0 +1,27 @@
+Orbital elements:  L00100
+   Perihelion 2012 Dec 22.07749 +/- 52.4 TT =  1:51:35 (JD 2456283.57749)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 115.17329440 +/- 9                (J2000 ecliptic)
+n   0.23556553 +/- 0.00654          Peri.   53.67730 +/- 15
+a   2.59653915 +/- 0.048            Node    29.87075 +/- 0.025
+e   0.1244487 +/- 0.085             Incl.   16.97591 +/- 3.6
+P   4.18401                H 18.10  G  0.15   U  9.4
+q 2.27340299 +/- 0.179    Q 2.91967532 +/- 0.275
+From 15 observations 2014 Apr. 23-25; mean residual 0".03
+# State vector (heliocentric equatorial J2000):
+#   -2.376848140667  -1.289926991977  -0.572552337878 AU
+#   +3.952226061737  -6.843760672084  -6.138193738954 mAU/day
+# MOIDs: Me  1.970561 Ve  1.578765 Ea  1.324033 Ma  0.827977
+# MOIDs: Ju  2.465979 Sa  6.846676 Ur 15.663032 Ne 27.370944
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:46 (JD 2461346.825533)
+# Full range of obs: 2014 Apr. 23-25 (15 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 985.7 meters (assuming 10% albedo)
+# Score: -0.155970
+#  $Name=L00100  $Ty=2012  $Tm=12  $Td=22.077492  $MA=115.17329
+#  $ecc=0.1244488  $Eqnx=2000.
+#  $a=2.5965392  $Peri=53.67730  $Node=29.87076  $Incl=16.97591
+#  $EpJD=2456772.500  $q=2.273403  $T=2456283.577492  $H=18.1
+# Sigmas avail: 1

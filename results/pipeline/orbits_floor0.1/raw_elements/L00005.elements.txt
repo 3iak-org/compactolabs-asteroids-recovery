@@ -1,0 +1,27 @@
+Orbital elements:  L00005
+   Perihelion 2014 Aug 24.45645 +/- 9.13 TT = 10:57:17 (JD 2456893.95645)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 332.52089583 +/- 1.2              (J2000 ecliptic)
+n   0.22624655 +/- 0.00704          Peri.  223.93642 +/- 1.7
+a   2.66735853 +/- 0.0553           Node    32.54023 +/- 0.10
+e   0.2433914 +/- 0.00449           Incl.   12.60303 +/- 0.8
+P   4.35634                H 16.24  G  0.15   U  9.4
+q 2.01814621 +/- 0.0489    Q 3.31657085 +/- 0.0638
+From 15 observations 2014 Apr. 23-25; mean residual 0".01
+# State vector (heliocentric equatorial J2000):
+#   -1.819133323706  -1.035731825309  -0.441924362215 AU
+#   +8.116820343326  -7.694909735464  -6.371085480710 mAU/day
+# MOIDs: Me  1.554180 Ve  1.304929 Ea  1.024618 Ma  0.520228
+# MOIDs: Ju  1.803912 Sa  5.806903 Ur 15.572497 Ne 26.568641
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:36 (JD 2461346.825425)
+# Full range of obs: 2014 Apr. 23-25 (15 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 2317.9 meters (assuming 10% albedo)
+# Score: -0.269435
+#  $Name=L00005  $Ty=2014  $Tm=08  $Td=24.456451  $MA=332.52090
+#  $ecc=0.2433915  $Eqnx=2000.
+#  $a=2.6673585  $Peri=223.93643  $Node=32.54024  $Incl=12.60303
+#  $EpJD=2456772.500  $q=2.018146  $T=2456893.956452  $H=16.2
+# Sigmas avail: 1

@@ -1,0 +1,27 @@
+Orbital elements:  L00033
+   Perihelion 2015 Jan 21.99443 +/- 64.9 TT = 23:51:58 (JD 2457044.49443)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5   Earth MOID: 0.8456      Find_Orb
+M 280.24032161 +/- 17               (J2000 ecliptic)
+n   0.29324011 +/- 0.00593          Peri.  279.41570 +/- 18
+a   2.24381539 +/- 0.0302           Node    32.21122 +/- 0.26
+e   0.1772561 +/- 0.011             Incl.    6.53169 +/- 1.2
+P   3.36109                H 15.58  G  0.15   U  9.4
+q 1.84608542 +/- 0.00767    Q 2.64154537 +/- 0.0596
+From 13 observations 2014 Apr. 23-25; mean residual 0".02
+# State vector (heliocentric equatorial J2000):
+#   -1.912572996108  -1.076765102896  -0.463382187307 AU
+#   +7.603688771253  -7.297875680500  -4.568672980606 mAU/day
+# MOIDs: Me  1.410898 Ve  1.120270 Ea  0.845575 Ma  0.466281
+# MOIDs: Ju  2.632105 Sa  6.460434 Ur 15.721244 Ne 27.369389
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:39 (JD 2461346.825458)
+# Full range of obs: 2014 Apr. 23-25 (13 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 3152.7 meters (assuming 10% albedo)
+# Score: -0.266213
+#  $Name=L00033  $Ty=2015  $Tm=01  $Td=21.994427  $MA=280.24032
+#  $ecc=0.1772561  $Eqnx=2000.
+#  $a=2.2438154  $Peri=279.41571  $Node=32.21123  $Incl=6.53170
+#  $EpJD=2456772.500  $q=1.846085  $T=2457044.494427  $H=15.6
+# Sigmas avail: 1

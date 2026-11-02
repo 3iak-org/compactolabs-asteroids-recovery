@@ -1,0 +1,150 @@
+{
+ "meas_files_sha_match_manifest": "23/23",
+ "meas_rows": 1584452,
+ "meas_unique_measid": 1584452,
+ "labels_mine": {
+  "n": 7206,
+  "objects": 680,
+  "ambiguous": 0,
+  "sep_p50_p90_p99": [
+   0.076,
+   0.254,
+   0.788
+  ]
+ },
+ "labels_theirs": {
+  "n": 7206,
+  "objects": 680,
+  "ambiguous": 0
+ },
+ "labels_compare": {
+  "both_same": 7206,
+  "both_diff": 0,
+  "mine_only": 0,
+  "theirs_only": 0
+ },
+ "sep_median_V_lt19": 0.023,
+ "sep_median_V_23_24": 0.167,
+ "input_rule_rows": 39753,
+ "input_rule_same_measids_as_input_labels": true,
+ "input_labelled": {
+  "n": 7084,
+  "objects": 671
+ },
+ "linkages": 385,
+ "linkage_dets": 5482,
+ "linkage_nights_hist": {
+  "3": 295,
+  "4": 71,
+  "5": 19
+ },
+ "denominator_recomputed": {
+  "0.0": 354,
+  "0.5": 301,
+  "1.0": 245
+ },
+ "denominator_sets_equal_committed": [
+  true,
+  true,
+  true
+ ],
+ "detectable_2arcsec": 271,
+ "pairdets_idstring_to_dets_idx_max_sep_arcsec": 0.00025,
+ "score": {
+  "recovered_all": 305,
+  "rec301": 270,
+  "completeness": 0.897,
+  "rec354": 302,
+  "rec245": 221,
+  "pure": 302,
+  "purity": 0.7844,
+  "mislink_multi_known": 0,
+  "known_plus_unlabelled": 6,
+  "no_label": 77,
+  "linkage_dets_labelled": 4462,
+  "linkage_objects": 306,
+  "rec_in_271": 270,
+  "eff_vs_271": 0.9963
+ },
+ "stage_of_301": {
+  "S1": 271,
+  "S2": 271,
+  "S3": 271,
+  "S4": 270,
+  "S1_eq_DET271": true,
+  "S1_minus_DET271": [],
+  "DET271_minus_S1": []
+ },
+ "stage_table_identical": true,
+ "linking_loss": [
+  "(2014 HB455)"
+ ],
+ "recovered_not_in_301": 35,
+ "findable_input_any": 308,
+ "found_any": 305,
+ "findable_301": 271,
+ "lost30": {
+  "n": 30,
+  "unc_gt2_or_none": 9,
+  "unc_none": 5
+ },
+ "known_plus_unlabelled": [
+  {
+   "linkage_id": "L00228",
+   "object": "56170 Rolandovillazon (1999 FK6)",
+   "n": 19,
+   "n_obj": 18,
+   "unl_sep_min": 0.42,
+   "unl_sep_max": 0.42
+  },
+  {
+   "linkage_id": "L00369",
+   "object": "394829 (2008 SH144)",
+   "n": 13,
+   "n_obj": 12,
+   "unl_sep_min": 0.56,
+   "unl_sep_max": 0.56
+  },
+  {
+   "linkage_id": "L00381",
+   "object": "304217 (2006 QH142)",
+   "n": 11,
+   "n_obj": 10,
+   "unl_sep_min": 0.89,
+   "unl_sep_max": 0.89
+  },
+  {
+   "linkage_id": "L00383",
+   "object": "(2015 PA360)",
+   "n": 14,
+   "n_obj": 5,
+   "unl_sep_min": 60.6,
+   "unl_sep_max": 133.69
+  },
+  {
+   "linkage_id": "L00384",
+   "object": "693986 (2015 PE18)",
+   "n": 13,
+   "n_obj": 8,
+   "unl_sep_min": 111.53,
+   "unl_sep_max": 112.83
+  },
+  {
+   "linkage_id": "L00385",
+   "object": "(2015 PY133)",
+   "n": 9,
+   "n_obj": 2,
+   "unl_sep_min": 252.46,
+   "unl_sep_max": 295.38
+  }
+ ],
+ "purity_outliers_attached": 0.7922,
+ "their_final_class_counts": {
+  "pure_known": 302,
+  "residue": 76,
+  "known_with_outlier_detection": 3,
+  "mislink_known_plus_other": 3,
+  "artifact": 1
+ },
+ "control_30arcsec_east_labels": 98
+}

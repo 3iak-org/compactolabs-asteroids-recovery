@@ -1,0 +1,53 @@
+{
+ "counts": {
+  "pure_known": 302,
+  "residue": 76,
+  "known_with_outlier_detection": 3,
+  "mislink_known_plus_other": 3,
+  "known_via_MPC (2025 OG675)": 1
+ },
+ "n": 385,
+ "residue": 76,
+ "residue_itf_tracklets": {
+  "3.0": 47,
+  "2.0": 24,
+  "1.0": 3,
+  "0.0": 2
+ },
+ "residue_mpc_verdict": {
+  "itf_tracklets": 72,
+  "unmatched": 2,
+  "partial_match": 2
+ },
+ "residue_itf_frac_ge_0p9": 41,
+ "residue_itf_frac_ge_0p5": 72,
+ "strict_purity": "302/385",
+ "purity_with_known_via_MPC": "303/385",
+ "night_itf_fraction_residue": {
+  "2014-04-22": {
+   "sum": 228,
+   "count": 258,
+   "frac": 0.884
+  },
+  "2014-04-23": {
+   "sum": 301,
+   "count": 320,
+   "frac": 0.941
+  },
+  "2014-04-24": {
+   "sum": 286,
+   "count": 313,
+   "frac": 0.914
+  },
+  "2014-04-25": {
+   "sum": 12,
+   "count": 70,
+   "frac": 0.171
+  },
+  "2014-04-26": {
+   "sum": 0,
+   "count": 25,
+   "frac": 0.0
+  }
+ }
+}

@@ -1,0 +1,13 @@
+validation lr_truth (mine, 2-body) vs check's SBDB_dchi2-F_dchi2 (OpenOrb n-body): median diff -0.004, 90th pct |diff| 0.535
+[all] n=273: JPL inside find_orb 6-D 3sigma (data-derived N) 193/273; (find_orb C as written, raw solve, incl. non-PD) 182/273; inside F's 3sigma likelihood region (lr<=20.06) 226/273; find_orb per-element 3sigma all 6 259/273; OpenOrb 99.73% all 6 61/273
+[JPL cc<=5] n=232: JPL inside find_orb 6-D 3sigma (data-derived N) 179/232; (find_orb C as written, raw solve, incl. non-PD) 169/232; inside F's 3sigma likelihood region (lr<=20.06) 208/232; find_orb per-element 3sigma all 6 222/232; OpenOrb 99.73% all 6 45/232
+[JPL cc>=6] n=41: JPL inside find_orb 6-D 3sigma (data-derived N) 14/41; (find_orb C as written, raw solve, incl. non-PD) 13/41; inside F's 3sigma likelihood region (lr<=20.06) 18/41; find_orb per-element 3sigma all 6 37/41; OpenOrb 99.73% all 6 16/41
+[the 7] n=7: JPL inside find_orb 6-D 3sigma (data-derived N) 4/7; (find_orb C as written, raw solve, incl. non-PD) 4/7; inside F's 3sigma likelihood region (lr<=20.06) 4/7; find_orb per-element 3sigma all 6 7/7; OpenOrb 99.73% all 6 7/7
+linkage_id    verdict  jpl_cc  D2_truth_fisher  D2_truth_raw   lr_truth  lr_truth_check    SBDB_verdict  fo_all6_in_3sig  oo_all6_in
+    L00075      agree       0         2.149864      2.739803   1.796701        2.056887           agree             True        True
+    L00129      agree       2         7.693502     11.128562   7.444087        7.807600           agree             True        True
+    L00138      agree       9        87.741249    136.932325  90.313919       91.725416 disagree-centre             True        True
+    L00233      agree       9         5.411957      7.851024   5.104941        5.468252           agree             True        True
+    L00242 agree-weak       9       214.637174    268.229560 194.492570      193.111214 disagree-centre             True        True
+    L00246 agree-weak       9        20.524297     23.997413  20.266278       20.837522           agree             True        True
+    L00282      agree       0        10.027632     12.518350  10.434214        9.815550           agree             True        True

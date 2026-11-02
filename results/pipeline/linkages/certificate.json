@@ -1,0 +1,14 @@
+{
+ "linked_rows": 5482,
+ "max_time_mismatch_s": 0.004259683191776276,
+ "max_pos_mismatch_arcsec": 0.00024942212270977134,
+ "time_tol_s": 0.01,
+ "pos_tol_arcsec": 0.001,
+ "mapping_ok": true,
+ "detections_in_more_than_one_linkage": 0,
+ "linkages": 385,
+ "linkages_with_same_exposure_twice": 0,
+ "linked_detections_from_ndet_gt1": 5,
+ "linked_detections": 5482,
+ "provisional_time": false
+}

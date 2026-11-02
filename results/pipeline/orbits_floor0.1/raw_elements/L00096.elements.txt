@@ -1,0 +1,27 @@
+Orbital elements:  L00096
+   Perihelion 2014 Nov 20.36962 +/- 44.1 TT =  8:52:15 (JD 2456981.86962)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5   Earth MOID: 0.9142      Find_Orb
+M 299.70280095 +/- 11               (J2000 ecliptic)
+n   0.28799402 +/- 0.00574          Peri.   74.19902 +/- 11
+a   2.27098221 +/- 0.0302           Node   213.90918 +/- 0.33
+e   0.1507119 +/- 0.0113            Incl.    2.68827 +/- 0.33
+P   3.42232                H 19.23  G  0.15   U  9.3
+q 1.92871796 +/- 0.049    Q 2.61324645 +/- 0.02
+From 15 observations 2014 Apr. 23-25; mean residual 0".02
+# State vector (heliocentric equatorial J2000):
+#   -1.828511533529  -1.026399190911  -0.449610495464 AU
+#   +7.679578069608  -8.750831062734  -3.179967147764 mAU/day
+# MOIDs: Me  1.477541 Ve  1.204243 Ea  0.914248 Ma  0.485837
+# MOIDs: Ju  2.524744 Sa  6.420217 Ur 15.828504 Ne 27.289915
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:48:45 (JD 2461346.825529)
+# Full range of obs: 2014 Apr. 23-25 (15 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Diameter 585.0 meters (assuming 10% albedo)
+# Score: -0.292244
+#  $Name=L00096  $Ty=2014  $Tm=11  $Td=20.369619  $MA=299.70280
+#  $ecc=0.1507120  $Eqnx=2000.
+#  $a=2.2709822  $Peri=74.19903  $Node=213.90919  $Incl=2.68828
+#  $EpJD=2456772.500  $q=1.928718  $T=2456981.869619  $H=19.2
+# Sigmas avail: 1

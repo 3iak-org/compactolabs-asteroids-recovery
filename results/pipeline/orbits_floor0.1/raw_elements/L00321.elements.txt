@@ -1,0 +1,28 @@
+Orbital elements:  L00321
+   Perihelion 2015 Apr 25.25333 +/- 232 TT =  6:04:47 (JD 2457137.75333)
+Epoch 2014 Apr 25.0 TT = JDT 2456772.5                           Find_Orb
+M 295.50896877 +/- 43               (J2000 ecliptic)
+n   0.17656521 +/- 0.00681          Peri.  272.49391 +/- 47
+a   3.14677690 +/- 0.0809           Node    32.03097 +/- 0.57
+e   0.2511168 +/- 0.0206            Incl.   10.69779 +/- 5.0
+P   5.58212                H 18.89  G  0.15   U  9.6
+q 2.35656828 +/- 0.0796    Q 3.93698552 +/- 0.13
+From 14 observations 2014 Apr. 23-25; mean residual 0".06
+# State vector (heliocentric equatorial J2000):
+#   -2.554776463344  -1.428959416703  -0.611868305571 AU
+#   +7.186843291699  -5.679653199434  -4.467057620418 mAU/day
+# MOIDs: Me  1.917891 Ve  1.638937 Ea  1.371660 Ma  0.992644
+# MOIDs: Ju  1.542838 Sa  5.252726 Ur 14.556997 Ne 26.139754
+# 1 oppositions
+# Elements written:  2 Nov 2026  7:49:04 (JD 2461346.825750)
+# Full range of obs: 2014 Apr. 23-25 (14 observations)
+# Find_Orb ver: 2025 Oct 21
+# Perturbers: 00000000 (unperturbed orbit);  JPL DE-440
+# Tisserand relative to Jupiter: 3.13286
+# Diameter 684.3 meters (assuming 10% albedo)
+# Score: -0.109617
+#  $Name=L00321  $Ty=2015  $Tm=04  $Td=25.253325  $MA=295.50897
+#  $ecc=0.2511168  $Eqnx=2000.
+#  $a=3.1467769  $Peri=272.49391  $Node=32.03098  $Incl=10.69780
+#  $EpJD=2456772.500  $q=2.356568  $T=2457137.753325  $H=18.9
+# Sigmas avail: 1
