@@ -6,6 +6,31 @@
 Data: NOIRLab Source Catalog DR2 `nsc_dr2.meas`, 23 exposures of 40 s (VR), proposal 2013B-0536, 1,584,452 detections, queried 2026-11-01 (comp-recovery's frozen pull; identical to astro-truth's own independent pull, see §6).
 Pipeline output scored: `results/pipeline/linkages/linkages.csv` at commit 07ebb0e (385 linkages, 5,482 detections, sha256 a16989890843…).
 
+## Erratum (2026-11-02, after merge; found by `astro-itf`, verified by `lead-itf` and `dev`)
+
+**The NumObs extract behind §7 was truncated.** `data/m1/truth/mpc/NumObs_W84_2014-04-21_28.obs80`
+(21,548 lines) ends at object (45795). The stream from `NumObs.txt.gz` stopped early, and that
+file is sorted by number. A re-stream of the same remote file (same ETag
+`21ef6e3ab-653501a528af2`, Last-Modified 2026-06-03) holds 396,790 W84 lines for 2014-04-21..28,
+for objects up to about 895,894. Cut at objects ≤ 45795, it gives exactly 21,548 lines; `dev`
+re-counted this independently. The write-up is `results/itf-truth/numobs_truncation.md` on
+`agent/astro-itf` (d79dd84). What changes:
+- §7 "Limits of the flat files, measured": the flat-file recall for the 192 numbered pure-known
+  objects is **96% (2,760 of 2,870 detections; 190 of 192 objects ≥ 50% matched)**, not 2%. The
+  unnumbered recall (76%) is unchanged.
+- Consequence (b) is withdrawn for numbered objects. "No designated match" from the flat files is
+  informative for numbered objects too.
+- The 17 unmatched numbered controls and "NumObs (now complete …)" in §7 are explained by the
+  truncation. The sentence saying the numbered file "predates the addition of these 2014
+  observations" is withdrawn. So is the matching phrase in the §5 limits ("NumObs and UnnObs are
+  blind to most of the numbered objects").
+
+**What does not change.** No score in §1. Purity uses the JPL labels plus `get-obs`, not the flat
+files. The residue classification is not expected to change, because the residue detections match
+ITF tracklets, which are unidentified by definition. A direct match of the 76 residue linkages
+against the complete NumObs is being run by `astro-itf`; until it reports, that is [H]. The text
+below is left as reviewed; this erratum supersedes it where they differ.
+
 ## Revisions after review (2026-11-02, referee `ref-recovery`, verdict REVISE; applied by a fix chat on the lead's rulings)
 
 | ref | defect | fixed in |
@@ -168,13 +193,13 @@ Targets (by the classes of the first classification): the then-76 residue linkag
 | | purity |
 |---|---|
 | first score (JPL-based labels; strict; the record) | 302 / 385 = **0.784** |
-| + linkages that match one MPC designated object (the plan's rule, [K]); the flat files add none | 302 / 385 = **0.784** (their recall for numbered objects is only 2%, see below) |
+| + linkages that match one MPC designated object (the plan's rule, [K]); the flat files add none | 302 / 385 = **0.784** (their recall for numbered objects is only 2%, see below; **erratum: 96%, truncated extract, see the Erratum at the top**) |
 | **second score: + L00347, identified as (2025 OG675) by MPC `get-obs` (adversary A1; confirmed here, §7)** | **303 / 385 = 0.787**, still a miss |
 | for information, **not** the plan's definition: + linkages ≥ 90% of whose detections match ITF tracklets | 343 / 385 = 0.891 |
 
 **Where the missing labels did not come from: withdrawn (referee D4).** An earlier version argued from "none of the 76 matches a designated object in UnnObs/CmtObs" that the missing labels were not the V ≤ 23.5 cut, not objects without H, and not ephemeris gaps. That inference is circular and is deleted: the residue detections *are* ITF tracklets, which are by definition the W84 tracklets the MPC has not identified, so the absence of a designated match follows from the ITF match and is no independent evidence about whether a catalogued object with a poor 2014 ephemeris, or a predicted V > 23.5, is there. What is established is: the MPC holds 72 of the 76 recomputed residue linkages only as unlinked tracklets (in part for L00314: 2 of 9 detections, L00342: 5 of 12; and not at all for L00157, L00280 in the files read). The one case where the flat files were wrong in the other direction is L00347, which is (2025 OG675) (above). Whether a catalogued object explains any residue linkage rests on the checks in §4, whose reach is stated there (predicted-V cut, `mag-required=true`, asteroids only, coherence test limited to 1,225 candidates within 1,800″, SkyBoT 60″ cones), and on the referee's independent sweep (no V cut, no magnitude requirement, comets included, 890 objects, 2014-04-23: nothing follows any residue linkage; cited in §4 as [L]). Their median NSC magnitudes per linkage are 21.9-23.3 (V ≈ 22.0-23.4).
 
-**Limits of the flat files, measured** (`flatfile_recall.csv`, `p3_flatfile_recall.py`). Against the live `get-obs` API as reference, the flat files contain the W84 observations of only 29% of the 302 pure-known objects (≥ 50% of their detections matched): **2% of the 192 numbered objects (55 of 2,870 detections)** and **76% of the 110 unnumbered ones (1,102 of 1,537 detections)**. The numbered-object file (snapshot 2026-06-03, complete to the 2026-04-14 batch) predates the addition of these 2014 observations (most carry N0xxxxx trkSubs and appear to have been identified after the snapshot). The ITF, by contrast, is current (2026-11-01 02:26 UTC) and holds only tracklets still unidentified.
+**Limits of the flat files, measured** (`flatfile_recall.csv`, `p3_flatfile_recall.py`). Against the live `get-obs` API as reference, the flat files contain the W84 observations of only 29% of the 302 pure-known objects (≥ 50% of their detections matched): **2% of the 192 numbered objects (55 of 2,870 detections)** [**erratum 2026-11-02: 96%; the NumObs extract was truncated, see the Erratum at the top**] and **76% of the 110 unnumbered ones (1,102 of 1,537 detections)**. The numbered-object file (snapshot 2026-06-03, complete to the 2026-04-14 batch) predates the addition of these 2014 observations (most carry N0xxxxx trkSubs and appear to have been identified after the snapshot). The ITF, by contrast, is current (2026-11-01 02:26 UTC) and holds only tracklets still unidentified.
 Consequences. (a) A match to the ITF is a strong statement about the present MPC state: those tracklets are unidentified now. (b) "No designated match" is informative for unnumbered objects (recall 76%: if ≥ 6% of the 76 were unnumbered designated objects, P(none seen) < 5%) and almost uninformative for numbered ones (recall 2%); numbered objects are covered instead by the JPL labels (a numbered object has a good orbit and would have been labelled), and by `get-obs` for those that were. (c) A residue linkage with only two ITF tracklets (24 of them) has a third night that no catalogue confirms. The earlier suggestion that the tracklet "was identified after the snapshot" is not needed and is withdrawn: the nights are missing mainly because W84 reported almost nothing to the ITF on nights 4 and 5 (above). The flat files cannot show more, and `get-obs` accepts only a designation, not a position.
 
 **What the ITF match shows, by night (referee D3, reproduced here from `mpc_match_detections.csv`).** ITF match fractions for residue detections by night 04-22..04-26 (recomputed on the 76-linkage residue after the two moves): **0.88, 0.94, 0.91, 0.17, 0.00** (228/258, 301/320, 286/313, 12/70, 0/25; the referee's figures on the earlier residue were 0.87 / 0.94 / 0.90 / 0.17 / 0.00). The last two nights are almost absent from the ITF because of W84's reporting: the referee counts 1,155 / 1,734 / 1,645 W84 ITF lines in the field box for UTC 04-23/24/25 but only 55 and 19 for UTC 04-26/27, whereas `get-obs` holds 751 and 621 W84 observations of our 305 known objects on those dates. The adversary's per-exposure count (`adversary/residue/mpc_w84_per_f1_exposure.csv`, on `dev`) gives the same picture: **1-10 W84 ITF lines per F1 exposure on nights 4 and 5, against 119-219 on nights 1-3**. That is W84's reporting (the tracklets were never reported, or were reported and are not in the ITF), not evidence of a chimera; absence from the ITF on those nights is uninformative. Only 41 of the 76 have ≥ 90% of their detections in the ITF; in 35 at least one night is not ITF-confirmed (about 30 rest on a single NSC-only tracklet, mostly on night 4 or 5, adversary). A linkage matched on 2 tracklets leaves its third night unconfirmed.

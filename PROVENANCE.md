@@ -1,6 +1,6 @@
 # Provenance
 
-Exported on 2026-11-02 from `3iak-org/asteroids` at commit `4952255ff1450bb8f413e3c0bc7b4020adef5590`.
+Exported on 2026-11-02 from `3iak-org/asteroids` at commit `1595bd7801083a1aeb9ce841147be175714c9267`.
 The source repository is the team's working notebook; this repository holds only what this result needs.
 Absolute home-directory paths were shortened to `~` on export; otherwise files are as at that commit.
 
@@ -266,13 +266,13 @@ Absolute home-directory paths were shortened to `~` on export; otherwise files a
 | `adversary/residue/tracklet_pool_by_night.csv` | `adversary/residue/tracklet_pool_by_night.csv` | `3d55072569e7c010` |
 | `adversary/residue/validate.py` | `adversary/residue/validate.py` | `e98ee15bccfdbcff` |
 | `findings/can-archival-linking-earn-us-discovery-credit.md` | `findings/can-archival-linking-earn-us-discovery-credit.md` | `3fbef3c8b4ad3e59` |
-| `findings/does-our-pipeline-recover-the-known-asteroids.md` | `findings/does-our-pipeline-recover-the-known-asteroids.md` | `92a136f15e96fb4c` |
+| `findings/does-our-pipeline-recover-the-known-asteroids.md` | `findings/does-our-pipeline-recover-the-known-asteroids.md` | `ad35008804fa0168` |
 | `literature/credit-precedent.md` | `literature/credit-precedent.md` | `7bdeb41dc775a3c2` |
 | `literature/credit-w84-scan.py` | `literature/credit-w84-scan.py` | `9fef8dc4bd202004` |
 | `literature/credit-w84-scan.tsv` | `literature/credit-w84-scan.tsv` | `b9b862c1188fe540` |
 | `literature/credit.md` | `literature/credit.md` | `beaa74ff29ecc9aa` |
 | `literature/landscape.md` | `literature/landscape.md` | `92174c0fdc6e0efa` |
-| `master-plan/asteroids.md` | `master-plan/asteroids.md` | `16d8aa0bf988448f` |
+| `master-plan/asteroids.md` | `master-plan/asteroids.md` | `16825e5e3ceb29af` |
 | `master-plan/milestone-1.md` | `master-plan/milestone-1.md` | `89cbed31d8d425ab` |
 | `referee/recovery.md` | `referee/recovery.md` | `abf4661d0d737249` |
 | `referee/recovery/coherence.py` | `referee/recovery/coherence.py` | `162ae82b3d5099dc` |

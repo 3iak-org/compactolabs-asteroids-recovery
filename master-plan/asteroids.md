@@ -113,6 +113,35 @@ holds:
 - the field yields fewer than about 20 predicted known objects with ≥3 nights;
 - `sb_ident` cannot serve the epochs.
 
+## Standing rules for every milestone (amendment, 2026-11-02, from milestone 1)
+
+Asked for by Aaron after milestone 1. The reasoning is in
+`game-pipeline/knowledge/astronomy/03-orbit-checking.md`.
+
+1. **Each milestone says, before any search, whether [C] orbits are in scope.** A recovery or
+   linking milestone may target [H] orbits on purpose and say so. Its question is answered by
+   completeness, purity and an independent check of the *linkages* (MPC ITF, flat-file or
+   `get-obs` matches). "Is this linkage one real object?" and "is this orbit [C]?" are separate
+   claims, each with its own evidence. Milestone 1 had a [C]-orbit goal that a recovery question
+   did not need.
+2. **Where [C] orbits are in scope, the second implementation is validated on the experiment's
+   own regime before the full run.** The regime means the arc length, the number of nights, the
+   astrometric σ and the weighting. The `check-`/`verify-` chain commits a pass criterion, for
+   example coverage of good catalogue orbits by its stated intervals, and runs it on
+   catalogue-known arcs that match the regime. It reports before the full run starts. If it
+   fails, [C] is declared unreachable in that regime, or the checker is tuned and then
+   re-validated, all before any result is seen. Tuning after results are seen stays forbidden.
+   In milestone 1, OpenOrb was validated on 3-15-day arcs at 0.3-0.6″. F1 was 2-day, 3-night
+   arcs at a floored 0.1″. The gap showed up only at scoring: OpenOrb's intervals covered 45 of
+   232 good JPL orbits (19%).
+3. **The two-fitter standard for [C] stays.** On short arcs, a tight single-fitter fit is not an
+   accurate orbit. In milestone 1, find_orb converged with residuals of 0.01-0.04″, against a
+   floored σ of 0.1″. Its
+   covariance was numerically singular all the same: the smallest correlation eigenvalue was
+   about 1e-12, and 42 of 379 covariances had a negative eigenvalue. A lone fitter would have
+   shipped those orbits as over-confident with nothing to flag them. The cross-check failed to
+   certify, which was the correct outcome.
+
 ## After milestone 1: options for Aaron, not decisions
 
 Each of these needs its own `lit-` pass before any search. The ones marked outward-facing need
