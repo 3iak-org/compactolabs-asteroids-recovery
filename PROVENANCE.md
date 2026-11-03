@@ -1,6 +1,6 @@
 # Provenance
 
-Exported on 2026-11-02 from `3iak-org/asteroids` at commit `1595bd7801083a1aeb9ce841147be175714c9267`.
+Exported on 2026-11-02 from `3iak-org/asteroids` at commit `f1923f50182d2d6880c5347d462cd4c61bbe2182`.
 The source repository is the team's working notebook; this repository holds only what this result needs.
 Absolute home-directory paths were shortened to `~` on export; otherwise files are as at that commit.
 
@@ -266,7 +266,7 @@ Absolute home-directory paths were shortened to `~` on export; otherwise files a
 | `adversary/residue/tracklet_pool_by_night.csv` | `adversary/residue/tracklet_pool_by_night.csv` | `3d55072569e7c010` |
 | `adversary/residue/validate.py` | `adversary/residue/validate.py` | `e98ee15bccfdbcff` |
 | `findings/can-archival-linking-earn-us-discovery-credit.md` | `findings/can-archival-linking-earn-us-discovery-credit.md` | `3fbef3c8b4ad3e59` |
-| `findings/does-our-pipeline-recover-the-known-asteroids.md` | `findings/does-our-pipeline-recover-the-known-asteroids.md` | `ad35008804fa0168` |
+| `findings/does-our-pipeline-recover-the-known-asteroids.md` | `findings/does-our-pipeline-recover-the-known-asteroids.md` | `3ea64ba89adfdf4c` |
 | `literature/credit-precedent.md` | `literature/credit-precedent.md` | `7bdeb41dc775a3c2` |
 | `literature/credit-w84-scan.py` | `literature/credit-w84-scan.py` | `9fef8dc4bd202004` |
 | `literature/credit-w84-scan.tsv` | `literature/credit-w84-scan.tsv` | `b9b862c1188fe540` |

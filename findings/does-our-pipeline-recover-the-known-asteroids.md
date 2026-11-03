@@ -27,8 +27,11 @@ re-counted this independently. The write-up is `results/itf-truth/numobs_truncat
 
 **What does not change.** No score in §1. Purity uses the JPL labels plus `get-obs`, not the flat
 files. The residue classification is not expected to change, because the residue detections match
-ITF tracklets, which are unidentified by definition. A direct match of the 76 residue linkages
-against the complete NumObs is being run by `astro-itf`; until it reports, that is [H]. The text
+ITF tracklets, which are unidentified by definition. A direct match of the 77 linkages with no JPL label (the 76 residue plus L00347,
+996 detections, 2″/2 s) against the complete NumObs gives **0 NumObs and 0 UnnObs matches** (830
+ITF), so no residue class changes (`astro-itf`, 2026-11-02, `results/itf-truth/numobs_truncation.md`
+addendum on `agent/astro-itf` cc1be5b). The complete stream is verified by byte count =
+Content-Length 9,109,431,211, gzip exit 0 and an identical sha256 on re-stream. The text
 below is left as reviewed; this erratum supersedes it where they differ.
 
 ## Revisions after review (2026-11-02, referee `ref-recovery`, verdict REVISE; applied by a fix chat on the lead's rulings)

@@ -1,25 +1,33 @@
-# Recovering the known asteroids in one archival DECam field: 270 of 301, purity target missed
+# 76 candidate moving objects, most of them probably real, from sightings the Minor Planet Center had never linked: our asteroid pipeline's first run on one archival DECam field
 
-We ran our own moving-object search over five nights of archival 2014 Dark Energy Camera data of one
-field (NOIRLab Source Catalog DR2, RA 207.24°, Dec −11.43°, 22–26 April 2014). This repository holds
-what that calibration result needs: the linkages, the known-object truth set, the scores, the
-reviews, and the code to check them.
+We ran our own moving-object search over five nights of archival 2014 Dark Energy Camera data of
+one field (NOIRLab Source Catalog DR2, RA 207.24°, Dec −11.43°, 22–26 April 2014). Of the 385
+linkages it built, **76 match no known asteroid. In 74 of them the detections are ones the Minor
+Planet Center held, as of its Isolated Tracklet File of 1 November 2026, as reported but never
+linked to any object** (41 almost entirely so). Runs on shuffled data predict that only one or
+two such linkages arise by chance, and an adversary's independent check, not adopted by the team,
+predicted 66 of them into exposures and nights the linker never used and found matching
+detections for 15, against about 0.25 expected by chance. So most of the 76 are probably real
+moving objects, though none has yet been shown to be a single object. They are candidate
+linkages ([H]): no orbit is confirmed by two independent fitters, because the
+second fitter (OpenOrb) failed its calibration on these 2-day arcs, and nothing has been
+submitted to the Minor Planet Center. One further unmatched linkage turned out to be the known
+(2025 OG675), whose catalogue orbit was 282″ off in 2014.
+
+The same run is the pipeline's calibration against the known asteroids in the field:
 
 | quantity | result | target, set before the full run | |
 |---|---|---|---|
 | Completeness: known asteroids recovered / 301 detectable in principle | 270 / 301 = 0.897 | ≥ 0.80 | met |
 | Linking efficiency: recovered / 271 actually present in the catalogue | 270 / 271 = 0.996 | ≥ 0.90 | met |
-| Strict purity: linkages that are wholly one known asteroid / all 385 | 302 / 385 = 0.784 (303 / 385 = 0.787 once one more is identified) | ≥ 0.95 | **missed** |
+| Strict purity: linkages that are wholly one known asteroid / all 385 | 302 / 385 = 0.784 (303 / 385 = 0.787 once one more is identified) | ≥ 0.95 | **missed**: the 76 candidate linkages count as impure under the strict rule |
 | Mislinks: linkages mixing two known asteroids | 0 / 385 | ≤ 0.02 (reported) | within |
 | Orbits: recovered objects with a converged find_orb least-squares fit | 269 / 270 | ≥ 0.90 (reported) | met |
 
-**No new object is claimed.** 76 of the 385 linkages match no catalogued asteroid. They are
-unexplained candidates, about 1–2 of which are expected to be wholly chance, and nothing has been
-submitted to the Minor Planet Center. One further linkage turned out to be the known (2025 OG675),
-whose catalogue orbit was 282″ off in 2014. No orbit is claimed as confirmed: the second orbit
-program (OpenOrb) failed its calibration on these 2-day arcs.
+This repository holds what that result needs: the linkages, the known-object truth set, the
+scores, the Minor Planet Center matches, the reviews, and the code to check them.
 
-**The full story, with the reviews and every limit, is the lab-notebook entry:
+**The full story, with the reviews, is the lab-notebook entry:
 https://labs.compacto.land/results/asteroids-recovering-known-asteroids/**
 
 ## Prior work
@@ -34,11 +42,13 @@ method. Archival linking cannot earn discovery credit under the MPC's rules
 ## What is in each folder
 
 - `findings/does-our-pipeline-recover-the-known-asteroids.md` is **the authority**: every number
-  above, with its evidence label and what would make it wrong. It starts with the table of
-  revisions made after review.
+  above, with its evidence label and what would make it wrong. It starts with a post-merge
+  erratum (the numbered-object flat-file extract behind its §7 was truncated; the corrected recall
+  is 96%, not 2%; no score changes) and the table of revisions made after review.
 - `master-plan/asteroids.md`: the programme plan. "Milestone 1 targets" holds the targets as
   committed and, under them, the erratum: they were set before the full run and before any output
   was compared with the truth, but not before a truth-free trial run on part of the field existed.
+  "Standing rules for every milestone" is what milestone 1 taught about orbit claims.
   `master-plan/milestone-1.md` is the execution log.
 - `results/pipeline/`: the field and exposures (`field/F1-…/`), the frozen ADQL provenance
   (`queries/meas_*.json`, `detections/manifest.csv` with the sha256 of every raw pull), the
@@ -193,14 +203,17 @@ byte-identical. The MPC's isolated tracklet file is a rolling file and cannot be
 identically; the sha256 of the copies used are in `results/truth/mpc_sources.txt` and
 `mpc_extract_sha256.txt`.
 
-## What this does not claim
+## Status
 
-- No new asteroid. The 76 unexplained linkages are candidates. Most contain detections the MPC holds
-  as unidentified observations, which confirms those detections, not the links between them.
-- No orbit computed and confirmed by two programs: every orbit is a single-program (find_orb)
-  candidate.
-- Nothing submitted to the MPC or anyone else.
-- The targets were blind to the truth set but not to the linker's output volume on part of the field.
-- One field, five nights, asteroids brighter than V ≈ 23.5; nothing about other fields or comets.
+Every one of the 76 is a candidate linkage [H]. The Isolated Tracklet File confirms that their
+detections are real reported moving-object sightings, unidentified as of the 2026-11-01 file; it
+does not confirm the links between them, and 35 of the 76 have a night it cannot confirm, mostly
+because the file holds almost nothing from the survey's last two nights (never reported, or
+identified since). Confirming an orbit needs a second independent fitter that
+works on 2-day arcs, which milestone 1 did not have. The known-object checks reach catalogued
+asteroids predicted brighter than V ≈ 23.5 whose 2014 ephemeris is within about 1°. The targets
+were blind to the truth set but not to the linker's output volume on part of the field. One
+field, five nights, 40 s exposures; nothing is said about other fields or comets. Nothing has been
+submitted to the Minor Planet Center or anyone else.
 
 Exported from the lab repository at a pinned commit; see `PROVENANCE.md`.
